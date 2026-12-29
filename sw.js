@@ -205,7 +205,8 @@ const LOCAL = [
   './artist-photos/underworld.webp',
   './artist-photos/you-uk-yuk1mat-u.webp',
   './artist-photos/zedd.webp',
-  // Block prints (chrome.jsx FESTIVAL_PRINTS), made for Plursky: festival-prints/README.md.
+  // Block prints (chrome.jsx FESTIVAL_PRINTS), made for Plursky: festival-prints/README.md. The rest are
+  // kept as they are first shown, so a first visit does not download all of them.
   './festival-prints/bay.webp',
   './festival-prints/crowd.webp',
   './festival-prints/desert.webp',
@@ -225,6 +226,7 @@ const LOCAL = [
   './festival-art/crssd-fall-2026.webp',
   './festival-art/das-energi-2027.webp',
   './festival-art/decadence-arizona-2026.webp',
+  './festival-art/decadence-colorado-2026.webp',
   './festival-art/defqon1-2027.webp',
   './festival-art/dreamstate-socal-2026.webp',
   './festival-art/dwp-2026.webp',
@@ -240,6 +242,7 @@ const LOCAL = [
   './festival-art/governors-ball-2026.webp',
   './festival-art/hard-summer-2026.webp',
   './festival-art/iii-points-2026.webp',
+  './festival-art/jackpot-2026.webp',
   './festival-art/kappa-futurfestival-2027.webp',
   './festival-art/lights-all-night-2026.webp',
   './festival-art/lollapalooza-2026.webp',
@@ -292,6 +295,8 @@ const LOCAL = [
   './festival-art/wobbleland-2027.webp',
   './festival-art/tomorrowland-winter-2027.webp',
   './festival-art/tiles/acl-2026.webp',
+  './festival-art/tiles/jackpot-2026.webp',
+  './festival-art/tiles/edc-thailand-2027.webp',
   './festival-art/tiles/arc-2026.webp',
   './festival-art/tiles/awakenings-2027.webp',
   './festival-art/tiles/bass-coast-2027.webp',

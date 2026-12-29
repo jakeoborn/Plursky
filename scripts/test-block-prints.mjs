@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Home and Today stand on a block print: a flat sky in CSS, a picture with its
+// Every festival leads with a real photo of it, over its own block print: a flat sky in CSS, a picture with its
 // sky cut out, an ink band. This checks that every print file ships and really
 // is see-through, that words read on every sky, that the sky follows the
 // festival's own clock, and that a missing picture falls back instead of leaving a hole.
@@ -17,14 +17,17 @@ const check = (c, m) => { n++; if (!c) { bad++; console.log(`  ✗ ${m}`); } };
 // Files, precache and the native bundle.
 const chrome = fs.readFileSync(path.join(ROOT, 'chrome.jsx'), 'utf8'), sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 const arts = [...chrome.matchAll(/\{ art: "([a-z-]+)",( wide: true,)?/g)].flatMap(m => m[2] ? [m[1], `${m[1]}-wide`] : [m[1]]).concat('crowd');
+const bySky = /PRINTS_BY_SKY = \{([\s\S]*?)\n\};/.exec(chrome)?.[1] || '';
+const named = [...bySky.matchAll(/`([^`]+)`/g)].flatMap(m => m[1].trim().split(/\s+/));
 const files = fs.readdirSync(path.join(ROOT, 'festival-prints')).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5));
-check(arts.length >= 5, 'the print map was read');
+check(arts.length >= 5 && named.length >= 73, 'the print map was read');
+for (const a of named) check(files.includes(a), `festival-prints/${a}.webp is missing`);
 for (const a of arts) {
   check(files.includes(a), `festival-prints/${a}.webp is missing`);
   check(sw.includes(`'./festival-prints/${a}.webp'`), `sw.js does not keep ${a}.webp for offline`);
 }
 for (const f of files) {
-  check(arts.includes(f), `festival-prints/${f}.webp is not used`);
+  check(arts.includes(f) || named.includes(f), `festival-prints/${f}.webp is not used`);
   check(fs.statSync(path.join(ROOT, 'festival-prints', `${f}.webp`)).size <= 200 * 1024, `${f}.webp is over 200 KB`);
 }
 
@@ -68,7 +71,7 @@ async function open({ at, fid = null, width = 393, height = 852, scheme = 'light
     const pk = document.querySelector('.pk'), scene = pk.querySelector('.pk-scene'), img = scene && scene.querySelector('img');
     const sc = pk.closest('.np'), over = [...pk.querySelectorAll('h1,h2,p,b,dd,dt,span,button')].filter(e => e.textContent.trim() && e.getBoundingClientRect().right > innerWidth + 1).map(e => e.textContent.trim().slice(0, 30));
     const go = pk.querySelector('.lp-go');
-    return { sky: pk.dataset.sky, scene: scene && scene.dataset.printScene, loaded: !!(img && img.naturalWidth), text: pk.innerText.replace(/\s+/g, ' '), over, pans: sc.scrollWidth > sc.clientWidth + 1,
+    return { sky: pk.dataset.sky, scene: scene && scene.dataset.printScene, src: img && img.getAttribute('src'), loaded: [...pk.querySelectorAll('.pk-scene img')].every(i => i.naturalWidth), art: pk.querySelector('.pk-place [data-print-scene]')?.dataset.printScene, text: pk.innerText.replace(/\s+/g, ' '), over, pans: sc.scrollWidth > sc.clientWidth + 1,
       top: Math.round(pk.getBoundingClientRect().top - sc.getBoundingClientRect().top), go: go && go.getBoundingClientRect().height, bottom: go && Math.round(go.getBoundingClientRect().bottom) };
   });
   return { ctx, page, s };
@@ -78,7 +81,7 @@ const jobs = [
   // Home: the next festival leads, at each phone width and on a desktop.
   ...[320, 375, 430, 1280].map(width => async () => {
     const { ctx, s, page } = await open({ at: '2026-12-28T18:00:00Z', width, height: width > 900 ? 800 : 852, scheme: width === 375 ? 'dark' : 'light' });
-    check(s.sky === 'red' && s.scene === 'fairpark' && s.loaded, `${width}px Home: Fair Park under its red sky (${s.sky}, ${s.scene}, loaded ${s.loaded})`);
+    check(s.sky === 'red' && s.scene === 'photo' && /lights-all-night/.test(s.src) && s.loaded, `${width}px Home: the festival's photo under its red sky (${s.sky}, ${s.scene}, loaded ${s.loaded})`);
     check(/days to go 2/.test(s.text), `${width}px Home: the days to go read "${s.text.slice(0, 120)}"`);
     check(!s.over.length && !s.pans, `${width}px Home: past the edge: ${s.over.join(' | ')}`);
     check(s.go >= 44 && s.bottom <= 852, `${width}px Home: the Plan button is ${s.go}px tall, ending at ${s.bottom}`);
@@ -95,7 +98,7 @@ const jobs = [
   // Today: the sky and the words follow the festival's clock (EDC Las Vegas, UTC-7).
   ...[['2026-05-01T18:00:00Z', 'pink', /days to go/], ['2026-05-16T02:20:00Z', 'pink', /7 in the evening\./], ['2026-05-16T08:05:00Z', 'night', /1 in the morning\./], ['2026-05-16T12:05:00Z', 'sunrise', /Sunrise set\./], ['2026-06-20T18:00:00Z', 'pink', /That's a wrap/]].map(([at, sky, words], i) => async () => {
     const { ctx, s, page } = await open({ at, fid: 'edc-lv-2026', scheme: i % 2 ? 'dark' : 'light' });
-    check(s.sky === sky && words.test(s.text) && s.scene === 'speedway' && s.loaded, `Today at ${at}: sky ${s.sky} (want ${sky}), "${s.text.slice(0, 90)}"`);
+    check(s.sky === sky && words.test(s.text) && s.scene === 'photo' && s.art === 'speedway' && s.loaded, `Today at ${at}: sky ${s.sky} (want ${sky}), "${s.text.slice(0, 90)}"`);
     if (sky === 'night') {
       check(/\d sets playing right now/.test(s.text), 'the night says how many sets are on');
       check(await page.locator('[data-np-night-bars] .now').count() === 1, 'one bar marks this moment');
@@ -113,10 +116,17 @@ const jobs = [
     await ctx.close();
   }),
   async () => { const { ctx, s } = await open({ at: '2026-12-31T05:00:00Z' }); check(s.sky === 'night' && /happening now/.test(s.text), `Home at 11 PM in Dallas: ${s.sky}, "${s.text.slice(0, 80)}"`); await ctx.close(); },
-  // No print: the photo. No photo either, or a lost file: the crowd.
-  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-arizona-2026' }); check(s.scene === 'photo' && s.loaded, `a festival with a photo and no print shows ${s.scene}`); await ctx.close(); },
-  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026' }); check(s.scene === 'crowd' && s.loaded, `a festival with neither shows ${s.scene}`); await ctx.close(); },
-  async () => { const { ctx, s } = await open({ at: '2026-12-28T18:00:00Z', block: '**/festival-prints/fairpark.webp' }); check(s.scene === 'photo' && s.loaded, `a lost print falls back to ${s.scene}`); await ctx.close(); },
+  // A lost photo or print falls to the next picture, and the print never repeats the photo.
+  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026' }); check(s.scene === 'photo' && s.art === 'decadence-colorado' && s.sky === 'teal' && s.loaded, `Decadence Colorado shows ${s.scene} over ${s.art} under ${s.sky}`); await ctx.close(); },
+  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026', block: '**/festival-art/decadence-colorado-2026.webp' }); check(s.scene === 'decadence-colorado' && s.loaded, `a lost photo falls back to ${s.scene}`); await ctx.close(); },
+  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026', block: '**/festival-prints/decadence-colorado.webp' }); check(s.scene === 'photo' && s.art === 'crowd' && s.loaded, `a lost print falls back to ${s.art}`); await ctx.close(); },
+  // Every listed festival has a real photo and a print of its own place.
+  async () => {
+    const { ctx, page } = await open({ at: '2026-12-24T18:00:00Z', fid: 'edc-lv-2026' });
+    const gaps = await page.evaluate(() => window.FESTIVALS_REGISTRY.map(e => e.config.id).filter(id => !festivalPhotos(id).length || !festivalPrint(id).src));
+    check(gaps.length === 0, `no photo or no print: ${gaps.join(', ')}`);
+    await ctx.close();
+  },
   async () => {
     const ctx = await browser.newContext(); const page = await ctx.newPage(); await page.goto(`${BASE}/festival-prints/crowd.webp`);
     for (const f of files) {

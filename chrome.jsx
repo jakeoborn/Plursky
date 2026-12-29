@@ -2505,18 +2505,33 @@ function festivalArtFor(id) {
   const rec = id && window.PLURSKY_FESTIVAL_ART?.[id];
   return rec && /^festival-art\/tiles\/[a-z0-9-]+\.webp$/.test(rec.tile || "") && rec.sourcePage ? rec : null;
 }
-// Block prints of the places festivals happen, made for Plursky (festival-prints/,
-// how they are made: festival-prints/README.md). The sky is cut out of each picture,
-// so the page's own colour is the sky: the festival's by day, ink at night, gold at
-// sunrise. Keyed by series, so every edition shares its place. A festival with no
-// print yet keeps the layout, with its photo where the scene would be, or the crowd
-// alone when it has no photo either.
+// Every festival has two pictures. The main one is a real photo of it
+// (festivalPhotos). Beside it stands its block print: the place it happens, made
+// for Plursky (festival-prints/, how they are made: festival-prints/README.md).
+// The sky is cut out of each print, so the page's own colour is the sky: the
+// festival's by day, ink at night, gold at sunrise. Keyed by series, so every
+// edition shares its place.
 const FESTIVAL_PRINTS = {
   "lights-all-night": { art: "fairpark", wide: true, sky: "red", focus: "50%" },
   "edc-lv": { art: "speedway", sky: "pink", focus: "62%" },
   "ultra-miami": { art: "bay", sky: "teal", focus: "50%" },
   "coachella": { art: "desert", sky: "orange", focus: "30%" },
 };
+// The rest are named after their festival, listed here under their sky.
+const PRINTS_BY_SKY = {
+  red: `bass-canyon defqon1 dwp electric-love feq forbidden-kingdom governors-ball groove-cruise hard-summer ilesoniq
+    jackpot lollapalooza-chile portola sonar suenos sziget time-warp untold`,
+  teal: `bass-coast beyond-wonderland-socal bumbershoot creamfields crssd-fall das-energi day-zero-tulum
+    decadence-colorado dreamstate-socal lollapalooza lollapalooza-argentina lost-in-dreams lost-lands summerfest
+    tomorrowland-brasil tomorrowland-thailand tomorrowland-winter ultra-europe wobbleland`,
+  orange: `acl arc awakenings beyond-wonderland-midwest boom-festival decadence-arizona edc-orlando escape-halloween
+    fvded kappa-futurfestival lollapalooza-brasil lollapalooza-india movement outside-lands sunset-on-the-river
+    ubbi-dubbi ultra-south-africa wasteland`,
+  pink: `beyond-wonderland-gorge bottlerock countdown-nye edc-mexico edc-thailand electric-forest iii-points
+    lightning-in-a-bottle medusa mysteryland nocturnal-wonderland ozora parookaville primavera-sound project-glow
+    shambhala tomorrowland veld world-club-dome`,
+};
+for (const [sky, names] of Object.entries(PRINTS_BY_SKY)) for (const s of names.trim().split(/\s+/)) FESTIVAL_PRINTS[s] = { art: s, sky };
 const PRINT_SKIES = ["red", "teal", "orange", "pink"];
 function festivalPrint(id) {
   const series = String(id || "").replace(/-\d{4}$/, "");
@@ -2584,14 +2599,26 @@ function useNativeClockColor(sky, screen) {
     return () => { clearTimeout(t); clearInterval(tick); cancelAnimationFrame(raf); document.removeEventListener("scroll", soon, { capture: true }); };
   }, [sky, screen]);
 }
-function PrintScene({ id, eager = false, wide = false }) {
-  const print = festivalPrint(id);
-  const rec = festivalArtFor(id);
-  const photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? `./${rec.card}` : null;
+// A few festivals look better in one of their gallery photos than on their card.
+const FESTIVAL_LEAD_PHOTO = { "medusa": 1, "veld": 1, "sziget": 3, "bumbershoot": 1, "bottlerock": 1, "sonar": 1, "ilesoniq": 1, "lollapalooza-brasil": 1 };
+// Real photos of a festival, best first; the next one stands in when a file
+// cannot load (the gallery is not on a phone with no signal). Never key art.
+function festivalPhotos(id) {
+  const series = String(id || "").replace(/-\d{4}$/, ""), art = window.PLURSKY_FESTIVAL_ART || {};
+  const card = k => { const r = art[k]; return r && r.kind === "photo" && /^festival-art\/[a-z0-9-]+\.webp$/.test(r.card || "") ? `./${r.card}` : null; };
+  const editions = Object.keys(art).filter(k => k !== id && k.replace(/-\d{4}$/, "") === series).sort().reverse();
+  const pics = typeof festivalGalleryFor === "function" ? festivalGalleryFor(id) : [];
+  const shot = n => pics[n - 1] ? festivalGallerySrc(pics[n - 1].file) : null;
+  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
+}
+// `photo` leads with the real photo; without it the block print leads. `art` is
+// the print that stands under a photo, so it never falls back to that photo.
+function PrintScene({ id, eager = false, wide = false, photo = false, art = false }) {
+  const print = festivalPrint(id), photos = festivalPhotos(id);
   const [failed, setFailed] = React.useState(0);
   React.useEffect(() => setFailed(0), [id]);
   const crowd = "./festival-prints/crowd.webp";
-  const src = [print.src, photo, crowd].filter(Boolean)[failed];
+  const src = (photo ? [...photos, print.src, crowd] : [print.src, ...(art ? [] : photos), crowd]).filter(Boolean)[failed];
   if (!src) return null;
   const isPrint = src === print.src;
   const img = <img src={src} alt="" decoding="async" loading={eager ? "eager" : "lazy"} onError={() => setFailed(n => n + 1)}

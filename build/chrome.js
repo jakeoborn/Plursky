@@ -3107,6 +3107,23 @@ var FESTIVAL_PRINTS = {
     focus: "30%"
   }
 };
+var PRINTS_BY_SKY = {
+  red: `bass-canyon defqon1 dwp electric-love feq forbidden-kingdom governors-ball groove-cruise hard-summer ilesoniq
+    jackpot lollapalooza-chile portola sonar suenos sziget time-warp untold`,
+  teal: `bass-coast beyond-wonderland-socal bumbershoot creamfields crssd-fall das-energi day-zero-tulum
+    decadence-colorado dreamstate-socal lollapalooza lollapalooza-argentina lost-in-dreams lost-lands summerfest
+    tomorrowland-brasil tomorrowland-thailand tomorrowland-winter ultra-europe wobbleland`,
+  orange: `acl arc awakenings beyond-wonderland-midwest boom-festival decadence-arizona edc-orlando escape-halloween
+    fvded kappa-futurfestival lollapalooza-brasil lollapalooza-india movement outside-lands sunset-on-the-river
+    ubbi-dubbi ultra-south-africa wasteland`,
+  pink: `beyond-wonderland-gorge bottlerock countdown-nye edc-mexico edc-thailand electric-forest iii-points
+    lightning-in-a-bottle medusa mysteryland nocturnal-wonderland ozora parookaville primavera-sound project-glow
+    shambhala tomorrowland veld world-club-dome`
+};
+for (var [sky, names] of Object.entries(PRINTS_BY_SKY)) for (var s of names.trim().split(/\s+/)) FESTIVAL_PRINTS[s] = {
+  art: s,
+  sky
+};
 var PRINT_SKIES = ["red", "teal", "orange", "pink"];
 function festivalPrint(id) {
   var series = String(id || "").replace(/-\d{4}$/, "");
@@ -3195,18 +3212,41 @@ function useNativeClockColor(sky, screen) {
     };
   }, [sky, screen]);
 }
+var FESTIVAL_LEAD_PHOTO = {
+  "medusa": 1,
+  "veld": 1,
+  "sziget": 3,
+  "bumbershoot": 1,
+  "bottlerock": 1,
+  "sonar": 1,
+  "ilesoniq": 1,
+  "lollapalooza-brasil": 1
+};
+function festivalPhotos(id) {
+  var series = String(id || "").replace(/-\d{4}$/, ""),
+    art = window.PLURSKY_FESTIVAL_ART || {};
+  var card = k => {
+    var r = art[k];
+    return r && r.kind === "photo" && /^festival-art\/[a-z0-9-]+\.webp$/.test(r.card || "") ? `./${r.card}` : null;
+  };
+  var editions = Object.keys(art).filter(k => k !== id && k.replace(/-\d{4}$/, "") === series).sort().reverse();
+  var pics = typeof festivalGalleryFor === "function" ? festivalGalleryFor(id) : [];
+  var shot = n => pics[n - 1] ? festivalGallerySrc(pics[n - 1].file) : null;
+  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
+}
 function PrintScene({
   id,
   eager = false,
-  wide = false
+  wide = false,
+  photo = false,
+  art = false
 }) {
-  var print = festivalPrint(id);
-  var rec = festivalArtFor(id);
-  var photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? `./${rec.card}` : null;
+  var print = festivalPrint(id),
+    photos = festivalPhotos(id);
   var [failed, setFailed] = React.useState(0);
   React.useEffect(() => setFailed(0), [id]);
   var crowd = "./festival-prints/crowd.webp";
-  var src = [print.src, photo, crowd].filter(Boolean)[failed];
+  var src = (photo ? [...photos, print.src, crowd] : [print.src, ...(art ? [] : photos), crowd]).filter(Boolean)[failed];
   if (!src) return null;
   var isPrint = src === print.src;
   var img = React.createElement("img", {
@@ -4989,8 +5029,8 @@ async function practiceWalkPlace(stageId) {
   };
   var p = _practiceRead();
   for (var [id, name] of PRACTICE_STAGES) {
-    var s = id !== stageId && p.spots[id];
-    var m = s ? Math.round(_haversineMeters(fix.lat, fix.lng, s.lat, s.lng)) : Infinity;
+    var _s = id !== stageId && p.spots[id];
+    var m = _s ? Math.round(_haversineMeters(fix.lat, fix.lng, _s.lat, _s.lng)) : Infinity;
     if (m < PRACTICE_MIN_APART_M) return {
       status: "close",
       name,

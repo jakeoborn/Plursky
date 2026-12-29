@@ -118,10 +118,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "fvded-2027": {
     tile: "festival-art/tiles/fvded-2027.webp", card: "festival-art/fvded-2027.webp", width: 168, height: 168,
-    kind: "key-art", sourcePage: "https://www.fvdedinthepark.com/",
-    assetUrl: "https://images.squarespace-cdn.com/content/v1/5f8e0f0d544a8d74e3ab6ded/dbe2191a-f9f9-4837-9ec0-bf0e7c865a7f/FVDED2027_LabelBG.png",
-    credit: "FVDED 2027 key art from the festival's own site: a green-haired figure on the Holland Park hills (no text)", retrieved: "2026-12-18",
-    license: "Official festival site; reuse terms not granted. Jake chose the festival site art on 2026-12-18. The site serves key art only, no festival photo (checked 2026-12-18).",
+    kind: "photo", sourcePage: "https://discoversurreybc.com/events/fvded-in-the-park/",
+    assetUrl: "https://discoversurreybc.com/assets/featured-images/fvded-in-th-park-vancouver-tickets__FocusFillMaxWyIwLjAwIiwiMC4wMCIsMTAyNCwxMDI0XQ_QualityWzg1XQ.jpg",
+    credit: "FVDED in the Park main stage and crowd at night, from the city tourism office's event page", retrieved: "2026-12-29",
+    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
   "governors-ball-2026": {
     tile: "festival-art/tiles/governors-ball-2026.webp", card: "festival-art/governors-ball-2026.webp", width: 168, height: 168,
@@ -187,11 +187,11 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     license: "Official festival site; reuse terms not granted. Jake-requested card art 2026-09-30 (#273).",
   },
   "decadence-colorado-2026": {
-    tile: "festival-art/tiles/decadence-colorado-2026.webp", card: null, width: 168, height: 168,
-    kind: "key-art", sourcePage: "https://decadencenye.com/",
-    assetUrl: "https://decadencenye.com/wp-content/uploads/2026/08/Decadence_2026_Header.jpg",
-    credit: "Decadence 2026 \"The Digital City\" header key art, the portrait panel (no text)", retrieved: "2026-10-18",
-    license: "Official festival site; reuse terms not stated. No official photo on the site (checked 2026-09-30 and 2026-10-18).",
+    tile: "festival-art/tiles/decadence-colorado-2026.webp", card: "festival-art/decadence-colorado-2026.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://decadencenye.com/experience/photo-gallery/",
+    assetUrl: "https://decadencenye.com/wp-content/uploads/2019/09/49946648_2160818913985751_3354152059816378368_o-1.jpg",
+    credit: "Decadence Colorado crowd under the balloon drop, by That One Kid Nick, from the official photo gallery", retrieved: "2026-12-29",
+    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
   "electric-forest-2027": {
     tile: "festival-art/tiles/electric-forest-2027.webp", card: "festival-art/electric-forest-2027.webp", width: 168, height: 168,
@@ -211,9 +211,9 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   "lights-all-night-2026": {
     tile: "festival-art/tiles/lights-all-night-2026.webp", card: "festival-art/lights-all-night-2026.webp", width: 168, height: 168,
     kind: "photo", sourcePage: "https://lightsallnight.com/",
-    assetUrl: "https://2026-lightsallnight-com.imgix.net/2026/07/82bb8cf3-7igjofjt2f-photo-2025-lan2025_experience_mollypolus-194346.jpg",
-    credit: "LAN 2025 experience photo, crowd group under the lasers, file credit Molly Polus", retrieved: "2026-11-12",
-    license: "Official festival site; reuse terms not granted. Interim card art for the photo pass 2026-11-12.",
+    assetUrl: "https://2026-lightsallnight-com.imgix.net/2026/07/59bcc742-raqkvccdfm-photo-2025-lan2025_experience_sierrapotts_02232004447.jpg",
+    credit: "LAN 2025 main stage lasers over the crowd, file credit Sierra Potts", retrieved: "2026-12-29",
+    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
   "decadence-arizona-2026": {
     tile: "festival-art/tiles/decadence-arizona-2026.webp", card: "festival-art/decadence-arizona-2026.webp", width: 168, height: 168,
@@ -236,12 +236,19 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     credit: "EDC Thailand 2026 fireworks over kineticFIELD, file credit AFR", retrieved: "2026-11-12",
     license: "Official festival site; reuse terms not granted. Interim card art for the photo pass 2026-11-12.",
   },
+  "edc-thailand-2027": {
+    tile: "festival-art/tiles/edc-thailand-2027.webp", card: "festival-art/edc-thailand-2026.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://thailand.edc.com/en/",
+    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/124/2026/01/23120048/EDCTH2026_0116_223549-2643_AFR_1080x1350.jpg",
+    credit: "EDC Thailand 2026 fireworks over kineticFIELD, file credit AFR", retrieved: "2026-11-12",
+    license: "Official festival site; reuse terms not granted. Interim card art for the photo pass 2026-11-12.",
+  },
   "das-energi-2027": {
     tile: "festival-art/tiles/das-energi-2027.webp", card: "festival-art/das-energi-2027.webp", width: 168, height: 168,
-    kind: "key-art", sourcePage: "https://dasenergifestival.com/",
-    assetUrl: "https://dasenergifestival.com/wp-content/uploads/2026/09/DAS_1920x1080-1.jpg",
-    credit: "Das Energi 2027 announce key art (tile is the emblem, no text)", retrieved: "2026-11-12",
-    license: "Official festival site; reuse terms not granted. Interim card art for the photo pass 2026-11-12. The site serves key art only, no festival photo (checked 2026-11-12): a photo is still owed.",
+    kind: "photo", sourcePage: "https://dasenergifestival.com/gallery/",
+    assetUrl: "https://dasenergifestival.com/wp-content/uploads/2026/05/das-energi-010.jpg",
+    credit: "Das Energi main stage with flames, from the official photo gallery", retrieved: "2026-12-29",
+    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
   "forbidden-kingdom-2027": {
     tile: "festival-art/tiles/forbidden-kingdom-2027.webp", card: "festival-art/forbidden-kingdom-2027.webp", width: 168, height: 168,
@@ -252,10 +259,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "ubbi-dubbi-2027": {
     tile: "festival-art/tiles/ubbi-dubbi-2027.webp", card: "festival-art/ubbi-dubbi-2027.webp", width: 168, height: 168,
-    kind: "key-art", sourcePage: "https://ubbidubbifestival.com/",
-    assetUrl: "https://2027-ubbidubbifestival-com.imgix.net/2026/10/a4a081bc-ubbi-dubbi-2027-meta.jpg",
-    credit: "Ubbi Dubbi 2027 \"Canditopia\" key art (tile is the two mascots)", retrieved: "2026-11-12",
-    license: "Official festival site; reuse terms not granted. Interim card art for the photo pass 2026-11-12. The site serves key art only, no festival photo (checked 2026-11-12): a photo is still owed.",
+    kind: "photo", sourcePage: "https://pantherislandpavilion.com/past-events/ubbi-dubbi-festival-2019/",
+    assetUrl: "https://pantherislandpavilion.com/wp-content/uploads/ubbi7.jpg",
+    credit: "Ubbi Dubbi 2019 crowd by the Trinity River, from the venue's own album", retrieved: "2026-12-29",
+    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
   "movement-2027": {
     tile: "festival-art/tiles/movement-2027.webp", card: "festival-art/movement-2027.webp", width: 168, height: 168,
@@ -540,11 +547,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "tomorrowland-winter-2027": {
     tile: "festival-art/tiles/tomorrowland-winter-2027.webp", card: "festival-art/tomorrowland-winter-2027.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://commons.wikimedia.org/wiki/File:Alok_Tomorrowland_Winter_2025.jpg",
-    assetUrl: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Alok_Tomorrowland_Winter_2025.jpg",
-    credit: "Alok on stage at Tomorrowland Winter 2025, Alpe d'Huez. Wikimedia Commons", retrieved: "2026-11-12",
-    license: "CC BY 4.0 as uploaded. The Commons author (Lucas Gavi) and the EXIF author (Rafael Deprost) disagree, so both are credited. Jake approved reusing it 2026-12-01 (Plur thread, 1:42 pm CT). Restored from #468.",
-    author: "Lucas Gavi / Rafael Deprost (EXIF)", licenseId: "CC-BY-4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", changes: "Cropped",
+    kind: "photo", sourcePage: "https://winter.tomorrowland.com/en/",
+    assetUrl: "https://winter.tomorrowland.com/assets/hladKlEWxpU_dnCn4KSuabV665xtPQ1Xf8oUyiAIusg/w:1280/f:webp/czM6Ly93YW93LXNrcy1wcm9kdWN0aW9uLWZlc3RpdmFsLXdpbnRlci1hc3NldHMvMjAyNi93ZWxjb21lLzI2MDMyMy0xNTU4MjYtdGwyNmZyLXd3LmpwZw.webp",
+    credit: "Tomorrowland Winter 2026 daytime stage in the snow at Alpe d'Huez, file credit ww", retrieved: "2026-12-29",
+    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
   "veld-2027": {
     tile: "festival-art/tiles/veld-2027.webp", card: "festival-art/veld-2027.webp", width: 168, height: 168,
@@ -598,5 +604,12 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     credit: "The Q-dance stage at Mysteryland 2019, Haarlemmermeer. Photo by Gerard.koymans, Wikimedia Commons", retrieved: "2026-12-13",
     license: "CC BY-SA 4.0 (Wikimedia Commons). Picked for the festival photo gallery 2026-12-13; the official 2027 art was never fetched.",
     author: "Gerard.koymans", licenseId: "CC-BY-SA-4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", changes: "Cropped",
+  },
+  "jackpot-2026": {
+    tile: "festival-art/tiles/jackpot-2026.webp", card: "festival-art/jackpot-2026.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://lasvegasweekly.com/ae/music/2026/dec/23/upping-the-ante-jackpot-festival-doubles-down-with/",
+    assetUrl: "https://media.lasvegasweekly.com/img/photos/2026/12/22/music_event_photo_courtesy.jpg",
+    credit: "Jackpot Festival main stage at night, the festival's own press photo (marked courtesy in Las Vegas Weekly)", retrieved: "2026-12-29",
+    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
 });

@@ -111,14 +111,18 @@ A button that can't do its job says why. Photos carry words only when their
 licence allows it: `VxFaceTile` and `festivalPhotoFor` handle that.
 
 **The block print** opens Home and every festival's Today (`.pk` in `index.html`,
-`festivalPrint`, `printHour` and `PrintScene` in `chrome.jsx`): one flat sky, a
-picture with its sky cut out, an ink band under it.
+`festivalPrint`, `printHour` and `PrintScene` in `chrome.jsx`): one flat sky, a real
+photo of the festival, then its print, a picture of the place with its sky cut out.
+
+- **The photo leads.** Every listed festival has a real photo (`festivalPhotos`) and a
+  print of its own place. The print is the extra touch: on Today the days to go stand
+  in the sky above it. A place must be recognisable at a glance by its landmarks.
 
 - The sky is a colour, never a gradient or a photo: red, pink, orange or teal by
   festival, ink at night, gold at sunrise, on the festival's own clock.
 - Words sit on the flat sky or the ink band, never on the picture.
 - It looks the same in Light and Dark. Titles keep their capitals ("Lights All Night").
-- A festival with no print shows its photo there, and the crowd when it has neither.
+- A picture that cannot load gives way to the next one, and the crowd stands in last.
 - Every other festival screen wears the same sky on its clock line and title:
   class `pk-top` on the header block, inside the frame's `.pk-frame[data-sky]`.
   Tools under it (lists, charts, the map) stay on paper. Past festivals is always night.

@@ -28,14 +28,25 @@ Selected by Jake on 2026-09-22 as interim flagship card art. Keep watching offic
 | `tomorrowland-2027.webp` | https://belgium.tomorrowland.com/en/welcome/ | Photo served by the festival's own site, read 2026-09-30. Direct asset: https://belgium.tomorrowland.com/assets/rXvZtSKVZXWcGbV5Qo_s1eYnTyd0ZaDD2pgSxzSfZUY/w:768/f:webp/czM6Ly93YW93LXNrcy1wcm9kdWN0aW9uLWZlc3RpdmFsLWJlbGdpdW0tYXNzZXRzLzIwMjYvcG9zdC1ldmVudC8xNzg0OTgyMzkzNzU4XzEwMDc3ZTcxLWY5OGMtNGU1MS1iNDdiLTI0MGZlZjVlN2I0NC5qcGdfMF84ODk2NjM2NTIzMzI4NjMyODA5LmpwZw.webp |
 | `ultra-miami-2026.webp` | https://ultramusicfestival.com/ | Photo served by the festival's own site, read 2026-09-30. Direct asset: https://mjb7fzbh9yu24bzq.public.blob.vercel-storage.com/ULTRA2026_0327_222209-7879_ALIVE.jpg |
 
-Added 2026-09-30 at Jake's request ("Need photos of the festivals under the photo section"), same interim status as the rows above: official provenance, not a licence. Each is resized to 960px on the long side, WebP q72. Electric Forest 2027 and Decadence Colorado 2026 keep the gradient: neither official site served a usable photo without printed text or poster art (checked 2026-09-30).
+Added 2026-09-30 at Jake's request ("Need photos of the festivals under the photo section"), same interim status as the rows above: official provenance, not a licence. Each is resized to 960px on the long side, WebP q72. Electric Forest 2027 kept the gradient then: its official site served no usable photo without printed text or poster art (checked 2026-09-30).
+
+Added 2026-12-29, when Jake asked for a real photo of every festival as its main picture. Same interim status: official provenance, not a licence.
+
+| File | Official source page | Direct asset / credit |
+|---|---|---|
+| `decadence-colorado-2026.webp` | https://decadencenye.com/experience/photo-gallery/ | Decadence Colorado crowd under the balloon drop, by That One Kid Nick, from the official photo gallery. Direct asset: https://decadencenye.com/wp-content/uploads/2019/09/49946648_2160818913985751_3354152059816378368_o-1.jpg |
+| `jackpot-2026.webp` | https://lasvegasweekly.com/ae/music/2026/dec/23/upping-the-ante-jackpot-festival-doubles-down-with/ | Jackpot Festival main stage at night, the festival's own press photo (marked courtesy in Las Vegas Weekly). Direct asset: https://media.lasvegasweekly.com/img/photos/2026/12/22/music_event_photo_courtesy.jpg |
+| `fvded-2027.webp` | https://discoversurreybc.com/events/fvded-in-the-park/ | FVDED in the Park main stage and crowd at night, from the city tourism office's event page. Direct asset: https://discoversurreybc.com/assets/featured-images/fvded-in-th-park-vancouver-tickets__FocusFillMaxWyIwLjAwIiwiMC4wMCIsMTAyNCwxMDI0XQ_QualityWzg1XQ.jpg |
+| `das-energi-2027.webp` | https://dasenergifestival.com/gallery/ | Das Energi main stage with flames, from the official photo gallery. Direct asset: https://dasenergifestival.com/wp-content/uploads/2026/05/das-energi-010.jpg |
+| `ubbi-dubbi-2027.webp` | https://pantherislandpavilion.com/past-events/ubbi-dubbi-festival-2019/ | Ubbi Dubbi 2019 crowd by the Trinity River, from the venue's own album. Direct asset: https://pantherislandpavilion.com/wp-content/uploads/ubbi7.jpg |
+| `lights-all-night-2026.webp` | https://lightsallnight.com/ | LAN 2025 main stage lasers over the crowd, file credit Sierra Potts. Direct asset: https://2026-lightsallnight-com.imgix.net/2026/07/59bcc742-raqkvccdfm-photo-2025-lan2025_experience_sierrapotts_02232004447.jpg |
+| `tomorrowland-winter-2027.webp` | https://winter.tomorrowland.com/en/ | Tomorrowland Winter 2026 daytime stage in the snow at Alpe d'Huez, file credit ww. Direct asset: https://winter.tomorrowland.com/assets/hladKlEWxpU_dnCn4KSuabV665xtPQ1Xf8oUyiAIusg/w:1280/f:webp/czM6Ly93YW93LXNrcy1wcm9kdWN0aW9uLWZlc3RpdmFsLXdpbnRlci1hc3NldHMvMjAyNi93ZWxjb21lLzI2MDMyMy0xNTU4MjYtdGwyNmZyLXd3LmpwZw.webp |
 
 ## List tiles (Item 6, 2026-10-18)
-`tiles/<id>.webp` are 168×168 center-square cuts of the cards above, WebP q78. They are drawn at 56 px in the festival list, and `data/festival-art.js` is their ledger. Two festivals have no card, so their tile was cut straight from an official image:
+`tiles/<id>.webp` are 168×168 center-square cuts of the cards above, WebP q78. They are drawn at 56 px in the festival list, and `data/festival-art.js` is their ledger. One festival had no card then, so its tile was cut straight from an official image:
 
 | Tile | Official source page | Direct asset / what was cut |
 |---|---|---|
-| `tiles/decadence-colorado-2026.webp` | https://decadencenye.com/ | https://decadencenye.com/wp-content/uploads/2026/08/Decadence_2026_Header.jpg. This is the 2026 "Digital City" header key art; the tile is the portrait panel only, with no text. The site serves no festival photo (checked 2026-09-30 and 2026-10-18). |
 | `tiles/electric-forest-2027.webp` | https://www.electricforestfestival.com/ | https://media.web.aegpresents.com/content/seo_images/738/QYrsNFGnojQynQbPI7XImXi6Mun0bzyLmbThefG0.jpg. This is the logo from the official share image. The site serves only the lineup poster and illustrations, so a photo is still owed. |
 
 ## Photo pass 2 (2026-11-14)
