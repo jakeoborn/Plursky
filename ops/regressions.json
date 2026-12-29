@@ -303,6 +303,7 @@
   {"id": "library-match-part-names", "commit": "this change", "what": "library matching took part of a name for the whole, so liking \"Ye\" matched Yellow Claw", "guards": ["verify:Spotify playlist gate"]},
   {"id": "ef-programme-as-acts", "commit": "this change", "what": "Electric Forest 2023 to 2025 listed yoga classes, talks and workshops as artists with sets", "guards": ["verify:Historical-editions gate"]},
   {"id": "festival-page-utc-today", "commit": "this change", "what": "a page rebuilt during a US festival's last night used the UTC date, said the festival was past and took its ticket links down", "guards": ["verify:Page status"]},
+  {"id": "timetable-source-shown", "commit": "this change", "what": "past years, festival pages, artist pages and the app's About sheet said where set times were read, which Jake asked to remove", "guards": ["test:test-past-pages", "test:test-festival-pages", "test:test-festival-faq", "test:test-past-festivals-ui"]},
   {"id": "commons-flags-unread-by-name", "commit": "this change", "what": "adding a photo by name took it as clean when Commons' deletion and permission flags could not be read", "guards": ["test:test-commons-photos"]},
   {"id": "live-bar-dark-on-dark", "commit": "this change", "what": "the live bar's act name was dark on dark in Light mode", "guards": ["test:test-appearance"]},
   {"id": "live-bar-over-tabs", "commit": "this change", "what": "on iPhones the live bar covered the top of the tab bar", "guards": ["test:test-appearance"]},

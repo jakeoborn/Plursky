@@ -164,7 +164,7 @@ try {
   // ACL has several past editions now; each row names its year.
   await openYear(2025);
   await page.getByRole("button", { name: /^Austin City Limits .*\b2025\b/ }).click();
-  await page.getByText("Official 2025 schedule", { exact: true }).waitFor({ timeout: 10000 });
+  await page.getByText("2025 schedule", { exact: true }).waitFor({ timeout: 10000 });
   await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
   const groups = [...new Set(acl.days.map(d => d.label.split(" · ")[0]))];
   for (const g of groups) ok(await page.getByRole("group", { name: g }).getByRole("button").count() === acl.days.filter(d => d.label.startsWith(g + " · ")).length, `ACL day tabs are not grouped under ${g}`);
@@ -306,100 +306,39 @@ try {
   await shot("4-edc-search");
   await page.getByRole("searchbox", { name: "Search artists" }).fill("");
 
-  // ── provenance ──
-  await page.getByRole("button", { name: "About this schedule" }).click();
-  const sheet = page.getByRole("dialog", { name: "About this schedule" });
-  await sheet.waitFor({ timeout: 5000 });
-  ok(await sheet.getByRole("link").count() === edc.provenance.captures.length, `provenance lists ${await sheet.getByRole("link").count()} captures, ledger has ${edc.provenance.captures.length}`);
-  ok(await sheet.getByText(edc.provenance.official.replace(/^https?:\/\//, "")).count() === 1, "provenance does not name the official source");
-  await shot("5-edc-provenance");
+  // ── the About sheet of a year with set times: what is left out, and never
+  // where the times were read or that they are official (Jake, 2026-12-29) ──
+  // One year per kind of record: archived pages, several graphics, undated
+  // posts, the app's own live schedule, a fan timetable, an article.
+  const SAID = /clashfinder|tryhumble|wayback|unofficial|community source|official|\bsource\b|read (in|from|off)|set times from|own (schedule|timetable|grid)/i;
+  await sheetSaysNoSource(page, edc.id);
+  await shot("5-edc-about");
   await page.keyboard.press("Escape");
-
-  // ── several graphics on one day: each source row reads differently ──
   const multi = Object.values(ED).find(e => (e.provenance.captures || []).some((c, i, all) =>
     c.kind === "graphic" && all.filter(x => x.kind === "graphic" && x.day === c.day).length > 1));
-  if (multi) {
-    await page.getByRole("button", { name: "Back", exact: true }).click();
-    await openYear(multi.year);
-    await page.locator("section", { has: page.getByRole("heading", { name: String(multi.year), exact: true }) })
-      .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === multi.id).festivalName) }).click();
-    await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    await page.getByRole("button", { name: "About this schedule" }).click();
-    const about = page.getByRole("dialog", { name: "About this schedule" });
-    await about.waitFor({ timeout: 5000 });
-    const rows = await about.getByRole("link").evaluateAll(as => as.map(a => a.parentElement.parentElement.textContent));
-    ok(rows.length === multi.provenance.captures.length && new Set(rows).size === rows.length,
-      `${multi.id}: the About sheet has ${rows.length} source rows, ${new Set(rows).size} distinct (ledger has ${multi.provenance.captures.length})`);
-    await shot("5b-multi-graphic-provenance");
-    await page.keyboard.press("Escape");
-  }
-
-  // ── undated Instagram posts: the sheet renders, no date shown ──
-  for (const id of ["dreamstate-socal-2023", "dreamstate-socal-2025"]) {
-    const ed = ED[id], undated = ed.provenance.captures.filter(c => c.kind === "graphic" && c.published == null);
-    ok(undated.length > 0, `${id}: expected undated Instagram sources`);
-    await page.getByRole("button", { name: "Back", exact: true }).click();
-    await openYear(ed.year);
-    await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
-      .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
-    await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    await page.getByRole("button", { name: "About this schedule" }).click();
-    const about = page.getByRole("dialog", { name: "About this schedule" });
-    await about.waitFor({ timeout: 5000 });
-    const rows = await about.getByRole("link").allTextContents();
-    ok(rows.length === ed.provenance.captures.length, `${id}: ${rows.length} source rows, ledger has ${ed.provenance.captures.length}`);
-    ok(!rows.some(t => /\b20\d\d\b|no printed date/.test(t)), `${id}: a source row shows the day it was read: ${rows.join(" | ")}`);
-    await shot(`5c-${id}-undated-provenance`);
-    await page.keyboard.press("Escape");
-  }
-
-  // ── a 2026 edition kept from the app's live schedule: says where it was
-  // read, and plainly when that was not the festival's own pages ──
-  for (const id of ["governors-ball-2026", "lost-lands-2026"]) {
+  for (const id of [...new Set([multi?.id, "dreamstate-socal-2023", "lollapalooza-2021", "lollapalooza-2010", "governors-ball-2026", "lost-lands-2026", "arc-2022", "summerfest-2023"].filter(Boolean))]) {
     const ed = ED[id];
-    ok(ed?.provenance?.extractionMethod === "live_dataset", `${id}: expected a live_dataset edition`);
+    ok(!!ed?.sets?.length, `${id}: expected an edition with set times`);
     if (!ed) continue;
-    const s = ed.provenance.sources.scheduleSource, site = new URL(s.url).hostname.replace(/^www\./, "");
     await page.getByRole("button", { name: "Back", exact: true }).click();
     await openYear(ed.year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
-      .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
+      .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).first().click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    const head = `${ed.year} schedule`;
-    ok(await page.getByText(head, { exact: true }).count() === 1, `${id}: the header does not read "${head}"`);
-    ok(await page.getByText(/^Official \d{4} schedule/).count() === 0, `${id}: a live-schedule edition is called official`);
+    ok(await page.getByText(new RegExp(`^${ed.year} schedule`)).count() === 1, `${id}: the header does not read "${ed.year} schedule"`);
+    const notes = await page.locator("[data-edition-notes]").allInnerTexts();
+    ok(!SAID.test(notes.join(" ")) && await page.locator("[data-edition-notes] a").count() === 0, `${id}: a note says where the times were read: ${notes.join(" ").slice(0, 200)}`);
+    await sheetSaysNoSource(page, id);
+    await shot(`5b-${id}-about`);
+    await page.keyboard.press("Escape");
+  }
+  async function sheetSaysNoSource(page, id) {
     await page.getByRole("button", { name: "About this schedule" }).click();
     const about = page.getByRole("dialog", { name: "About this schedule" });
     await about.waitFor({ timeout: 5000 });
-    const text = (await about.locator("[data-live-dataset-source]").textContent()) || "";
-    ok(/Plursky showed while the festival was on/.test(text) && (s.official ? /the festival's own schedule\./.test(text) : text.includes(`read from ${site}.`)),
-      `${id}: the About sheet says "${text.slice(0, 200)}"`);
-    ok(!/Wayback/.test((await about.textContent()) || ""), `${id}: the About sheet claims a Wayback archive`);
-    ok(await about.getByRole("link").count() === (s.official ? 1 : 0), `${id}: the About sheet links ${await about.getByRole("link").count()} sources (want ${s.official ? 1 : 0}: only the festival's own page is linked)`);
-    await shot(`5d-${id}-live-provenance`);
-    await page.keyboard.press("Escape");
-  }
-
-  // ── a year read from a fan timetable or an article: the sheet names the
-  // source and never the day it was read ──
-  for (const id of ["arc-2022", "arc-2021"]) {
-    const src = ED[id]?.provenance?.source;
-    ok(!!src?.fetchedAt, `${id}: expected an edition with a read date to hide`);
-    if (!src) continue;
-    await page.getByRole("button", { name: "Back", exact: true }).click();
-    await openYear(ED[id].year);
-    await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
-      .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
-    await page.locator("[data-edition-cover]").waitFor({ timeout: 10000 });
-    ok(!/clashfinder|tryhumble|fan-made|unofficial|every source/i.test(await page.locator(".hist-page").innerText()), `${id}: the page names its source outside the About sheet`);
-    await page.getByRole("button", { name: /^About this (schedule|lineup)$/ }).click();
-    const about = page.getByRole("dialog", { name: /^About this (schedule|lineup)$/ });
-    await about.waitFor({ timeout: 5000 });
-    const text = (await about.textContent()) || "";
-    ok(await about.getByRole("link").count() > 0, `${id}: the About sheet links no source`);
-    ok(!/\bread (in )?([A-Z][a-z]+ \d|\d)/.test(text), `${id}: the About sheet says when we read the source: ${text.slice(0, 300)}`);
-    await page.keyboard.press("Escape");
-    ok(await page.getByText(/\(noted /).count() === 0, `${id}: a note says when we wrote it`);
+    const text = (await about.locator("[data-about-edition]").innerText()) || "";
+    ok(text.length > 40 && !SAID.test(text), `${id}: the About sheet says where the times were read: ${text.slice(0, 300)}`);
+    ok(await about.getByRole("link").count() === 0, `${id}: the About sheet links ${await about.getByRole("link").count()} sources`);
   }
 
   // ── lineup_only fixture: names, no times, no day tabs ──
@@ -502,8 +441,8 @@ try {
     await page.locator("section", { has: page.getByRole("heading", { name: "2014", exact: true }) })
       .getByRole("button", { name: /^Coachella/ }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    ok(await page.getByText("Official 2014 schedule · some stages", { exact: true }).count() === 1, "Coachella 2014's header does not say some stages");
-    const note = page.getByText(/Not every stage is here yet\. The official schedule also listed Heineken House \(both weekends\) and Do Lab \(Weekend 1\)/);
+    ok(await page.getByText("2014 schedule · some stages", { exact: true }).count() === 1, "Coachella 2014's header does not say some stages");
+    const note = page.getByText(/Not every stage is here yet\. Set times for Heineken House \(both weekends\) and Do Lab \(Weekend 1\) are missing/);
     ok(await note.count() === 1, "Coachella 2014 does not name Heineken House and the Weekend 1 Do Lab as missing");
     await shot("selected-stages-coachella-2014");
   }

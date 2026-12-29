@@ -428,7 +428,7 @@ function _histShortRange(days) {
 
 // A tile's foot line, short so the act names carry the tile: "3 days · 240
 // sets" or "120 acts · lineup only". No "unofficial" label (Jake, 2026-12-11:
-// "Don't say unofficial"); the source is named inside the year.
+// "Don't say unofficial"), and no source named anywhere (2026-12-29).
 const _histTileLine = e => e.completeness === "lineup_only"
   ? `${e.counts.artists} acts · lineup only`
   : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
@@ -745,135 +745,50 @@ function _HistLibrary({ state, setState }) {
   );
 }
 
-const _HIST_METHOD = {
-  structured_html: "Read from the festival's official set-times pages",
-  official_lineup_html: "Read from the festival's official lineup page (its set times were never archived)",
-  official_image_transcription: "Transcribed from the festival's official schedule graphics, checked block by block",
-  official_sources: "From the festival's official set-times pages and schedule graphics, checked row by row",
-};
-// An unofficial source's kind, in the words the About sheet uses ("From …").
-const _HIST_UNOFFICIAL = {
-  fan_timetable: n => n, press: n => `an article on ${n}`, wikipedia: () => "Wikipedia",
+// What a reader has to know to read the record right: what is left out, and
+// which day was cancelled. Never where the set times were read, and never a
+// claim that they are official (Jake, 2026-12-29: "just list the info"). A
+// lineup with no set times still says where the lineup was read.
+const _HIST_LINEUP_FROM = {
+  press: n => `an article on ${n}`, wikipedia: () => "Wikipedia",
   social: n => `a post on ${n}`, poster: n => `a lineup poster found on ${n}`,
-  festival_site: n => `the festival's own timetable on ${n}`,
-  schedule_graphic: n => `the festival's printed set times, as posted on ${n}`,
 };
 
-function _HistProvenance({ edition, onClose }) {
-  const p = edition.provenance || {};
-  const dayLabel = n => edition.days.find(d => d.day === n)?.label || `Day ${n}`;
-  const link = { color: "var(--signal-ink)", overflowWrap: "anywhere" };
-  if (p.extractionMethod === "live_dataset") {
-    // The schedule the app showed while the festival was on, kept after it.
-    // Say where that schedule was read, and plainly when it wasn't the
-    // festival's own pages.
-    const s = p.sources?.scheduleSource || {};
-    let site = "";
-    try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
-    const n = (p.unconfirmed || []).length;
-    return (
-      <FieldSheet title="About this schedule" onClose={onClose}>
-        <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: "21px" }}>
-          <p data-live-dataset-source style={{ margin: 0, color: "var(--text-2)" }}>
-            This is the {edition.year} schedule Plursky showed while the festival was on, kept here now that it's over. {s.official ? "It was read from the festival's own schedule." : `It was read from ${site || "another site"}.`} Artist and stage names appear as that schedule printed them. Non-music activities are left out.{n ? ` ${n} ${n === 1 ? "set" : "sets"} with no confirmed time ${n === 1 ? "is" : "are"} left out.` : ""}
-          </p>
-          <div>
-            <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
-            {s.official && s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{site}</a> : <div>{site}</div>}
-          </div>
-        </div>
-      </FieldSheet>
-    );
-  }
-  if (p.unofficial) {
-    // Say where it came from, plainly, before anything else.
-    const s = p.source || {}, site = (s.publisher || s.site || "").replace(/^www\./, "");
-    const from = (_HIST_UNOFFICIAL[s.kind] || (n => n))(s.kind === "fan_timetable" && s.site === "clashfinder.com" ? "Clashfinder" : site);
-    const day = d => d ? _histDate(d, { month: "short", day: "numeric", year: "numeric" }) : "";
-    // A timetable keeps the times its source printed; a lineup has none.
-    const timed = edition.sets?.length > 0;
-    return (
-      <FieldSheet title={timed ? "About this schedule" : "About this lineup"} onClose={onClose}>
-        <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: "21px" }}>
-          {timed ? (
-            <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>
-              {s.kind === "festival_site"
-                ? `From ${from}, read after the festival rather than archived at the time.`
-                : s.kind === "schedule_graphic"
-                  ? `Set times from ${from}, read twice and checked against each other.${s.heldOut ? ` ${s.heldOut}` : ""}`
-                  : `Set times from ${from}.`} Artist names, stages and times appear as the source printed them, and non-music activities are left out.
-            </p>
-          ) : (
-            <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>
-              Lineup from {from}.{s.scope === "partial" ? " It names only part of the lineup." : ""}{edition.undated ? " It prints no days, so acts are not split by day." : ""} Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out.
-            </p>
-          )}
-          {timed && p.billedWithoutTime && (() => {
-            const b = p.billedWithoutTime, ls = b.lineupSource || {}, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
-            // An act whose lineup names its stage stays on that stage with no
-            // time (onStage); any other is under "No set time found".
-            const on = b.onStage || 0, one = b.acts === 1;
-            return (
-              <p data-billed-without-time style={{ margin: 0, color: "var(--text-2)" }}>
-                {one ? "One act" : `${b.acts} acts`} on the lineup from {lsite || "another source"} {on && on === b.acts
-                  ? `${one ? "has" : "have"} no time on that timetable, so ${one ? "it is listed on its stage" : "they are listed on their stages"} with no time.`
-                  : `${one ? "is" : "are"} not on that timetable, so ${on ? `${on} ${on === 1 ? "is" : "are"} listed on ${on === 1 ? "its stage" : "their stages"} with no time and the rest are` : one ? "it is" : "they are"} listed under “No set time found”.`}
-              </p>
-            );
-          })()}
-          {(p.cancelledDays || []).map(c => (
-            <p key={c.date} data-cancelled-day={c.date} style={{ margin: 0, color: "var(--text-2)" }}>
-              {c.weekday}, {day(c.date)} was cancelled ({c.reason}), so the acts billed for it are left out. <a href={c.source?.url} target="_blank" rel="noopener noreferrer" style={link}>{c.source?.publisher || c.source?.site}</a>{c.source?.published ? `, ${day(c.source.published)}` : ""}
-            </p>
-          ))}
-          <div>
-            <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
-            <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{s.title || site}</a>
-            <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[site, s.published && `published ${day(s.published)}`].filter(Boolean).join(" · ")}</div>
-          </div>
-          {timed && p.billedWithoutTime?.lineupSource?.url && (() => {
-            const ls = p.billedWithoutTime.lineupSource, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
-            return (
-              <div data-lineup-source>
-                <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Lineup source</div>
-                <a href={ls.url} target="_blank" rel="noopener noreferrer" style={link}>{ls.title || lsite}</a>
-                <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[lsite, ls.published && `published ${day(ls.published)}`].filter(Boolean).join(" · ")}</div>
-              </div>
-            );
-          })()}
-        </div>
-      </FieldSheet>
-    );
-  }
+function _HistAbout({ edition, onClose }) {
+  const p = edition.provenance || {}, s = p.source || {};
+  const link = { color: "var(--signal-ink)", overflowWrap: "anywhere" }, soft = { margin: 0, color: "var(--text-2)" };
+  const day = d => d ? _histDate(d, { month: "short", day: "numeric", year: "numeric" }) : "";
+  const timed = edition.sets?.length > 0;
+  const site = (s.publisher || s.site || "").replace(/^www\./, "");
+  const n = (p.unconfirmed || []).length, b = p.billedWithoutTime, one = b?.acts === 1;
+  const links = timed ? [] : p.unofficial ? [[s.url, s.title || site]]
+    : (p.captures || []).filter(c => c.archivedUrl).map(c => [c.archivedUrl, "Official lineup page"]);
   return (
-    <FieldSheet title="About this schedule" onClose={onClose}>
-      <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: "21px" }}>
-        <p style={{ margin: 0, color: "var(--text-2)" }}>
-          {_HIST_METHOD[p.extractionMethod] || "From the festival's official schedule"}{p.extractionMethod === "official_sources"
-            ? ". Pages are as archived by the Wayback Machine. Where the festival's own copy was not archived, its official graphic is a re-hosted copy, named below. "
-            : ", as archived by the Wayback Machine. "}
-          Artist and stage names appear exactly as printed{(p.captures || []).some(c => c.stagesAs) ? ", except where a source notes otherwise" : ""}. Non-music activities are left out.
+    <FieldSheet title={timed ? "About this schedule" : "About this lineup"} onClose={onClose}>
+      <div data-about-edition style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: "21px" }}>
+        {!timed && (
+          <p style={soft}>
+            Lineup from {p.unofficial ? (_HIST_LINEUP_FROM[s.kind] || (x => x))(site) : "the festival's official lineup page"}.{s.scope === "partial" ? " It names only part of the lineup." : ""}{edition.undated ? " It has no days, so acts are not split by day." : ""}
+          </p>
+        )}
+        <p style={soft}>
+          {timed ? "Times are local to the festival, and what was played on the night may have differed." : "Set times are not shown."} Non-music activities are left out.{s.heldOut ? ` ${s.heldOut}` : ""}{n ? ` ${n} ${n === 1 ? "set" : "sets"} with no confirmed time ${n === 1 ? "is" : "are"} left out.` : ""}
         </p>
-        {p.official && <div><div style={{ fontSize: 13, color: "var(--text-2)" }}>Official source</div><div style={{ overflowWrap: "anywhere" }}>{p.official.replace(/^https?:\/\//, "")}</div></div>}
-        {(p.captures || []).length > 0 && (
-          <div>
-            <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>{p.extractionMethod === "official_sources" ? "Sources" : "Archived captures"}</div>
-            {(p.captures || []).map((c, i, all) => {
-              // A day with several graphics from one post numbers them, so
-              // three "Official graphic" rows can be told apart.
-              const same = all.filter(x => x.kind === "graphic" && x.day === c.day);
-              const nth = same.length > 1 ? ` ${same.indexOf(c) + 1} of ${same.length}` : "";
-              return (
-              <div key={i} style={{ padding: "8px 0", borderBottom: "1px solid var(--line)" }}>
-                <div style={{ fontWeight: 600 }}>{c.day ? dayLabel(c.day) : "All days"}</div>
-                {c.archivedUrl && <a href={c.archivedUrl} target="_blank" rel="noopener noreferrer" style={link}>{c.page === "lineup" ? "Lineup page" : "Set-times page"}</a>}
-                {c.imageArchivedUrl && <div><a href={c.imageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule graphic</a></div>}
-                {c.pageArchivedUrl && <div><a href={c.pageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule page</a></div>}
-                {c.kind === "graphic" && <div><a href={c.foundAt} target="_blank" rel="noopener noreferrer" style={link}>Official graphic{nth} · {c.rehostedBy}</a></div>}
-                {c.stagesAs && <div style={{ fontSize: 13, color: "var(--text-2)", marginTop: 2 }}>This graphic styles its stage names {Object.keys(c.stagesAs).join(", ")}; they are shown as the festival's other days print them.</div>}
-              </div>
-              );
-            })}
+        {timed && b && (
+          <p data-billed-without-time style={soft}>
+            {one ? "One act" : `${b.acts} acts`} on the lineup {one ? "has" : "have"} no set time here and {one ? "is" : "are"} listed without one.
+          </p>
+        )}
+        {(p.cancelledDays || []).map(c => (
+          <p key={c.date} data-cancelled-day={c.date} style={soft}>
+            {c.weekday}, {day(c.date)} was cancelled ({c.reason}), so the acts billed for it are left out.
+          </p>
+        ))}
+        {links.length > 0 && (
+          <div data-lineup-source>
+            <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Lineup source</div>
+            {links.map(([u, l], i) => <div key={i}><a href={u} target="_blank" rel="noopener noreferrer" style={link}>{l}</a></div>)}
+            {p.unofficial && <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[site, s.published && `published ${day(s.published)}`].filter(Boolean).join(" · ")}</div>}
           </div>
         )}
       </div>
@@ -1272,9 +1187,9 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const ups = React.useMemo(() => _histUps(e, climbRes.status === "ready" && climbRes.data ? climbRes.data[meta.id] : null), [e, climbRes, meta.id]);
   const lineupOnly = meta.completeness === "lineup_only";
   const lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
-  // Only a schedule read from the festival itself says "Official"; where any
-  // record was read is in the (i) sheet.
-  const frozen = `${meta.unofficialSource || meta.liveSource ? "" : "Official "}${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? " · some stages" : ""}`;
+  // A schedule never says "Official" (its source is not shown anywhere); only
+  // a lineup read from the festival itself does.
+  const frozen = `${lineupOnly && !meta.unofficialSource ? "Official " : ""}${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? " · some stages" : ""}`;
 
   const view = React.useMemo(() => {
     if (!e) return null;
@@ -1288,7 +1203,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   }, [e]);
 
   const infoBtn = (
-    <button onClick={() => setAbout(true)} aria-label="About this schedule" style={fieldIconBtn}>
+    <button onClick={() => setAbout(true)} aria-label={lineupOnly ? "About this lineup" : "About this schedule"} style={fieldIconBtn}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11 V16.5 M12 7.6 V7.5"/></svg>
     </button>
   );
@@ -1297,18 +1212,18 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const time = s => s.billStart ? `Bill from ${fmt12(s.billStart)}` : s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
   // The edition's dated notes that bear on what is on screen: edition-wide
   // ones always, a day's own only on that day (all of them while searching).
-  const notes = (e?.notes || []).filter(n => !n.days || query || n.days.includes(day));
-  // selected_stages: name what the official schedule had that is not here,
+  const notes = (e?.notes || []).filter(n => !n.sourceOnly && (!n.days || query || n.days.includes(day)));
+  // selected_stages: name what is not here,
   // on every day, so a missing stage never reads as "nothing played there".
   const missing = e?.coverage?.missing || [];
-  if (missing.length) notes.unshift({ text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.` });
+  if (missing.length) notes.unshift({ text: `Not every stage is here yet. Set times for ${_histMissingList(missing)} are missing.` });
   if (e?.partial) notes.unshift(e.partial);
-  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({ text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act." });
+  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({ text: "\u201CBill from\u201D is the start of a bill several acts shared." });
   const noteBlock = notes.length > 0 && (
     <div data-edition-notes style={{ margin: "8px 0 4px", display: "grid", gap: 6 }}>
       {notes.map((n, i) => (
         <p key={i} style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
-          {n.text}{n.report && <> <a href={n.report} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)" }}>{n.report.split("/")[2].replace(/^www\./, "")}</a></>}
+          {n.text}
         </p>
       ))}
     </div>
@@ -1492,7 +1407,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
             <PhotoCreditLink style={{ paddingTop: 20 }} />
           </div>
         </ScrollBody>
-        {about && e && <_HistProvenance edition={e} onClose={() => setAbout(false)} />}
+        {about && e && <_HistAbout edition={e} onClose={() => setAbout(false)} />}
       </div>
     </ScreenFrame>
   );

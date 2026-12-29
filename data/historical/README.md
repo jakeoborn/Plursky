@@ -1002,7 +1002,9 @@ Then, for any path:
 For years where no official page or graphic survives, a lineup may come from
 somewhere else: a fan-made Clashfinder timetable, a news article, Wikipedia, a
 social post or a poster. Jake approved this on 2026-11-27, provided every such
-year says where its lineup came from. An unofficial lineup
+year says where its lineup came from. The site and the app
+never show where set times were read (Jake, 2026-12-29); this folder keeps that
+record. A lineup with no set times still shows its source. An unofficial lineup
 (method `unofficial_lineup`) is always `lineup_only`: an article, a poster or
 a post is not trusted for set times, and the gate refuses one that tries to
 make a schedule.

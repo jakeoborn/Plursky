@@ -122,55 +122,26 @@ const familyOf = fid => INDEX.filter(e => e.festivalId === fid).sort((a, b) => b
 // The festival's newest /f/ page (its upcoming or latest edition), if it has one.
 const festPageFor = fid => [...FEST_PAGES].filter(id => new RegExp(`^${fid.replace(/[-]/g, '\\-')}-\\d{4}$`).test(id)).sort().pop() || null;
 
-// What the source is, said once, under Sources. Same wording rules as the /f/
-// pages' editionSummary: a billing line is an ACT, never "artists".
-function sourceSentence(row, ed) {
-  const pv = ed.provenance || {};
-  const lineupOnly = row.completeness === 'lineup_only';
-  const un = row.unofficialSource;
-  if (lineupOnly) return un
-    ? `The lineup is from ${esc(un.name)}. Set times were not verified for this edition.`
-    : `The lineup is from the festival's official lineup. Set times were not verified for this edition.`;
-  // A schedule graphic is read twice; a slot the readings disagreed on is
-  // named as missing, never left to read as if it never happened.
-  if (un && un.kind === 'schedule_graphic') return `The day, stage and time of each set are from the festival's printed set times, as posted on ${esc(un.name)}, read twice and checked against each other.${pv.source?.heldOut ? ` ${esc(pv.source.heldOut)}` : ''}`;
-  if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
-  if (un) {
-    const b = pv.billedWithoutTime, ls = b?.lineupSource || {};
-    // An act whose lineup names its stage stays on that stage with no time
-    // (onStage); any other is under "No set time found".
-    const on = b?.onStage || 0, one = b?.acts === 1;
-    const more = b ? ` ${one ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${on && on === b.acts ? `${one ? 'has' : 'have'} no time on that timetable, so ${one ? 'it is listed on its stage' : 'they are listed on their stages'} with no time.` : `${one ? 'is' : 'are'} not on that timetable, so ${on ? `${on} ${on === 1 ? 'is' : 'are'} listed on ${on === 1 ? 'its stage' : 'their stages'} with no time and the rest are` : one ? 'it is' : 'they are'} listed under “No set time found”.`}` : '';
-    const bill = (ed.sets || []).some(s => s.billStart) ? ' “Bill from” is the start of a bill several acts shared; the source gives no time for each act.' : '';
-    return `The day, stage and time of each set are from ${esc(un.name)}.${bill}${ed.partial ? ` ${esc(ed.partial.text)}` : ''}${(ed.notes || []).filter(n => n.report).map(n => ` ${esc(n.text)}`).join('')}${more}`;
-  }
-  if (row.liveSource) return `This is the schedule Plursky showed during the festival, read from ${row.liveSource.official ? "the festival's own schedule" : esc(row.liveSource.site)}.`;
-  if (!(ed.sets || []).some(s => s.start)) return `The day and stage of each set are as the festival's official schedule printed them, without set times.`;
-  const miss = row.missingStages?.length ? ` Selected stages: the official schedule also listed ${listJoin(row.missingStages.map(m => `${esc(m.stage)} (${esc(m.when)})`))}, not included yet.` : '';
-  return `The day, stage and time of each set are as the festival's official schedule printed them.${miss}`;
-}
-
-// The intro's last words: what a reader has to know about the record itself.
-// Where it was read is under Sources, so only a schedule the festival printed
-// says so here.
+// What a reader has to know to read the record right: which stages, slots or
+// times are not here. Never where the set times were read, and never a claim
+// that they are official (Jake, 2026-12-29: "just list the info"). A lineup
+// with no set times still links its own source, below.
 function introNote(row, ed) {
   const un = row.unofficialSource;
-  if (row.completeness === 'lineup_only') return un ? 'Set times were not verified for this edition.' : sourceSentence(row, ed);
-  if (row.liveSource) return 'This is the schedule Plursky showed during the festival.';
-  if (!un || un.kind === 'festival_site') return un ? "The day, stage and time of each set are from the festival's own timetable." : sourceSentence(row, ed);
-  return [ed.provenance?.source?.heldOut, ed.partial?.text, ...(ed.notes || []).filter(n => n.report).map(n => n.text)].filter(Boolean).map(esc).join(' ');
+  if (row.completeness === 'lineup_only') return un ? 'Set times were not verified for this edition.'
+    : "The lineup is from the festival's official lineup. Set times were not verified for this edition.";
+  const miss = row.missingStages?.length ? `Some stages only: set times for ${listJoin(row.missingStages.map(m => `${m.stage} (${m.when})`))} are not included yet.` : '';
+  const bill = (ed.sets || []).some(s => s.billStart) ? '“Bill from” is the start of a bill several acts shared.' : '';
+  return [miss, ed.provenance?.source?.heldOut, ed.partial?.text, ...(ed.notes || []).filter(n => n.report).map(n => n.text), bill].filter(Boolean).map(esc).join(' ');
 }
 
-// Every source link the edition records, deduplicated, archive copies first.
+// A lineup-only edition's source links, deduplicated, archive copies first.
 function sourceLinks(ed) {
   const pv = ed.provenance || {}, out = new Map();
   const add = (url, label) => { if (/^https?:\/\/[^\s"<>]+$/.test(url || '') && !out.has(url)) out.set(url, label); };
   if (pv.source?.url) add(pv.source.url, pv.source.title || pv.source.publisher || pv.source.site);
   for (const c of pv.captures || []) add(c.archivedUrl || c.url || c.pageUrl, c.archivedUrl ? 'Archived official page' : 'Source page');
   if (typeof pv.official === 'string') add(pv.official, 'Official site');
-  if (pv.billedWithoutTime?.lineupSource?.url) add(pv.billedWithoutTime.lineupSource.url, pv.billedWithoutTime.lineupSource.title || 'Lineup source');
-  // The reports a note or a corrected stage rests on.
-  for (const n of ed.notes || []) if (n.report) add(n.report, `Report on ${new URL(n.report).hostname.replace(/^www\./, '')}`);
   return [...out].slice(0, 12);
 }
 
@@ -339,7 +310,7 @@ ${folded ? findBox('Find a set') + '\n' : ''}${ed.days.map(d => {
       // untimed, or one misprinted range) is listed on its stage, untimed,
       // after the timed sets: never dropped and never given a time.
       const untimedDay = sets.every(s => !s.start && !s.billStart);
-      const untimedNote = untimedDay ? '    <p class="note">The source lists this day by stage, without set times.</p>\n' : '';
+      const untimedNote = untimedDay ? '    <p class="note">This day is listed by stage, without set times.</p>\n' : '';
       const body = sts.map(st => {
         const rows = sets.filter(s => s.stageId === st);
         const head = `<h4>${esc(stageName.get(st) || 'Stage')}</h4>`;
@@ -421,11 +392,12 @@ ${festPage && festPageYear > year && !fam.some(e => e.id === festPage) ? `      
     </ul>
 ${shared}  </section>`;
 
-  const links = sourceLinks(ed);
-  const sources = `
+  // Only a year with no set times names where its lineup was read.
+  const links = timed ? [] : sourceLinks(ed);
+  const sources = timed ? '' : `
   <section aria-labelledby="src-h">
-    <h2 id="src-h">Sources</h2>
-    <p class="note">${sourceSentence(row, ed)}</p>
+    <h2 id="src-h">Lineup source</h2>
+    <p class="note">The lineup is from ${row.unofficialSource ? esc(row.unofficialSource.name) : "the festival's official lineup"}.</p>
 ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a href="${esc(u)}" rel="nofollow noopener">${esc(l || u)}</a></li>`).join('\n')}\n    </ul>` : ''}
   </section>`;
 
