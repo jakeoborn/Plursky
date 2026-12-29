@@ -546,6 +546,29 @@ try {
   }
   check(true, 'names audit ran');
 
+  // The live bar only shows beside a stage (here through the app's own debug flag), so no screen above
+  // has it. It is dark in both modes: in Light its act name was dark on dark.
+  for (const pick of ['dark', 'light']) {
+    const { ctx, page } = await open({ pick, extra: { 'plursky-debug-live': 'true' } });
+    const bar = await page.waitForSelector('[data-live-bar]', { timeout: 15000 }).catch(() => null);
+    check(!!bar, `live bar (${pick}): not shown beside a live stage`);
+    if (bar) {
+      const text = await bar.innerText();
+      check(/LIVE ·/.test(text) && /CAPTURE/.test(text) && text.trim().split('\n').length >= 3, `live bar (${pick}): expected a stage, an act and CAPTURE, got ${JSON.stringify(text)}`);
+      await page.clock.runFor(1000); await page.waitForTimeout(500);
+      const a = await audit(page), inBar = (t) => t && text.replace(/\s+/g, ' ').includes(t.replace(/\s+/g, ' '));
+      const low = [...a.fails, ...(await mediaContrast(page, a.mediaBoxes))].filter(f => inBar(f.t));
+      check(!low.length, `live bar (${pick}): ${low.map(f => `"${f.t}" ${f.cr}:1`).join(', ')}`);
+    }
+    // On an iPhone the tab bar is taller by the home indicator's space.
+    const cdp = await ctx.newCDPSession(page);
+    await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 59, bottom: 34 } });
+    await page.waitForTimeout(200);
+    const over = await page.evaluate(() => { const b = document.querySelector('[data-live-bar]')?.getBoundingClientRect(), t = document.querySelector('.ps-tabbar')?.getBoundingClientRect(); return b && t ? { by: Math.round(b.bottom - t.top), tab: Math.round(t.height) } : null; });
+    check(over && over.tab >= 80 && over.by <= 0, `live bar (${pick}): with a home indicator it covers the tab bar (${JSON.stringify(over)})`);
+    await ctx.close();
+  }
+
   // ── Rules ─────────────────────────────────────────────────────────────────
   {
     const scen = async (scheme, pick, expect, why, noSignal = false) => { const o = await open({ scheme, pick, query: 'tab=me', ready: '[data-appearance-row]', noSignal }); check((await modeOf(o.page)) === expect, `rule: ${why}: expected ${expect}, got ${await modeOf(o.page)}`); return o; };

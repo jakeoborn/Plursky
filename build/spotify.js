@@ -19027,234 +19027,241 @@ function NowPlayingBar() {
   try {
     checkinSeen = localStorage.getItem("plursky_live_checkin_seen_v1") === "1";
   } catch {}
-  return React.createElement("div", {
-    style: {
-      position: "fixed",
-      bottom: 64,
-      left: 8,
-      right: 8,
-      zIndex: 900,
-      borderRadius: 16,
-      overflow: "hidden",
-      background: "rgba(var(--shade-rgb),0.92)",
-      backdropFilter: "blur(20px)",
-      WebkitBackdropFilter: "blur(20px)",
-      boxShadow: `0 8px 32px rgba(var(--shade-rgb),0.4), inset 0 0 0 1px rgba(var(--ink-rgb),0.08), 0 0 20px rgba(var(--signal-rgb),0.2)`,
-      padding: "10px 14px",
-      animation: "song-fade-in 0.4s ease-out"
-    }
-  }, liveState.artist && (() => {
-    var nowMin = typeof toNightMin === "function" && NOW?.time ? toNightMin(NOW.time) : 0;
-    var startMin = typeof toNightMin === "function" ? toNightMin(liveState.artist.start) : 0;
-    var endMin = typeof toNightMin === "function" ? toNightMin(liveState.artist.end) : 1;
-    var total = Math.max(1, endMin - startMin);
-    var elapsed = Math.max(0, nowMin - startMin);
-    var pct = Math.min(1, elapsed / total);
-    var minsLeft = Math.max(0, Math.round(total - elapsed));
-    return React.createElement("div", {
+  return (React.createElement("div", {
+      className: "media-scope",
+      "data-live-bar": true,
       style: {
-        position: "absolute",
-        top: 0,
-        left: 0,
-        right: 0,
-        height: 3,
+        "--signal-ink": "#88D7C8",
+        "--signal-rgb": "136,215,200",
+        "--success": "#3DF5A0",
+        "--on-success": "#152624",
+        position: "fixed",
+        bottom: "calc(64px + max(10px, env(safe-area-inset-bottom, 0px)))",
+        left: 8,
+        right: 8,
+        zIndex: 900,
+        borderRadius: 16,
         overflow: "hidden",
-        borderRadius: "16px 16px 0 0"
+        background: "rgba(var(--shade-rgb),0.92)",
+        backdropFilter: "blur(20px)",
+        WebkitBackdropFilter: "blur(20px)",
+        boxShadow: `0 8px 32px rgba(var(--shade-rgb),0.4), inset 0 0 0 1px rgba(var(--ink-rgb),0.08), 0 0 20px rgba(var(--signal-rgb),0.2)`,
+        padding: "10px 14px",
+        animation: "song-fade-in 0.4s ease-out"
+      }
+    }, liveState.artist && (() => {
+      var nowMin = typeof toNightMin === "function" && NOW?.time ? toNightMin(NOW.time) : 0;
+      var startMin = typeof toNightMin === "function" ? toNightMin(liveState.artist.start) : 0;
+      var endMin = typeof toNightMin === "function" ? toNightMin(liveState.artist.end) : 1;
+      var total = Math.max(1, endMin - startMin);
+      var elapsed = Math.max(0, nowMin - startMin);
+      var pct = Math.min(1, elapsed / total);
+      var minsLeft = Math.max(0, Math.round(total - elapsed));
+      return React.createElement("div", {
+        style: {
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: 3,
+          overflow: "hidden",
+          borderRadius: "16px 16px 0 0"
+        }
+      }, React.createElement("div", {
+        style: {
+          width: `${pct * 100}%`,
+          height: "100%",
+          background: "var(--signal)",
+          borderRadius: "0 3px 3px 0",
+          transition: "width 30s linear",
+          boxShadow: "0 0 8px rgba(var(--signal-rgb),0.6)"
+        }
+      }), minsLeft > 0 && minsLeft <= 10 && React.createElement("div", {
+        className: "mono",
+        style: {
+          position: "absolute",
+          right: 6,
+          top: 5,
+          fontSize: 8,
+          letterSpacing: 1,
+          color: stageColor,
+          fontWeight: 800,
+          textShadow: "0 1px 4px rgba(var(--shade-rgb),0.8)"
+        }
+      }, minsLeft, "M LEFT"));
+    })(), React.createElement("div", {
+      style: {
+        display: "flex",
+        alignItems: "center",
+        gap: 10
       }
     }, React.createElement("div", {
       style: {
-        width: `${pct * 100}%`,
-        height: "100%",
-        background: "var(--signal)",
-        borderRadius: "0 3px 3px 0",
-        transition: "width 30s linear",
-        boxShadow: "0 0 8px rgba(var(--signal-rgb),0.6)"
+        flex: 1,
+        minWidth: 0
       }
-    }), minsLeft > 0 && minsLeft <= 10 && React.createElement("div", {
+    }, React.createElement("div", {
+      style: {
+        display: "flex",
+        alignItems: "center",
+        gap: 6,
+        marginBottom: 3
+      }
+    }, React.createElement("div", {
+      style: {
+        width: 6,
+        height: 6,
+        borderRadius: 6,
+        background: "var(--alert)",
+        animation: "pulse 2s infinite"
+      }
+    }), React.createElement("span", {
       className: "mono",
       style: {
-        position: "absolute",
-        right: 6,
-        top: 5,
         fontSize: 8,
-        letterSpacing: 1,
-        color: stageColor,
-        fontWeight: 800,
-        textShadow: "0 1px 4px rgba(var(--shade-rgb),0.8)"
+        letterSpacing: 1.4,
+        fontWeight: 700,
+        color: stageColor
       }
-    }, minsLeft, "M LEFT"));
-  })(), React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 10
-    }
-  }, React.createElement("div", {
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 6,
-      marginBottom: 3
-    }
-  }, React.createElement("div", {
-    style: {
-      width: 6,
-      height: 6,
-      borderRadius: 6,
-      background: "var(--alert)",
-      animation: "pulse 2s infinite"
-    }
-  }), React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 8,
-      letterSpacing: 1.4,
-      fontWeight: 700,
-      color: stageColor
-    }
-  }, "LIVE · ", (liveState.stage?.name || CFG.shortName || CFG.brand || "").toUpperCase(), liveState.usersHere > 1 ? ` · ${liveState.usersHere} HERE` : "")), liveState.artist && React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 14,
-      color: "var(--ink)",
-      lineHeight: 1.2,
-      overflow: "hidden",
-      textOverflow: "ellipsis",
-      whiteSpace: "nowrap"
-    }
-  }, liveState.artist.name), displaySong && React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 8,
-      letterSpacing: 0.6,
-      color: "var(--text-3)",
-      marginTop: 2,
-      overflow: "hidden",
-      textOverflow: "ellipsis",
-      whiteSpace: "nowrap",
-      display: "flex",
-      alignItems: "center",
-      gap: 4
-    }
-  }, React.createElement("span", {
-    style: {
-      color: stageColor,
-      fontSize: 9
-    }
-  }, "♫"), displaySong.song)), trialLive ? cs.phase === "locating" || cs.phase === "listening" ? React.createElement("button", {
-    onClick: checkin.cancel,
-    "data-checkin-phase": cs.phase,
-    style: {
-      height: 36,
-      borderRadius: 36,
-      cursor: "pointer",
-      padding: "0 14px",
-      border: "1px solid rgba(var(--ink-rgb),0.35)",
-      background: "transparent",
-      color: "var(--ink)",
-      fontWeight: 700,
-      fontSize: 9,
-      letterSpacing: 1.2,
-      fontFamily: "Geist Mono, monospace"
-    }
-  }, "CANCEL") : cs.phase === "saved" ? React.createElement("button", {
-    "data-checkin-phase": "saved",
-    onClick: () => window._pushNav?.({
-      tab: "memories",
-      memoriesNight: cs.night,
-      memoriesView: "night",
-      artist: null
-    }),
-    style: {
-      height: 36,
-      borderRadius: 36,
-      border: "none",
-      cursor: "pointer",
-      padding: "0 14px",
-      background: "var(--success)",
-      color: "var(--on-success)",
-      fontWeight: 700,
-      fontSize: 9,
-      letterSpacing: 1.2,
-      fontFamily: "Geist Mono, monospace"
-    }
-  }, "✓ SAVED · VIEW") : React.createElement("button", {
-    "data-checkin-phase": "idle",
-    onClick: checkin.start,
-    disabled: cs.phase === "review",
-    style: {
-      minHeight: 36,
-      borderRadius: 36,
-      border: "none",
-      cursor: "pointer",
-      padding: "0 14px",
-      background: "linear-gradient(135deg, var(--signal), var(--signal))",
-      color: "var(--on-signal)",
-      fontWeight: 700,
-      fontSize: 9,
-      letterSpacing: 1.2,
-      fontFamily: "Geist Mono, monospace",
-      flexShrink: 0
-    }
-  }, "CHECK IN TO THIS SET") : React.createElement(React.Fragment, null, React.createElement("button", {
-    onClick: handleShazam,
-    disabled: liveState.listening,
-    style: {
-      width: 36,
-      height: 36,
-      borderRadius: 36,
-      border: "none",
-      cursor: "pointer",
-      background: liveState.listening ? "rgba(var(--signal-rgb),0.27)" : "rgba(var(--signal-rgb),0.13)",
-      color: stageColor,
-      fontSize: 16,
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      animation: liveState.listening ? "pulse 1s infinite" : "none",
-      transition: "background 0.2s"
-    },
-    title: "What's playing?"
-  }, liveState.listening ? "..." : "🎵"), React.createElement("button", {
-    onClick: handleCapture,
-    style: {
-      height: 36,
-      borderRadius: 36,
-      border: "none",
-      cursor: "pointer",
-      padding: "0 14px",
-      background: captured ? "var(--success)" : "linear-gradient(135deg, var(--signal), var(--signal))",
-      color: "var(--ink)",
-      fontWeight: 700,
-      fontSize: 9,
-      letterSpacing: 1.2,
-      display: "flex",
-      alignItems: "center",
-      gap: 5,
-      transition: "all 0.3s",
-      fontFamily: "Geist Mono, monospace"
-    }
-  }, captured ? "✓ SAVED" : "CAPTURE"))), trialLive && (cs.phase === "locating" || cs.phase === "listening") && React.createElement(_CheckinStatus, {
-    st: cs
-  }), trialLive && cs.phase === "idle" && !checkinSeen && React.createElement("div", {
-    "data-checkin-firstuse": true,
-    style: {
-      fontSize: 10,
-      lineHeight: 1.4,
-      color: "var(--text-3)",
-      marginTop: 8
-    }
-  }, "Listens for up to 12 seconds to identify the track. Saves the song, set, stage, time, and location confidence — never the audio."), trialLive && cs.phase === "review" && React.createElement(LiveCheckinSheet, {
-    st: cs,
-    onPick: checkin.pick,
-    onCancel: checkin.cancel,
-    onSave: checkin.save
-  }));
+    }, "LIVE · ", (liveState.stage?.name || CFG.shortName || CFG.brand || "").toUpperCase(), liveState.usersHere > 1 ? ` · ${liveState.usersHere} HERE` : "")), liveState.artist && React.createElement("div", {
+      className: "serif",
+      style: {
+        fontSize: 14,
+        color: "var(--ink)",
+        lineHeight: 1.2,
+        overflow: "hidden",
+        textOverflow: "ellipsis",
+        whiteSpace: "nowrap"
+      }
+    }, liveState.artist.name), displaySong && React.createElement("div", {
+      className: "mono",
+      style: {
+        fontSize: 8,
+        letterSpacing: 0.6,
+        color: "var(--text-3)",
+        marginTop: 2,
+        overflow: "hidden",
+        textOverflow: "ellipsis",
+        whiteSpace: "nowrap",
+        display: "flex",
+        alignItems: "center",
+        gap: 4
+      }
+    }, React.createElement("span", {
+      style: {
+        color: stageColor,
+        fontSize: 9
+      }
+    }, "♫"), displaySong.song)), trialLive ? cs.phase === "locating" || cs.phase === "listening" ? React.createElement("button", {
+      onClick: checkin.cancel,
+      "data-checkin-phase": cs.phase,
+      style: {
+        height: 36,
+        borderRadius: 36,
+        cursor: "pointer",
+        padding: "0 14px",
+        border: "1px solid rgba(var(--ink-rgb),0.35)",
+        background: "transparent",
+        color: "var(--ink)",
+        fontWeight: 700,
+        fontSize: 9,
+        letterSpacing: 1.2,
+        fontFamily: "Geist Mono, monospace"
+      }
+    }, "CANCEL") : cs.phase === "saved" ? React.createElement("button", {
+      "data-checkin-phase": "saved",
+      onClick: () => window._pushNav?.({
+        tab: "memories",
+        memoriesNight: cs.night,
+        memoriesView: "night",
+        artist: null
+      }),
+      style: {
+        height: 36,
+        borderRadius: 36,
+        border: "none",
+        cursor: "pointer",
+        padding: "0 14px",
+        background: "var(--success)",
+        color: "var(--on-success)",
+        fontWeight: 700,
+        fontSize: 9,
+        letterSpacing: 1.2,
+        fontFamily: "Geist Mono, monospace"
+      }
+    }, "✓ SAVED · VIEW") : React.createElement("button", {
+      "data-checkin-phase": "idle",
+      onClick: checkin.start,
+      disabled: cs.phase === "review",
+      style: {
+        minHeight: 36,
+        borderRadius: 36,
+        border: "none",
+        cursor: "pointer",
+        padding: "0 14px",
+        background: "linear-gradient(135deg, var(--signal), var(--signal))",
+        color: "var(--on-signal)",
+        fontWeight: 700,
+        fontSize: 9,
+        letterSpacing: 1.2,
+        fontFamily: "Geist Mono, monospace",
+        flexShrink: 0
+      }
+    }, "CHECK IN TO THIS SET") : React.createElement(React.Fragment, null, React.createElement("button", {
+      onClick: handleShazam,
+      disabled: liveState.listening,
+      style: {
+        width: 36,
+        height: 36,
+        borderRadius: 36,
+        border: "none",
+        cursor: "pointer",
+        background: liveState.listening ? "rgba(var(--signal-rgb),0.27)" : "rgba(var(--signal-rgb),0.13)",
+        color: stageColor,
+        fontSize: 16,
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        animation: liveState.listening ? "pulse 1s infinite" : "none",
+        transition: "background 0.2s"
+      },
+      title: "What's playing?"
+    }, liveState.listening ? "..." : "🎵"), React.createElement("button", {
+      onClick: handleCapture,
+      style: {
+        height: 36,
+        borderRadius: 36,
+        border: "none",
+        cursor: "pointer",
+        padding: "0 14px",
+        background: captured ? "var(--success)" : "linear-gradient(135deg, var(--signal), var(--signal))",
+        color: captured ? "var(--on-success)" : "var(--on-signal)",
+        fontWeight: 700,
+        fontSize: 9,
+        letterSpacing: 1.2,
+        display: "flex",
+        alignItems: "center",
+        gap: 5,
+        transition: "all 0.3s",
+        fontFamily: "Geist Mono, monospace"
+      }
+    }, captured ? "✓ SAVED" : "CAPTURE"))), trialLive && (cs.phase === "locating" || cs.phase === "listening") && React.createElement(_CheckinStatus, {
+      st: cs
+    }), trialLive && cs.phase === "idle" && !checkinSeen && React.createElement("div", {
+      "data-checkin-firstuse": true,
+      style: {
+        fontSize: 10,
+        lineHeight: 1.4,
+        color: "var(--text-3)",
+        marginTop: 8
+      }
+    }, "Listens for up to 12 seconds to identify the track. Saves the song, set, stage, time, and location confidence — never the audio."), trialLive && cs.phase === "review" && React.createElement(LiveCheckinSheet, {
+      st: cs,
+      onPick: checkin.pick,
+      onCancel: checkin.cancel,
+      onSave: checkin.save
+    }))
+  );
 }
 function _CheckinStatus({
   st
