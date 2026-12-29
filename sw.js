@@ -211,6 +211,13 @@ const LOCAL = [
   './artist-photos/underworld.webp',
   './artist-photos/you-uk-yuk1mat-u.webp',
   './artist-photos/zedd.webp',
+  // Block prints (chrome.jsx FESTIVAL_PRINTS), made for Plursky: festival-prints/README.md.
+  './festival-prints/bay.webp',
+  './festival-prints/crowd.webp',
+  './festival-prints/desert.webp',
+  './festival-prints/fairpark.webp',
+  './festival-prints/fairpark-wide.webp',
+  './festival-prints/speedway.webp',
   './festival-art/acl-2026.webp',
   './festival-art/arc-2026.webp',
   './festival-art/awakenings-2027.webp',

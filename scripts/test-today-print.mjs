@@ -4,13 +4,11 @@
 // in both modes, at 390 and 320, under Reduce Motion (the app's default test
 // posture). New to this branch; written to the Oct 12 contract.
 //   · the fixture's festival is the one that mounted, and the page threw nothing
-//   · the sheet is chalk (Light) or charcoal (Dark): the poster's fill IS the
-//     paper; the verified festival accent is a thin edition rule (≤ 4px) on
-//     the poster, never a fill; a festival without a verified accent rules in ink
+//   · the sheet is chalk (Light) or charcoal (Dark): the page's fill IS the
+//     paper; the poster on it is a block print on one of six skies (2026-12-29)
 //   · Chivo titles and Geologica text, rendered (platform fonts via CDP), weights loaded;
 //     the festival word 44–56px, the claim 36–44px, journey titles 27–33px,
-//     body 14px/1.55; the countdown stamp upright, ~80px, 1px border; the
-//     barcode light; block rules 1px
+//     body 14px/1.55; block rules 1px
 //   · every text pair inside the print is WCAG AA for its size, against what
 //     is really behind it (layers composited, opacity included)
 //   · nothing scrolls sideways; the stamp covers no text; display words never
@@ -48,6 +46,7 @@ const check = (ok, msg) => { checks++; if (!ok) problems.push(msg); };
 const reservePort = () => new Promise((res, rej) => { const s = createServer(); s.once('error', rej); s.listen(0, '127.0.0.1', () => { const a = s.address(); s.close(e => e ? rej(e) : res(a.port)); }); });
 
 // The approved tokens (spec): paper and ink per mode.
+const SKIES = ['#C73B1D', '#C9285A', '#B14B16', '#0B746F', '#11282B', '#F6B53C'].map(h => `rgb(${[1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)).join(', ')})`);
 const TOKENS = { light: { paper: 'rgb(245, 243, 237)', ink: 'rgb(32, 35, 35)' }, dark: { paper: 'rgb(21, 28, 29)', ink: 'rgb(242, 243, 235)' } };
 
 // key, festival, clock, saved ids, extra storage, widths, expected essentials, phase
@@ -227,11 +226,8 @@ try {
     const word = np.querySelector('.np-word, .np-strip-word');
     const steps = [...np.querySelectorAll('[data-np-step]')].map(b => ({ id: b.dataset.npStep, aria: b.getAttribute('aria-label') || '', text: [...b.querySelectorAll('h3 > span, p')].map(e => e.textContent.trim()).join(' '), r: b.getBoundingClientRect() }));
     const links = [...np.querySelectorAll('[data-np-link]')].map(b => b.dataset.npLink);
-    const poster = np.querySelector('[data-np-poster], [data-np-strip]');
     const toRgb = (hex) => { const n = parseInt(hex.slice(1), 16); return `rgb(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255})`; };
     const acc = window.FESTIVAL_CONFIG?.print?.accent || null;
-    const scs = stamp && getComputedStyle(stamp);
-    const barcode = np.querySelector('.np-barcode'); const bcs = barcode && getComputedStyle(barcode);
     return {
       fid: window.FESTIVAL_CONFIG?.id, mode: document.documentElement.getAttribute('data-mode'),
       aa, reach, pans, small, covered, broken,
@@ -239,11 +235,9 @@ try {
       // The fit observer steps a word that cannot fit its line down to data-fit-min; the clamp's own size is 44–56.
       wordFitted: !!(word && word.dataset.fitBase && word.style.fontSize && parseFloat(word.style.fontSize) < parseFloat(word.dataset.fitBase)), wordMin: word ? parseFloat(word.dataset.fitMin || '0') : null,
       claimSize: px('.np-claim', 'fontSize'), jtSize: px('.np-jt', 'fontSize'), bodySize: px('.np-j p', 'fontSize'), bodyLine: px('.np-j p', 'lineHeight'),
-      stamp: scs ? { transform: scs.transform, w: stamp.getBoundingClientRect().width, border: parseFloat(scs.borderTopWidth) } : null,
-      barcode: bcs ? { h: barcode.getBoundingClientRect().height, opacity: parseFloat(bcs.opacity) } : null,
       blockRule: Math.max(0, ...[...np.querySelectorAll('.np-block')].filter(vis).map(b => parseFloat(getComputedStyle(b).borderBottomWidth))),
       steps, links, h1: [...document.querySelectorAll('h1')].filter(vis).map(h => h.innerText.replace(/\s+/g, ' ').trim()),
-      posterAccent: poster?.dataset.npAccent, posterBg: poster ? getComputedStyle(poster).backgroundColor : null, posterRule: poster ? getComputedStyle(poster).borderTopColor : null, posterRuleW: poster ? parseFloat(getComputedStyle(poster).borderTopWidth) : null,
+      sky: (() => { const e = np.querySelector('.pk'); return e ? getComputedStyle(e).backgroundColor : null; })(),
       paperBg: getComputedStyle(np).backgroundColor, paperInk: getComputedStyle(np).color, accHex: acc, accRgb: acc ? toRgb(acc) : null,
       sideways: document.documentElement.scrollWidth > innerWidth + 1 || np.scrollWidth > np.clientWidth + 1,
       tilt: (() => { const p = np.querySelector('.np-j3-plate'); return p ? getComputedStyle(p).transform : null; })(),
@@ -312,9 +306,7 @@ try {
         if (r.claimSize != null) check(r.claimSize >= 36 - 0.6 && r.claimSize <= 44 + 0.6, `${tag}: the claim is ${r.claimSize}px (want 36–44)`);
         check(r.jtSize != null && r.jtSize >= 27 - 0.6 && r.jtSize <= 33 + 0.6, `${tag}: journey titles are ${r.jtSize}px (want 27–33)`);
         check(r.bodySize === 14 && r.bodyLine != null && Math.abs(r.bodyLine - 14 * 1.55) <= 0.8, `${tag}: journey body is ${r.bodySize}px/${r.bodyLine}px (want 14/1.55)`);
-        // The stamp: upright, around 80px, a 1px border; the barcode light; block rules thin.
-        if (r.stamp) check(r.stamp.transform === 'none' && r.stamp.w >= 76 && r.stamp.w <= 84 && r.stamp.border === 1, `${tag}: the stamp is ${Math.round(r.stamp.w)}px, border ${r.stamp.border}px, transform ${r.stamp.transform} (want upright, ~80px, 1px)`);
-        if (r.barcode) check(r.barcode.h <= 16 && r.barcode.opacity <= 0.6, `${tag}: the barcode is ${Math.round(r.barcode.h)}px at opacity ${r.barcode.opacity} (want light: ≤16px, ≤.6)`);
+        // Block rules thin.
         check(r.blockRule <= 1, `${tag}: block rules are ${r.blockRule}px (want 1px)`);
         check(r.tilt === 'none', `${tag}: Step 3's plate is not upright (${r.tilt})`);
         check(r.journeyBox === 'hidden', `${tag}: the journey does not clip its overhang (${r.journeyBox})`);
@@ -338,25 +330,21 @@ try {
           await page.click('[data-duo-stages-toggle]'); await page.waitForTimeout(150);
         }
         if (phase === 'live') { const fold = await foldAudit(page, 3); check(!fold.bad.length, `${tag}: stage board fold: ${fold.bad.join('; ').slice(0, 300)}`); }
-        // The stamp's night and date resolve to the session's weekend (ACL's dayDates describe Weekend 1 only).
+        // The band's night and date resolve to the session's weekend (ACL's dayDates describe Weekend 1 only).
         if (phase === 'live') {
           const st = await page.evaluate(() => {
             const MON = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
             const n = NOW.night; const d = n == null ? null : dayDateFor(n);
-            const text = document.querySelector('[data-np-strip] .np-meta span:last-child')?.textContent.trim() || '';
+            const text = document.querySelector('[data-np-strip] .pk-row > b')?.textContent.trim().toUpperCase() || '';
             return { text, night: n, want: d ? `NIGHT ${festivalDayNums().indexOf(n) + 1} · ${d.short} ${MON[d.m]} ${d.d}`.toUpperCase() : null };
           });
-          check(st.night != null && st.text === st.want, `${tag}: the stamp reads "${st.text}" (want "${st.want}", night ${st.night})`);
-          if (key === 'acl-w2') check(/SUN OCT 11$/.test(st.text) && !/OCT 4\b/.test(st.text), `${tag}: Weekend 2's stamp reads "${st.text}" (want Sun Oct 11)`);
+          check(st.night != null && st.text === st.want, `${tag}: the band reads "${st.text}" (want "${st.want}", night ${st.night})`);
+          if (key === 'acl-w2') check(/SUN OCT 11$/.test(st.text) && !/OCT 4\b/.test(st.text), `${tag}: Weekend 2's band reads "${st.text}" (want Sun Oct 11)`);
         }
         check(r.links.join(',') === essentials.join(','), `${tag}: essentials are ${r.links.join(',')} (want ${essentials.join(',')})`);
         // The accent: the ledger's verified hex as a thin edition rule on the poster, never its fill.
-        const want = r.accHex && (await page.evaluate(() => { const s = window.npAccent && window.npAccent(); return s ? s.acc : 'none'; }));
-        check(r.posterAccent === (want || 'none'), `${tag}: poster accent is ${r.posterAccent}, ledger says ${want || 'none'}`);
-        if (want && want !== 'none') check(r.posterRule === r.accRgb && r.posterRuleW > 0 && r.posterRuleW <= 4, `${tag}: poster rule is ${r.posterRuleW}px ${r.posterRule}, ledger accent is ${r.accRgb}`);
-        else check(r.posterRule === TOKENS[pick].ink && r.posterRuleW > 0 && r.posterRuleW <= 4, `${tag}: neutral poster rule is ${r.posterRuleW}px ${r.posterRule} (want the ink, ≤4px)`);
-        check(r.posterBg === r.paperBg, `${tag}: the poster is ${r.posterBg}, the sheet ${r.paperBg}: the poster must be the paper, not a fill`);
-        if (key === 'neutral') check(r.posterAccent === 'none', `${tag}: Summerfest has no verified accent but prints ${r.posterAccent}`);
+        // The poster stands on its sky, one of the festival skies or night or sunrise (test-block-prints.mjs has the pairs).
+        check(SKIES.includes(r.sky), `${tag}: the poster's sky is ${r.sky}`);
         check(r.h1.some(t => t.toLowerCase() === (window_name(fid)).toLowerCase()), `${tag}: h1s are ${JSON.stringify(r.h1)}`);
         if (key === 'iii-pre') check(await page.$eval('.np-word .np-roman', e => e.textContent) === 'III', `${tag}: III is not set as the Roman word`);
 
@@ -626,4 +614,4 @@ if (problems.length) {
   for (const p of problems) console.error('  ✗ ' + p);
   process.exit(1);
 }
-console.log(`  ✓ today print: ${checks} checks — ${heroesSeen} artist heroes over ledger portraits, ${heroLabels} labels AA against their pixels; chalk/charcoal sheet, the accent a thin rule, Chivo and Geologica rendered at the approved scale, stamp upright, every state in both modes at 390 and 320: AA for size, no sideways, stamp clear of text, words whole, 44px controls, four steps routed, essentials as links, drawers named / 44px / above the bar / Escape, weather values AA, portraits from the ledger, b2b pairs whole, the fold cycled, ledger covers the roster`);
+console.log(`  ✓ today print: ${checks} checks — ${heroesSeen} artist heroes over ledger portraits, ${heroLabels} labels AA against their pixels; chalk/charcoal sheet, the poster on its sky, Chivo and Geologica rendered at the approved scale, every state in both modes at 390 and 320: AA for size, no sideways, stamp clear of text, words whole, 44px controls, four steps routed, essentials as links, drawers named / 44px / above the bar / Escape, weather values AA, portraits from the ledger, b2b pairs whole, the fold cycled, ledger covers the roster`);

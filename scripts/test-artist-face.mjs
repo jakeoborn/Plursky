@@ -19,7 +19,7 @@ import { createServer } from 'node:net';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
 import { serverReady } from './lib/server-ready.mjs';
-import { merge, spotifyLinks } from './build-spotify-ids.mjs';
+import { merge, stillHeld, spotifyLinks } from './build-spotify-ids.mjs';
 import '../data/artist-key.js';
 
 let checks = 0; const bad = [];
@@ -46,15 +46,16 @@ const check = (ok, msg) => { checks++; if (!ok) bad.push(msg); };
   check(spotifyLinks({ relations: [url(`https://open.spotify.com/artist/${a}`), url(`https://open.spotify.com/artist/${b}`, true), url(`https://open.spotify.com/album/${c}`), { 'target-type': 'artist' }] }).join() === a, 'a closed profile or an album was read as the artist');
   const m = merge({ known: { id: a, wikidata: 'Q1' }, stale: { id: d, mb: 'gone' } },
     { known: 'm1', fresh: 'm2', twinA: 'm3', twinB: 'm4', taken: 'm5', held: 'm2b', bare: 'm6' },
-    new Map([['m1', [b]], ['m2', [b, c]], ['m3', [d]], ['m4', [d]], ['m5', [a]], ['m2b', ['e'.repeat(22)]]]), new Set(['held']));
-  check(JSON.stringify(m.ids) === JSON.stringify({ fresh: { id: b, also: [c], mb: 'm2' }, known: { id: a, wikidata: 'Q1' } }), `the wrong acts got a Spotify artist: ${JSON.stringify(m.ids)}`);
+    new Map([['m1', [b]], ['m2', [b, c]], ['m3', [d]], ['m4', [d]], ['m5', [a]], ['m2b', ['e'.repeat(22)]]]), new Set(['held']), { held: { spotify: d, source: 'https://x' }, twinC: { spotify: b, source: 'https://x' } });
+  check(JSON.stringify(m.ids) === JSON.stringify({ fresh: { id: b, also: [c], mb: 'm2' }, known: { id: a, wikidata: 'Q1' }, twinC: { id: b, source: 'https://x' } }), `the wrong acts got a Spotify artist: ${JSON.stringify(m.ids)}`);
   check(m.shared.sort().join() === 'taken,twinA,twinB', 'one Spotify artist stands for two acts');
-  const ids = JSON.parse(readFileSync('data/artist-photos/spotify-ids.json', 'utf8')), held = new Set(JSON.parse(readFileSync('data/artist-photos/hold.json', 'utf8')).keys), seen = new Map();
+  check([...stillHeld(['a', 'b'], { b: 'm1' })].join() === 'a', 'a matched act is still held for its shared name');
+  const ids = JSON.parse(readFileSync('data/artist-photos/spotify-ids.json', 'utf8')), held = stillHeld(JSON.parse(readFileSync('data/artist-photos/hold.json', 'utf8')).keys, JSON.parse(readFileSync('data/artist-photos/spotify-confirm.json', 'utf8')).confirm), seen = new Map();
   check(Object.keys(ids).length > 7000, 'most Spotify links are gone');
   for (const [k, v] of Object.entries(ids)) {
     const all = [v.id, ...(v.also || [])];
-    if (!all.every(s => /^[A-Za-z0-9]{22}$/.test(s)) || !(v.wikidata || v.mb)) check(false, `${k}: a bad id, or no source for it`);
-    if (v.mb && held.has(k)) check(false, `${k} is held for a shared name and still has a Spotify artist`);
+    if (!all.every(s => /^[A-Za-z0-9]{22}$/.test(s)) || !(v.wikidata || v.mb || /^https:\/\//.test(v.source))) check(false, `${k}: a bad id, or no source for it`);
+    if (!v.wikidata && held.has(k)) check(false, `${k} is held for a shared name and still has a Spotify artist`);
     if (v.mb) for (const s of all) { if (seen.has(s)) check(false, `${k} and ${seen.get(s)} have the same Spotify artist`); seen.set(s, k); }
   }
 }

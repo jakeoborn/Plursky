@@ -110,6 +110,17 @@ has the Geist faces and swaps them out. Roman numerals (`.roman`) and the shared
 A button that can't do its job says why. Photos carry words only when their
 licence allows it: `VxFaceTile` and `festivalPhotoFor` handle that.
 
+**The block print** opens Home and every festival's Today (`.pk` in `index.html`,
+`festivalPrint`, `printHour` and `PrintScene` in `chrome.jsx`): one flat sky, a
+picture with its sky cut out, an ink band under it.
+
+- The sky is a colour, never a gradient or a photo: red, pink, orange or teal by
+  festival, ink at night, gold at sunrise, on the festival's own clock.
+- Words sit on the flat sky or the ink band, never on the picture.
+- It looks the same in Light and Dark. Titles keep their capitals ("Lights All Night").
+- A festival with no print shows its photo there, and the crowd when it has neither.
+- Artists keep photos. Adding a print: `festival-prints/README.md`.
+
 ### The logo
 
 "plursky" in lowercase with a sun in the p. In the app use
