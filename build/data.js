@@ -2385,7 +2385,8 @@ function weekendIsUsersChoice(cfg, artists) {
   var w = c && c.weekendStartMs;
   if (c.untimedShortlist === false || !w || typeof w.W1 !== "number" || typeof w.W2 !== "number") return false;
   var arts = artists || (typeof _DATA_SETS !== "undefined" && _DATA_SETS[c.id] || {}).artists || [];
-  return arts.length > 0 && arts.every(a => !a.weekend || a.weekend === "both");
+  var oneOnly = arts.filter(a => a.weekend && a.weekend !== "both").length;
+  return arts.length > 0 && oneOnly * 10 < arts.length;
 }
 function chosenWeekend(cfg) {
   var c = cfg || typeof window !== "undefined" && window.FESTIVAL_CONFIG || FESTIVAL_CONFIG;
