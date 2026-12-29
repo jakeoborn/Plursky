@@ -656,18 +656,17 @@ function _spotlightWhen(entry, now) {
   if (days < 63) return { live: false, label: `In ${Math.round(days / 7)} weeks` };
   return { live: false, label: `In ${Math.round(days / 30.4)} months` };
 }
-function _spotlightPicks(ordered, now, plus, max = 8) {
+function _spotlightPicks(ordered, now, plus, max = 8, skip = null) {
   const phase = (f) => (typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming");
   return (ordered || []).filter(f => {
     const ph = phase(f);
     if (ph !== "live" && ph !== "upcoming") return false;
-    if (!landingCanEnter(f, now, plus)) return false;
-    const rec = typeof festivalArtFor === "function" ? festivalArtFor(f.config.id) : null;
-    return !!(rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || ""));
+    if (!landingCanEnter(f, now, plus) || f.config.id === skip) return false;
+    return true;
   }).slice(0, max);
 }
-function LandingSpotlight({ ordered, now, plus, onEnter }) {
-  const picks = _spotlightPicks(ordered, now, plus);
+function LandingSpotlight({ ordered, now, plus, onEnter, skip }) {
+  const picks = _spotlightPicks(ordered, now, plus, 8, skip);
   if (picks.length === 0) return null;
   return (
     <section data-landing-spotlight aria-label="Coming up" className="lp-spot">
@@ -678,7 +677,6 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
       <div className="spot-rail">
         {picks.map((f, i) => {
           const c = f.config;
-          const rec = festivalArtFor(c.id);
           const when = _spotlightWhen(f, now);
           // Full name without the trailing year: "DWP" or "LAN" means nothing
           // to someone who has not been yet. Long names step down a size.
@@ -687,19 +685,17 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
             <div key={c.id} className="spot-item" style={{ animationDelay: `${Math.min(i, 5) * 70}ms` }}>
               <button
                 data-landing-spot={c.id}
-                className="spot-card"
+                className="spot-card pk"
+                data-sky={festivalPrint(c.id).sky}
                 onClick={() => onEnter(c.id)}
                 aria-label={`${c.name}. ${when.label}. ${c.location || ""}`}>
-                {/* The photo and its scrim are clipped in their own box, so the card itself never hides text and grows with it at large type. */}
-                <span className="spot-media" aria-hidden="true">
-                  <img src={`./${rec.card}`} alt="" decoding="async" loading={i < 2 ? "eager" : "lazy"} />
-                  <span className="spot-scrim" />
+                <PrintScene id={c.id} eager={i < 2} />
+                <span className="spot-text">
+                  <span className="spot-name">{spotTitle}</span>
+                  <span className="spot-meta">{npNoBreak(c.dates || "")}</span>
+                  <span className="spot-meta">{c.location}</span>
                 </span>
                 <span className={`spot-when${when.live ? " live" : ""}`}>{when.live && <i aria-hidden="true" />}<span>{when.label}</span></span>
-                <span className="spot-text">
-                  <span className={`spot-name${spotTitle.length > 16 ? " long" : ""}`}>{spotTitle}</span>
-                  <span className="spot-meta">{c.location}{c.dates ? " · " + c.dates : ""}</span>
-                </span>
               </button>
             </div>
           );
@@ -918,6 +914,8 @@ function GeneralLandingScreen({ state, setState }) {
   // The four things every festival does, opened in the festival the screen
   // leads with: the ticket's, else the primary, else the browse list.
   const lead = (countdown && countdown.entry) || primary || null;
+  const heroCfg = countdown && countdown.entry.config;
+  const heroSky = heroCfg ? (phaseOf(countdown.entry) === "live" && printHour(heroCfg, now)) || festivalPrint(heroCfg.id).sky : "red";
   const browseRef = React.useRef(null);
   const toBrowse = () => { try { browseRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch {} };
   const go = (tab) => () => (lead ? enterFestival(lead.config.id, tab) : toBrowse());
@@ -960,26 +958,31 @@ function GeneralLandingScreen({ state, setState }) {
       <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
         <div className="np-clock" aria-hidden="true" />
         <div className="lp-sheet">
-        <LandingNight>
+        <div className="pk pk-home" data-landing-hero data-sky={heroSky}>
         <header className="np-head lp-head">
-          <h1 className="np-mono-m lp-mark">Plursky</h1>
+          <h1 className="lp-mark"><PlurskyLogo height={26} /></h1>
           <span className="lp-count">{upcomingCount ? `${upcomingCount} festivals coming up` : `${registry.length} festivals`}</span>
         </header>
 
-        <div className="lp-top">
-          <section className="lp-hero" aria-label="Plursky">
-            <h2 className="lp-word" data-fit-words data-fit-min="40">Pick a<br />festival.</h2>
-            <p className="np-body lp-lede">Plan the night, live it, and keep it.</p>
-            {showPrimary && (
-              <button type="button" className="np-act" onClick={() => enterFestival(primary.config.id)}>
-                <span>{phaseOf(primary) === "live" ? `Open ${primary.config.name}` : `Plan ${primary.config.name}`}</span>
-                <span aria-hidden="true">↗</span>
-              </button>
-            )}
-          </section>
-
-          {countdown && <LandingNextUp target={countdown} onEnter={enterFestival} />}
+          {countdown ? <LandingNextUp target={countdown} onEnter={enterFestival} /> : (
+            <section className="lp-hero" aria-label="Plursky">
+              <h2 className="lp-word" data-fit-words data-fit-min="40">Pick a festival.</h2>
+              <p className="np-body lp-lede">Plan the night, live it, and keep it.</p>
+            </section>
+          )}
         </div>
+        {showPrimary && (
+          <div className="lp-pad">
+            <button type="button" className="np-act" onClick={() => enterFestival(primary.config.id)}>
+              <span>{phaseOf(primary) === "live" ? `Open ${primary.config.name}` : `Plan ${primary.config.name}`}</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        )}
+
+        <GetTheAppCard />
+
+        {!term && <LandingSpotlight ordered={ordered} now={now} plus={plus} onEnter={enterFestival} skip={countdown ? countdown.entry.config.id : null} />}
 
         <section className="lp-four" aria-label="Every festival, four steps">
           <div className="lp-sect">
@@ -988,11 +991,6 @@ function GeneralLandingScreen({ state, setState }) {
           </div>
           {typeof NpJourney === "function" && <NpJourney steps={steps} />}
         </section>
-        </LandingNight>
-
-        <GetTheAppCard />
-
-        {!term && <LandingSpotlight ordered={ordered} now={now} plus={plus} onEnter={enterFestival} />}
 
         {/* ── Saved festivals ──────────────────────────────────────────── */}
         <div className="lp-sect"><h2 data-fit-words data-fit-min="14">Saved festivals</h2>{saved.length > 0 && <span className="np-mono">{saved.length}</span>}</div>
@@ -1073,66 +1071,9 @@ function GeneralLandingScreen({ state, setState }) {
   );
 }
 
-// The landing's lead: the next festival as a print ticket, in the same
-// language as every festival's Today poster (the accent is a thin rule, the
-// countdown sits in the archive's stat cells, the fold is the button). It
-// ticks once a minute, on the minute, like the poster it replaces.
-// One field over one night. The same view is shot at dusk, midnight and
-// sunrise; it stays put behind the landing's first screens while they scroll,
-// and the hour moves on with the page. The pictures are Plursky's own artwork
-// and show no real place or event.
-const LANDING_NIGHT = ["night-dusk.webp", "night-peak.webp", "night-dawn.webp"];
-function _landingNightMix(t) {
-  const x = Math.max(0, Math.min(1, t));
-  const ease = (a, b) => { const k = Math.max(0, Math.min(1, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
-  return { peak: ease(0.06, 0.32), dawn: ease(0.8, 0.98) };
-}
-function LandingNight({ children }) {
-  const ref = React.useRef(null);
-  const film = React.useRef(null);
-  // The ribbons move only for people who have not asked for less motion or data,
-  // and never while the battery saver is on. The four-second film plays once
-  // and rests on its last frame: it has no pause button, so it may not loop.
-  const { active: saving } = useBatterySaver();
-  const [allowed] = React.useState(() => {
-    try { return !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData); } catch { return false; }
-  });
-  const moving = allowed && !saving;
-  React.useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    let sc = el.parentElement;
-    while (sc && !/(auto|scroll)/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
-    const target = sc || window;
-    let raf = 0;
-    const paint = () => {
-      raf = 0;
-      const r = el.getBoundingClientRect();
-      const top = sc ? sc.getBoundingClientRect().top : 0;
-      const h = sc ? sc.clientHeight : window.innerHeight;
-      const m = _landingNightMix((top - r.top) / Math.max(1, r.height - h));
-      el.style.setProperty("--peak", m.peak.toFixed(3));
-      el.style.setProperty("--dawn", m.dawn.toFixed(3));
-      const v = film.current;
-      if (v) { if (m.peak >= 1) v.pause(); else if (v.paused && !v.ended) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } }
-    };
-    const on = () => { if (!raf) raf = requestAnimationFrame(paint); };
-    paint();
-    target.addEventListener("scroll", on, { passive: true });
-    window.addEventListener("resize", on);
-    return () => { cancelAnimationFrame(raf); target.removeEventListener("scroll", on); window.removeEventListener("resize", on); };
-  }, []);
-  return (
-    <div className="lp-night" ref={ref} data-landing-night>
-      <div className="lp-frame" aria-hidden="true"><div className="lp-sky">
-        {moving && <video ref={film} src="./night-dusk.mp4" muted playsInline autoPlay preload="auto" disablePictureInPicture onPlaying={(e) => { e.currentTarget.style.opacity = 1; }} />}
-        {LANDING_NIGHT.map((f, i) => <img key={f} src={`./${f}`} alt="" decoding="async" loading={i ? "lazy" : "eager"} fetchpriority={i ? "low" : "high"} />)}
-      </div></div>
-      <div className="lp-over">{children}</div>
-    </div>
-  );
-}
-
+// The landing's lead: the next festival's place as a block print under its own
+// sky, the days to go on the ink below it, and the way in. It ticks once a
+// minute, on the minute.
 function LandingNextUp({ target, onEnter }) {
   const entry = target && target.entry;
   const c = entry && entry.config;
@@ -1144,42 +1085,23 @@ function LandingNextUp({ target, onEnter }) {
     document.addEventListener("visibilitychange", vis);
     return () => { clearTimeout(t); clearInterval(iv); document.removeEventListener("visibilitychange", vis); };
   }, []);
-  const [photoFailed, setPhotoFailed] = React.useState(false);
   if (!c || typeof posterCountdownModel !== "function") return null;
   const m = posterCountdownModel(entry, now);
   if (!m) return null;
-  const sk = typeof npAccent === "function" ? npAccent(c) : null;
-  const rec = typeof festivalArtFor === "function" ? festivalArtFor(c.id) : null;
-  const photo = !photoFailed && rec && rec.card && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) ? rec.card : null;
   const live = m.phase === "live";
   const eyebrow = live ? "On now" : target.kind === "saved" ? "Your next festival" : "Next up";
-  const words = typeof npWords === "function" ? npWords(c.name) : [{ w: c.name }];
-  const shortName = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
-  const nb = typeof npNoBreak === "function" ? npNoBreak : (x) => x;
-  // A day or more out the model has no clock, only the calendar count: show that.
-  const cells = m.cells && m.cells.length ? m.cells : [[m.unit, m.big]];
+  const name = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
   return (
-    <section className="np-poster lp-ticket" data-landing-countdown={c.id} data-np-accent={sk ? sk.acc : "none"}
-      style={sk ? { "--np-rule": sk.acc } : undefined} aria-label={`${eyebrow}: ${c.name}`}>
-      <div className="np-meta">
-        <span className="np-mono">{eyebrow}</span>
-        <span className="np-mono">Edition {m.year || ""}</span>
+    <section className="lp-ticket" data-landing-countdown={c.id} aria-label={`${eyebrow}: ${c.name}`}>
+      <h2 className="lp-tname" data-fit-words data-fit-min="34"><NpName name={c.name} /></h2>
+      <p className="pk-when">{npNoBreak(c.dates || "")}{m.place ? <> · <span>{m.place}</span></> : null}</p>
+      <PrintScene id={c.id} eager wide />
+      <div className="pk-band lp-band">
+        <PrintCount m={m} />
+        <button type="button" className="lp-go" onClick={() => onEnter(c.id)}>
+          <b>{live ? "Open" : "Plan"} {name}</b><span aria-hidden="true">→</span>
+        </button>
       </div>
-      <h2 className="lp-tname" data-fit-words data-fit-min="24">
-        {words.map((x, i) => <React.Fragment key={i}>{i ? " " : ""}{x.roman ? <span className="np-roman">{x.w}</span> : x.w}</React.Fragment>)}
-      </h2>
-      <div className="np-mono-m lp-tmeta">{nb(c.dates || "")}{m.place ? <><br />{m.place}</> : null}</div>
-      <dl className="hist-stats lp-cells" aria-label={m.caption} style={{ gridTemplateColumns: `repeat(${Math.max(1, cells.length)},minmax(0,1fr))` }}>
-        {cells.map(([k, v]) => <div key={k}><dt className="np-mono">{k}</dt><dd>{v}</dd></div>)}
-      </dl>
-      {photo && (
-        <figure className="np-photo lp-tphoto">
-          <img src={`./${photo}`} alt="" decoding="async" onError={() => setPhotoFailed(true)} />
-        </figure>
-      )}
-      <button type="button" className="np-cut lp-go" onClick={() => onEnter(c.id)}>
-        <b>{live ? "Open" : "Plan"} {shortName}</b><span aria-hidden="true">↗</span>
-      </button>
     </section>
   );
 }

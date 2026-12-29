@@ -3372,20 +3372,19 @@ for (const [script, label] of [
     fail(`safety links failed${detail ? ` — ${detail}` : ""}`);
   }
 }
-// The landing opens on a picture that runs from dusk to sunrise as you scroll.
-// Its text has no CSS background to check, so the gate reads the pixels behind it.
+// Home and Today stand on a block print whose sky follows the festival's clock.
 {
-  console.log("▸ Landing night — text on the picture at 320, 393 and 1280, motion, taps");
+  console.log("▸ Block prints — Home and Today: files, skies, the hour, fallbacks, small phones");
   try {
-    const out = execFileSync(process.execPath, ["scripts/test-landing-night.mjs"],
+    const out = execFileSync(process.execPath, ["scripts/test-block-prints.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
     const detail = gateDetail(e);
-    fail(`landing night failed${detail ? ` — ${detail}` : ""}`);
+    fail(`block prints failed${detail ? ` — ${detail}` : ""}`);
   }
 }
-// The web pages open on the same field. Same method: the pixels behind each line.
+// The web pages open on a field at night: the pixels behind each line.
 {
   console.log("▸ Night pages — text on the scenes, titles, posters and fonts on 16 pages");
   try {

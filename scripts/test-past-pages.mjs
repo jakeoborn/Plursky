@@ -9,13 +9,13 @@
 //     schedule;
 //   - canonical, h1 and title name the edition; every internal link lands on
 //     a file on disk; each page opens its edition in Plursky;
-//   - sitemap-past.xml lists exactly the pages + the index, robots.txt points
+//   - sitemap-past.xml lists exactly the pages in search + the index, robots.txt points
 //     at it, and festival pages link each paged year to its /past/ page.
 // Mutations at the end prove the main checks can fail.
 import { pastPhotoSource } from './lib/past-photos.mjs';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { pastPageIds } from './lib/past-pages.mjs';
+import { pastPageIds, INDEX_MIN_ACTS } from './lib/past-pages.mjs';
 
 const ROOT = process.cwd();
 const H = p => JSON.parse(readFileSync(join(ROOT, 'data/historical', p), 'utf8'));
@@ -39,6 +39,9 @@ function problems(row, html) {
   const name = `${row.festivalName} ${row.year}`;
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   if (!html.includes(`<link rel="canonical" href="https://plursky.com/past/${row.id}/">`)) out.push('canonical');
+  // Out of search exactly when there are no set times and the bill is short, counted from the edition itself.
+  const robots = (/<meta name="robots"[^>]*>/.exec(html) || [''])[0];
+  if (robots !== (timed || ed.artists.length >= INDEX_MIN_ACTS ? '' : '<meta name="robots" content="noindex, follow">')) out.push(`robots meta is ${robots || 'missing'}`);
   if (!html.includes(`<h1>${esc(name)}</h1>`)) out.push('h1');
   // The title names the festival and year, with the short name people search for where there is one.
   const short = SHORT[row.festivalId];
@@ -178,7 +181,14 @@ for (const e of idx) check(index.includes(`href="/past/${e.id}/"`) || index.incl
 // Sitemap and robots.
 const sm = readFileSync(join(ROOT, 'sitemap-past.xml'), 'utf8');
 const locs = new Set([...sm.matchAll(/<loc>https:\/\/plursky\.com\/past\/([^<]*)<\/loc>/g)].map(m => m[1].replace(/\/$/, '')));
-check(locs.has('') && locs.size === dirs.size + 1 && [...dirs].every(d => locs.has(d)), `sitemap-past.xml lists ${locs.size} URLs for ${dirs.size} pages + the index`);
+const thin = new Set([...dirs].filter(d => readFileSync(join(ROOT, 'past', d, 'index.html'), 'utf8').includes('<meta name="robots" content="noindex, follow">')));
+check(locs.has('') && locs.size === dirs.size - thin.size + 1 && [...dirs].every(d => locs.has(d) !== thin.has(d)), `sitemap-past.xml lists ${locs.size} URLs for ${dirs.size - thin.size} pages in search + the index`);
+check(thin.size > 0 && thin.size < dirs.size / 10, `${thin.size} of ${dirs.size} past pages are out of search`);
+{
+  const at = id => [idx.find(e => e.id === id), readFileSync(join(ROOT, 'past', id, 'index.html'), 'utf8')], [a, b] = [at([...thin][0]), at([...dirs].find(d => !thin.has(d)))];
+  check(problems(a[0], a[1].replace(/<meta name="robots"[^>]*>\n/, '')).length > 0, 'mutation not caught: a thin year without its noindex');
+  check(problems(b[0], b[1].replace('<link rel="canonical"', '<meta name="robots" content="noindex, follow">\n<link rel="canonical"')).length > 0, 'mutation not caught: noindex on a full year');
+}
 check(/^Sitemap: https:\/\/plursky\.com\/sitemap-past\.xml$/m.test(readFileSync(join(ROOT, 'robots.txt'), 'utf8')), 'robots.txt does not point at sitemap-past.xml');
 
 // Festival pages link each paged year to its page, never to the app instead.
@@ -259,4 +269,4 @@ if (sample) {
 }
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 13 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 15 mutations caught)`);

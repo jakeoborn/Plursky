@@ -83,6 +83,9 @@ const festivalArtFiles = existsSync(path.join(root, 'festival-art'))
         ? (await readdir(path.join(root, 'festival-art', 'tiles'))).filter(f => /\.webp$/i.test(f)).map(f => path.join('festival-art', 'tiles', f))
         : [])
   : [];
+// Block prints of the places (chrome.jsx FESTIVAL_PRINTS).
+const festivalPrintFiles = (await readdir(path.join(root, 'festival-prints')))
+  .filter(f => f.endsWith('.webp')).map(f => path.join('festival-prints', f));
 
 // Past Festivals library (historical.jsx fetches these on demand; never
 // precached). Only the index, the edition files, each festival's artist history and the scan calendar (every
@@ -125,7 +128,7 @@ const geoPlateFiles = existsSync(path.join(root, 'geo-maps'))
 const onlinePhotos = new Set(JSON.parse(await readFile(path.join(root, 'data/artist-photos/ledger.json'), 'utf8')).filter(r => r.online).map(r => r.asset));
 const artistPhotoFiles = existsSync(path.join(root, 'artist-photos'))
   ? (await readdir(path.join(root, 'artist-photos'))).filter(f => /\.(webp|png|jpg)$/.test(f)).map(f => path.join('artist-photos', f)).filter(f => !onlinePhotos.has(f)) : [];
-const allFiles = [...new Set([...COPY, ...buildFiles, ...imgFiles, ...dataFiles, ...festivalArtFiles, ...historicalFiles, ...fontFiles, ...geoPlateFiles, ...artistPhotoFiles])];
+const allFiles = [...new Set([...COPY, ...buildFiles, ...imgFiles, ...dataFiles, ...festivalArtFiles, ...festivalPrintFiles, ...historicalFiles, ...fontFiles, ...geoPlateFiles, ...artistPhotoFiles])];
 for (const file of allFiles) {
   const src = path.join(root, file);
   if (!existsSync(src)) {

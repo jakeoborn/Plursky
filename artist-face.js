@@ -6,8 +6,8 @@
 // covered or saved, and it sits over the Spotify logo linking to that artist.
 //
 // A wrong face is worse than a letter, so the photo needs a second opinion:
-// the artist Spotify returns is the one Wikidata names for this act
-// (data-spotify, from data/artist-photos/spotify-ids.json), or no other artist
+// the artist Spotify returns is the one Wikidata or MusicBrainz names for this
+// act (data-spotify, from data/artist-photos/spotify-ids.json), or no other artist
 // on Spotify has the name (`only`). Anything else keeps the letter.
 (function () {
   "use strict";
@@ -31,6 +31,15 @@
     for (var k in attrs) n.setAttribute(k, attrs[k]);
     return n;
   }
+  // These are the pages with no photo of our own, so this is where the artist
+  // or their team can offer one (add-photo.html, by email).
+  var end = document.querySelector("main > .wrap");
+  if (end) {
+    var offer = el("p", { "class": "note" }), a = el("a", { href: "/add-photo.html#" + encodeURIComponent(name), rel: "nofollow", "data-add-photo": "" });
+    a.textContent = "Add your photo";
+    offer.append("Are you " + name + ", or on their team? ", a);
+    end.appendChild(offer);
+  }
   function show(d) {
     var href = "https://open.spotify.com/artist/" + d.spotifyId;
     var img = el("img", { alt: name, width: 160 });
@@ -47,6 +56,6 @@
   }
   fetch(FN + encodeURIComponent(name) + (known ? "" : "&sole=1")).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !IMG.test(d.url || "") || !ID.test(d.spotifyId || "")) return;
-    if (known ? d.spotifyId === known : d.only === true) show(d);
+    if (known ? known.split(" ").indexOf(d.spotifyId) >= 0 : d.only === true) show(d);
   }).catch(function () {});
 })();

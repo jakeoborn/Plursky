@@ -5,6 +5,7 @@
 //   1. Every color, type size and corner in DESIGN.md is what index.html ships.
 //   2. Every text color reads at 4.5:1 or better on every ground, in both modes.
 //   3. Text under 11px, retired fonts and typed-in colors only go down.
+//   4. Every copy of the logo has the same letters.
 import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -62,6 +63,13 @@ for (const [what, [re, most]] of Object.entries(MOST)) {
   check(n <= most, `${n - most} new use(s) of ${what}. See DESIGN.md.`);
   if (n < most) console.log(`  · ${what}: down to ${n}; lower the limit of ${most} in scripts/test-design-guide.mjs`);
 }
+
+// ── 4. One logo ─────────────────────────────────────────────────────────────
+// The letters are written out wherever a mask can't reach. They must not drift.
+const letters = (read("chrome.jsx").match(/PLURSKY_LOGO_PATH = "([^"]+)"/) || [])[1];
+check(!!letters, "chrome.jsx has no PLURSKY_LOGO_PATH");
+for (const f of ["logo-word.svg", "callback.html", ...["og-card", "og-first", "og-birthday", "share-card"].map(n => `scripts/templates/${n}.html`)])
+  check(read(f).includes(`d="${letters}"`), `${f} does not draw the logo in chrome.jsx (PLURSKY_LOGO_PATH).`);
 
 if (failed) { console.error(`✗ design guide: ${failed} of ${checks} checks failed`); process.exit(1); }
 console.log(`✓ design guide: ${checks} checks`);

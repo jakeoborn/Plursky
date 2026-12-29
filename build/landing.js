@@ -824,23 +824,23 @@ function _spotlightWhen(entry, now) {
     label: `In ${Math.round(days / 30.4)} months`
   };
 }
-function _spotlightPicks(ordered, now, plus, max = 8) {
+function _spotlightPicks(ordered, now, plus, max = 8, skip = null) {
   var phase = f => typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming";
   return (ordered || []).filter(f => {
     var ph = phase(f);
     if (ph !== "live" && ph !== "upcoming") return false;
-    if (!landingCanEnter(f, now, plus)) return false;
-    var rec = typeof festivalArtFor === "function" ? festivalArtFor(f.config.id) : null;
-    return !!(rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || ""));
+    if (!landingCanEnter(f, now, plus) || f.config.id === skip) return false;
+    return true;
   }).slice(0, max);
 }
 function LandingSpotlight({
   ordered,
   now,
   plus,
-  onEnter
+  onEnter,
+  skip
 }) {
-  var picks = _spotlightPicks(ordered, now, plus);
+  var picks = _spotlightPicks(ordered, now, plus, 8, skip);
   if (picks.length === 0) return null;
   return React.createElement("section", {
     "data-landing-spotlight": true,
@@ -858,7 +858,6 @@ function LandingSpotlight({
     className: "spot-rail"
   }, picks.map((f, i) => {
     var c = f.config;
-    var rec = festivalArtFor(c.id);
     var when = _spotlightWhen(f, now);
     var spotTitle = String(c.name || c.shortName || "").replace(/\s+(19|20)\d{2}$/, "");
     return React.createElement("div", {
@@ -869,30 +868,26 @@ function LandingSpotlight({
       }
     }, React.createElement("button", {
       "data-landing-spot": c.id,
-      className: "spot-card",
+      className: "spot-card pk",
+      "data-sky": festivalPrint(c.id).sky,
       onClick: () => onEnter(c.id),
       "aria-label": `${c.name}. ${when.label}. ${c.location || ""}`
-    }, React.createElement("span", {
-      className: "spot-media",
-      "aria-hidden": "true"
-    }, React.createElement("img", {
-      src: `./${rec.card}`,
-      alt: "",
-      decoding: "async",
-      loading: i < 2 ? "eager" : "lazy"
+    }, React.createElement(PrintScene, {
+      id: c.id,
+      eager: i < 2
     }), React.createElement("span", {
-      className: "spot-scrim"
-    })), React.createElement("span", {
+      className: "spot-text"
+    }, React.createElement("span", {
+      className: "spot-name"
+    }, spotTitle), React.createElement("span", {
+      className: "spot-meta"
+    }, npNoBreak(c.dates || "")), React.createElement("span", {
+      className: "spot-meta"
+    }, c.location)), React.createElement("span", {
       className: `spot-when${when.live ? " live" : ""}`
     }, when.live && React.createElement("i", {
       "aria-hidden": "true"
-    }), React.createElement("span", null, when.label)), React.createElement("span", {
-      className: "spot-text"
-    }, React.createElement("span", {
-      className: `spot-name${spotTitle.length > 16 ? " long" : ""}`
-    }, spotTitle), React.createElement("span", {
-      className: "spot-meta"
-    }, c.location, c.dates ? " · " + c.dates : ""))));
+    }), React.createElement("span", null, when.label))));
   })));
 }
 var GET_APP_DISMISS_KEY = "plursky_get_app_dismissed_at";
@@ -1095,6 +1090,8 @@ function GeneralLandingScreen({
   var countdown = _landingCountdownTarget(ordered, savedIds, now, plus);
   var showPrimary = primary && !(countdown && countdown.entry === primary);
   var lead = countdown && countdown.entry || primary || null;
+  var heroCfg = countdown && countdown.entry.config;
+  var heroSky = heroCfg ? phaseOf(countdown.entry) === "live" && printHour(heroCfg, now) || festivalPrint(heroCfg.id).sky : "red";
   var browseRef = React.useRef(null);
   var toBrowse = () => {
     try {
@@ -1174,33 +1171,45 @@ function GeneralLandingScreen({
     "aria-hidden": "true"
   }), React.createElement("div", {
     className: "lp-sheet"
-  }, React.createElement(LandingNight, null, React.createElement("header", {
+  }, React.createElement("div", {
+    className: "pk pk-home",
+    "data-landing-hero": true,
+    "data-sky": heroSky
+  }, React.createElement("header", {
     className: "np-head lp-head"
   }, React.createElement("h1", {
-    className: "np-mono-m lp-mark"
-  }, "Plursky"), React.createElement("span", {
+    className: "lp-mark"
+  }, React.createElement(PlurskyLogo, {
+    height: 26
+  })), React.createElement("span", {
     className: "lp-count"
-  }, upcomingCount ? `${upcomingCount} festivals coming up` : `${registry.length} festivals`)), React.createElement("div", {
-    className: "lp-top"
-  }, React.createElement("section", {
+  }, upcomingCount ? `${upcomingCount} festivals coming up` : `${registry.length} festivals`)), countdown ? React.createElement(LandingNextUp, {
+    target: countdown,
+    onEnter: enterFestival
+  }) : React.createElement("section", {
     className: "lp-hero",
     "aria-label": "Plursky"
   }, React.createElement("h2", {
     className: "lp-word",
     "data-fit-words": true,
     "data-fit-min": "40"
-  }, "Pick a", React.createElement("br", null), "festival."), React.createElement("p", {
+  }, "Pick a festival."), React.createElement("p", {
     className: "np-body lp-lede"
-  }, "Plan the night, live it, and keep it."), showPrimary && React.createElement("button", {
+  }, "Plan the night, live it, and keep it."))), showPrimary && React.createElement("div", {
+    className: "lp-pad"
+  }, React.createElement("button", {
     type: "button",
     className: "np-act",
     onClick: () => enterFestival(primary.config.id)
   }, React.createElement("span", null, phaseOf(primary) === "live" ? `Open ${primary.config.name}` : `Plan ${primary.config.name}`), React.createElement("span", {
     "aria-hidden": "true"
-  }, "↗"))), countdown && React.createElement(LandingNextUp, {
-    target: countdown,
-    onEnter: enterFestival
-  })), React.createElement("section", {
+  }, "↗"))), React.createElement(GetTheAppCard, null), !term && React.createElement(LandingSpotlight, {
+    ordered: ordered,
+    now: now,
+    plus: plus,
+    onEnter: enterFestival,
+    skip: countdown ? countdown.entry.config.id : null
+  }), React.createElement("section", {
     className: "lp-four",
     "aria-label": "Every festival, four steps"
   }, React.createElement("div", {
@@ -1212,12 +1221,7 @@ function GeneralLandingScreen({
     className: "np-mono"
   }, "Starts with ", leadName)), typeof NpJourney === "function" && React.createElement(NpJourney, {
     steps: steps
-  }))), React.createElement(GetTheAppCard, null), !term && React.createElement(LandingSpotlight, {
-    ordered: ordered,
-    now: now,
-    plus: plus,
-    onEnter: enterFestival
-  }), React.createElement("div", {
+  })), React.createElement("div", {
     className: "lp-sect"
   }, React.createElement("h2", {
     "data-fit-words": true,
@@ -1329,102 +1333,6 @@ function GeneralLandingScreen({
     } : undefined
   })))));
 }
-var LANDING_NIGHT = ["night-dusk.webp", "night-peak.webp", "night-dawn.webp"];
-function _landingNightMix(t) {
-  var x = Math.max(0, Math.min(1, t));
-  var ease = (a, b) => {
-    var k = Math.max(0, Math.min(1, (x - a) / (b - a)));
-    return k * k * (3 - 2 * k);
-  };
-  return {
-    peak: ease(0.06, 0.32),
-    dawn: ease(0.8, 0.98)
-  };
-}
-function LandingNight({
-  children
-}) {
-  var ref = React.useRef(null);
-  var film = React.useRef(null);
-  var {
-    active: saving
-  } = useBatterySaver();
-  var [allowed] = React.useState(() => {
-    try {
-      return !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData);
-    } catch {
-      return false;
-    }
-  });
-  var moving = allowed && !saving;
-  React.useEffect(() => {
-    var el = ref.current;
-    if (!el) return;
-    var sc = el.parentElement;
-    while (sc && !/(auto|scroll)/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
-    var target = sc || window;
-    var raf = 0;
-    var paint = () => {
-      raf = 0;
-      var r = el.getBoundingClientRect();
-      var top = sc ? sc.getBoundingClientRect().top : 0;
-      var h = sc ? sc.clientHeight : window.innerHeight;
-      var m = _landingNightMix((top - r.top) / Math.max(1, r.height - h));
-      el.style.setProperty("--peak", m.peak.toFixed(3));
-      el.style.setProperty("--dawn", m.dawn.toFixed(3));
-      var v = film.current;
-      if (v) {
-        if (m.peak >= 1) v.pause();else if (v.paused && !v.ended) {
-          var p = v.play();
-          if (p && p.catch) p.catch(() => {});
-        }
-      }
-    };
-    var on = () => {
-      if (!raf) raf = requestAnimationFrame(paint);
-    };
-    paint();
-    target.addEventListener("scroll", on, {
-      passive: true
-    });
-    window.addEventListener("resize", on);
-    return () => {
-      cancelAnimationFrame(raf);
-      target.removeEventListener("scroll", on);
-      window.removeEventListener("resize", on);
-    };
-  }, []);
-  return React.createElement("div", {
-    className: "lp-night",
-    ref: ref,
-    "data-landing-night": true
-  }, React.createElement("div", {
-    className: "lp-frame",
-    "aria-hidden": "true"
-  }, React.createElement("div", {
-    className: "lp-sky"
-  }, moving && React.createElement("video", {
-    ref: film,
-    src: "./night-dusk.mp4",
-    muted: true,
-    playsInline: true,
-    autoPlay: true,
-    preload: "auto",
-    disablePictureInPicture: true,
-    onPlaying: e => {
-      e.currentTarget.style.opacity = 1;
-    }
-  }), LANDING_NIGHT.map((f, i) => React.createElement("img", {
-    key: f,
-    src: `./${f}`,
-    alt: "",
-    decoding: "async",
-    loading: i ? "lazy" : "eager",
-    fetchpriority: i ? "low" : "high"
-  })))), React.createElement("div", {
-    className: "lp-over"
-  }, children));
-}
 function LandingNextUp({
   target,
   onEnter
@@ -1448,69 +1356,39 @@ function LandingNextUp({
       document.removeEventListener("visibilitychange", vis);
     };
   }, []);
-  var [photoFailed, setPhotoFailed] = React.useState(false);
   if (!c || typeof posterCountdownModel !== "function") return null;
   var m = posterCountdownModel(entry, now);
   if (!m) return null;
-  var sk = typeof npAccent === "function" ? npAccent(c) : null;
-  var rec = typeof festivalArtFor === "function" ? festivalArtFor(c.id) : null;
-  var photo = !photoFailed && rec && rec.card && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) ? rec.card : null;
   var live = m.phase === "live";
   var eyebrow = live ? "On now" : target.kind === "saved" ? "Your next festival" : "Next up";
-  var words = typeof npWords === "function" ? npWords(c.name) : [{
-    w: c.name
-  }];
-  var shortName = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
-  var nb = typeof npNoBreak === "function" ? npNoBreak : x => x;
-  var cells = m.cells && m.cells.length ? m.cells : [[m.unit, m.big]];
+  var name = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
   return React.createElement("section", {
-    className: "np-poster lp-ticket",
+    className: "lp-ticket",
     "data-landing-countdown": c.id,
-    "data-np-accent": sk ? sk.acc : "none",
-    style: sk ? {
-      "--np-rule": sk.acc
-    } : undefined,
     "aria-label": `${eyebrow}: ${c.name}`
-  }, React.createElement("div", {
-    className: "np-meta"
-  }, React.createElement("span", {
-    className: "np-mono"
-  }, eyebrow), React.createElement("span", {
-    className: "np-mono"
-  }, "Edition ", m.year || "")), React.createElement("h2", {
+  }, React.createElement("h2", {
     className: "lp-tname",
     "data-fit-words": true,
-    "data-fit-min": "24"
-  }, words.map((x, i) => React.createElement(React.Fragment, {
-    key: i
-  }, i ? " " : "", x.roman ? React.createElement("span", {
-    className: "np-roman"
-  }, x.w) : x.w))), React.createElement("div", {
-    className: "np-mono-m lp-tmeta"
-  }, nb(c.dates || ""), m.place ? React.createElement(React.Fragment, null, React.createElement("br", null), m.place) : null), React.createElement("dl", {
-    className: "hist-stats lp-cells",
-    "aria-label": m.caption,
-    style: {
-      gridTemplateColumns: `repeat(${Math.max(1, cells.length)},minmax(0,1fr))`
-    }
-  }, cells.map(([k, v]) => React.createElement("div", {
-    key: k
-  }, React.createElement("dt", {
-    className: "np-mono"
-  }, k), React.createElement("dd", null, v)))), photo && React.createElement("figure", {
-    className: "np-photo lp-tphoto"
-  }, React.createElement("img", {
-    src: `./${photo}`,
-    alt: "",
-    decoding: "async",
-    onError: () => setPhotoFailed(true)
-  })), React.createElement("button", {
+    "data-fit-min": "34"
+  }, React.createElement(NpName, {
+    name: c.name
+  })), React.createElement("p", {
+    className: "pk-when"
+  }, npNoBreak(c.dates || ""), m.place ? React.createElement(React.Fragment, null, " · ", React.createElement("span", null, m.place)) : null), React.createElement(PrintScene, {
+    id: c.id,
+    eager: true,
+    wide: true
+  }), React.createElement("div", {
+    className: "pk-band lp-band"
+  }, React.createElement(PrintCount, {
+    m: m
+  }), React.createElement("button", {
     type: "button",
-    className: "np-cut lp-go",
+    className: "lp-go",
     onClick: () => onEnter(c.id)
-  }, React.createElement("b", null, live ? "Open" : "Plan", " ", shortName), React.createElement("span", {
+  }, React.createElement("b", null, live ? "Open" : "Plan", " ", name), React.createElement("span", {
     "aria-hidden": "true"
-  }, "↗")));
+  }, "→"))));
 }
 function FestivalSaveRow({
   festivalId,

@@ -138,6 +138,7 @@
   {"id": "pr263", "commit": "31cb430481", "what": "between weekends the schedule showed the wrong one", "guards": ["test:test-acl-w2-now"]},
   {"id": "pr265", "commit": "d442d2b54e", "what": "YOU label off its point in portrait", "guards": ["test:test-map-overlay-registration"]},
   {"id": "pr270", "commit": "94960da559", "what": "appearance check failed on outside replies", "guards": ["test:test-appearance"]},
+  {"id": "appearance-half-covered-label", "commit": "this change", "what": "appearance check failed on photo labels half under the tab bar, reading the bar as their background", "guards": ["test:test-appearance"]},
   {"id": "pr276", "commit": "71e5c7eaa2", "what": "recap printed the year twice", "guards": ["test:test-appearance"]},
   {"id": "pr277", "commit": "3b38fdc3d7", "what": "a name changed size between loads", "guards": ["test:test-artist-no-day", "test:test-appearance"]},
   {"id": "pr278", "commit": "eb0a337f5b", "what": "appearance check read a folding header as a colour change", "guards": ["test:test-appearance"]},
@@ -302,6 +303,9 @@
   {"id": "library-match-part-names", "commit": "this change", "what": "library matching took part of a name for the whole, so liking \"Ye\" matched Yellow Claw", "guards": ["verify:Spotify playlist gate"]},
   {"id": "ef-programme-as-acts", "commit": "this change", "what": "Electric Forest 2023 to 2025 listed yoga classes, talks and workshops as artists with sets", "guards": ["verify:Historical-editions gate"]},
   {"id": "festival-page-utc-today", "commit": "this change", "what": "a page rebuilt during a US festival's last night used the UTC date, said the festival was past and took its ticket links down", "guards": ["verify:Page status"]},
-  {"id": "commons-flags-unread-by-name", "commit": "this change", "what": "adding a photo by name took it as clean when Commons' deletion and permission flags could not be read", "guards": ["test:test-commons-photos"]}
+  {"id": "commons-flags-unread-by-name", "commit": "this change", "what": "adding a photo by name took it as clean when Commons' deletion and permission flags could not be read", "guards": ["test:test-commons-photos"]},
+  {"id": "live-bar-dark-on-dark", "commit": "this change", "what": "the live bar's act name was dark on dark in Light mode", "guards": ["test:test-appearance"]},
+  {"id": "live-bar-over-tabs", "commit": "this change", "what": "on iPhones the live bar covered the top of the tab bar", "guards": ["test:test-appearance"]},
+  {"id": "landing-button-cut", "commit": "this change", "what": "on iPhones the first screen's button ran off the bottom edge", "guards": ["test:test-block-prints"]}
  ]
 }

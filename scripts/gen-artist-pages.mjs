@@ -65,15 +65,17 @@ const PHOTOS = photoCtx.window.PLURSKY_ARTIST_PHOTOS || {};
   const listed = (readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').match(/\/f\/[a-z0-9-]+\/<\/loc>/g) || []).length;
   if (made < listed) { console.error(`[artists] f/ holds ${made} festival pages and the sitemap lists ${listed}: run gen-festival-pages.mjs first, not at the same time`); process.exit(1); }
 }
-// Each act's own Spotify artist id, as Wikidata records it. artist-face.js
+// Each act's own Spotify artist id, as Wikidata or MusicBrainz records it
+// (`also`: its other profiles; scripts/build-spotify-ids.mjs). artist-face.js
 // shows a Spotify photo only when Spotify's answer is this artist, or the only
 // one by that name.
 const SPOTIFY_IDS = JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/spotify-ids.json'), 'utf8'));
 // Acts a festival lists as unlinked (chrome.jsx nameLookupHeld): never looked up by name.
-// Nor are the billings a person found to share a better-known act's name (hold.json).
+// Nor are the billings a person found to share a better-known act's name (hold.json),
+// until someone matches the exact act (then its page waits for that id, never a name).
 const HELD = new Set([
   ...Object.values(DS).flatMap(d => (d.artists || []).filter(a => a.unlinked).map(a => artistKey(a.name))),
-  ...JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/hold.json'), 'utf8')).keys,
+  ...JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/hold.json'), 'utf8')).keys.filter(k => !SPOTIFY_IDS[k]),
 ]);
 const FACTS = JSON.parse(readFileSync(path.join(ROOT, 'data/artists/facts.json'), 'utf8')).artists;
 const hasFestPage = id => existsSync(path.join(ROOT, 'f', id, 'index.html'));
@@ -303,7 +305,7 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
 
   const photo = photoFor(key);
   const ask = !photo && r.kind === 'performer' && !HELD.has(key);
-  const tile = `<div class="tile"${ask ? ` data-face="${esc(name)}"${SPOTIFY_IDS[key] ? ` data-spotify="${esc(SPOTIFY_IDS[key].id)}"` : ''}` : ''} aria-hidden="true">${esc((name.match(/[\p{L}\p{N}]/u) || ['?'])[0].toUpperCase())}</div>`;
+  const tile = `<div class="tile"${ask ? ` data-face="${esc(name)}"${SPOTIFY_IDS[key] ? ` data-spotify="${esc([SPOTIFY_IDS[key].id, ...(SPOTIFY_IDS[key].also || [])].join(' '))}"` : ''}` : ''} aria-hidden="true">${esc((name.match(/[\p{L}\p{N}]/u) || ['?'])[0].toUpperCase())}</div>`;
   const pic = photo
     ? `<figure class="pic"><img src="/${esc(photo.asset)}" alt="${esc(name)}" width="160" height="160" loading="eager"></figure>`
     : tile;

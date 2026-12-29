@@ -32,7 +32,7 @@ import { fileURLToPath } from 'node:url';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { artistPageKeys } from './lib/artist-pages.mjs';
 import { yearRange } from './lib/career-lookback.mjs';
-import { pastPageIds, MIN_ACTS, SHORT_NAMES } from './lib/past-pages.mjs';
+import { pastPageIds, pastPageListed, MIN_ACTS, INDEX_MIN_ACTS, SHORT_NAMES } from './lib/past-pages.mjs';
 import { loadRegistry } from './lib/load-registry.mjs';
 import '../data/artist-key.js';
 
@@ -212,7 +212,10 @@ ${FOLD_CSS}  footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid
 // iOS Safari's Smart App Banner. Page chrome, not content: the lastmod hash
 // leaves it out, the same as the genre and artist pages.
 const APP_BANNER = appBannerMeta(CT) + '\n';
-function shell({ title, desc, url, ld, body, css = '' }, lastmod) {
+// A thin year stays on the site and out of search (lib/past-pages.mjs). Left out of
+// the lastmod hash too: the page's content did not change.
+const NOINDEX = '<meta name="robots" content="noindex, follow">\n';
+function shell({ title, desc, url, ld, body, css = '', listed = true }, lastmod) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -220,7 +223,7 @@ function shell({ title, desc, url, ld, body, css = '' }, lastmod) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 ${APP_BANNER}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${esc(url)}">
+${listed ? '' : NOINDEX}<link rel="canonical" href="${esc(url)}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="${esc(title)}">
@@ -463,7 +466,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
       ...(venue && { location: { '@type': 'Place', name: venue, ...(address && { address: { '@type': 'PostalAddress', ...address } }) } }),
       performer: sortedActs.filter(a => top.includes(a.name)).concat(sortedActs.filter(a => !top.includes(a.name))).slice(0, 25).map(a => ({ '@type': 'PerformingGroup', name: a.name })) },
   ];
-  return { title, desc, url, ld, body, css: ups.length ? UPS_CSS : '' };
+  return { title, desc, url, ld, body, css: ups.length ? UPS_CSS : '', listed: pastPageListed(row) };
 }
 
 // Years that had enough acts early link to /first/ with that year picked. Left
@@ -527,8 +530,8 @@ const ledger = existsSync(LEDGER) ? readJson(LEDGER) : {};
 const next = {}, files = new Map(), rows = [];
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emit = (rel, model, k) => {
-  const h = hash(shell(model, null).replace(APP_BANNER, '').replace(SAW_FIRST_LINKS, '')), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
-  next[k] = { h, d }; files.set(rel, shell(model, d)); rows.push([model.url, d]);
+  const h = hash(shell(model, null).replace(APP_BANNER, '').replace(NOINDEX, '').replace(SAW_FIRST_LINKS, '')), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
+  next[k] = { h, d }; files.set(rel, shell(model, d)); if (model.listed !== false) rows.push([model.url, d]);
 };
 emit('index.html', indexPage(), '_index');
 for (const row of INDEX.filter(e => PAGED.has(e.id)).sort((a, b) => a.id.localeCompare(b.id))) emit(`${row.id}/index.html`, editionPage(row), row.id);
@@ -553,4 +556,4 @@ mkdirSync(OUT, { recursive: true });
 for (const d of readdirSync(OUT, { withFileTypes: true })) if (d.isDirectory() && !files.has(`${d.name}/index.html`)) rmSync(path.join(OUT, d.name), { recursive: true });
 for (const [rel, body] of files) { const p = path.join(OUT, rel); mkdirSync(path.dirname(p), { recursive: true }); writeFileSync(p, body); }
 writeFileSync(path.join(ROOT, 'sitemap-past.xml'), sitemap);
-console.log(`[past] ${PAGED.size} past edition pages of ${INDEX.length} editions (${INDEX.length - PAGED.size} without a page: under ${MIN_ACTS} acts or already a festival page)`);
+console.log(`[past] ${PAGED.size} past edition pages of ${INDEX.length} editions (${INDEX.length - PAGED.size} without a page: under ${MIN_ACTS} acts or already a festival page), ${rows.length - 1} in the sitemap (the rest have no set times and under ${INDEX_MIN_ACTS} acts: noindex)`);

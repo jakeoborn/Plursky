@@ -176,7 +176,8 @@ try {
     // A heading set as stacked poster words (Today's print) reads back with
     // line breaks and in caps; it is still the festival's name.
     const norm = (t) => t.replace(/\s+/g, ' ').trim().toLowerCase();
-    const h1 = [...document.querySelectorAll('h1')].filter(h => h.getClientRects().length).map(h => norm(h.innerText));
+    const h1 = [...document.querySelectorAll('h1')].filter(h => h.getClientRects().length)
+      .map(h => norm(h.innerText || h.querySelector('[aria-label]')?.getAttribute('aria-label') || '')); // the landing heading is the logo
     const tab = (document.querySelector('[aria-current=page]')?.innerText || '').trim();
     const artist = is.artist ? (window.ARTISTS || []).find(a => a.id === is.artist)?.name : null;
     const photo = [...document.querySelectorAll('body *')].some(e => /url\("?blob:/.test(getComputedStyle(e).backgroundImage));
@@ -240,7 +241,12 @@ try {
         mediaInk.push([t, cs.color]);
         const px = parseFloat(cs.fontSize), wt = parseInt(cs.fontWeight) || 400;
         el.setAttribute('data-appearance-media', String(mediaBoxes.length));
-        mediaBoxes.push({ t, color: cs.color, op, large: px >= 24 || (px >= 18.66 && wt >= 700), x: Math.max(0, r.left), y: Math.max(0, r.top), w: Math.min(W, r.right) - Math.max(0, r.left), h: Math.min(H, r.bottom) - Math.max(0, r.top) });
+        // Part of the label can sit under the tab bar on this screenful, and the
+        // pixels read there are the bar's. `clear` = nothing covers its corners.
+        const L = Math.max(0, r.left) + 1, R = Math.min(W, r.right) - 1, T = Math.max(0, r.top) + 1, B = Math.min(H, r.bottom) - 1;
+        const clear = [[L, T], [R, T], [L, B], [R, B]].every(([cx, cy]) => { const u = document.elementFromPoint(cx, cy); return !!u && (u === el || el.contains(u) || u.contains(el)); });
+        const id = el.__appearanceId ||= (window.__appearanceIds = (window.__appearanceIds || 0) + 1);
+        mediaBoxes.push({ id, clear, t, color: cs.color, op, large: px >= 24 || (px >= 18.66 && wt >= 700), x: Math.max(0, r.left), y: Math.max(0, r.top), w: Math.min(W, r.right) - Math.max(0, r.left), h: Math.min(H, r.bottom) - Math.max(0, r.top) });
         continue;
       }
       // What is painted under the text, in real paint order (elementsFromPoint):
@@ -380,7 +386,7 @@ try {
         const p = m[1].split(/[\s,/]+/).filter(Boolean).map(Number), a = (p.length > 3 ? p[3] : 1) * b.op;
         const fg = [0, 1, 2].map(j => p[j] * a + bg[j] * (1 - a));
         const [x, y] = [lum(fg), lum(bg)].sort((u, v) => v - u), cr = (x + 0.05) / (y + 0.05);
-        if (cr < (b.large ? 3 : 4.5)) out.push({ t: b.t, cr: +cr.toFixed(2), fg: b.color, bg: `pixels rgb(${bg.map(Math.round).join(',')})`, px: b.large ? 'large' : 'small' });
+        if (cr < (b.large ? 3 : 4.5)) out.push({ id: b.id, clear: b.clear, t: b.t, cr: +cr.toFixed(2), fg: b.color, bg: `pixels rgb(${bg.map(Math.round).join(',')})`, px: b.large ? 'large' : 'small' });
       }
       return out;
     }, [png.toString('base64'), boxes]);
@@ -448,7 +454,7 @@ try {
       // Audit the whole screen, not the first viewport: step the main
       // scroller, and keep a settled screenshot of every screenful for the
       // leak check below (a leak below the fold is still a leak).
-      const a = { fails: [], media: 0, measured: 0 }, seen = new Set(), fresh = [], freshRects = [], freshFold = [];
+      const a = { fails: [], media: 0, measured: 0 }, seen = new Set(), clearIds = new Set(), covered = [], fresh = [], freshRects = [], freshFold = [];
       const fits = new Map();
       onMediaInk[`${key}/${mode}`] = new Map();
       await shot(A.page);   // settle first: a skeleton still loading is not a leak
@@ -463,10 +469,14 @@ try {
         const r = await audit(A.page);
         a.media += r.media; a.measured += r.measured;
         for (const [t, c] of r.mediaInk) onMediaInk[`${key}/${mode}`].set(t, c);
-        for (const f of await mediaContrast(A.page, r.mediaBoxes)) { const k = f.t + f.fg; if (!seen.has(k)) { seen.add(k); a.fails.push(f); } }
+        for (const b of r.mediaBoxes) if (b.clear) clearIds.add(b.id);
+        for (const f of await mediaContrast(A.page, r.mediaBoxes)) { if (!f.clear) { covered.push(f); continue; } const k = f.t + f.fg; if (!seen.has(k)) { seen.add(k); a.fails.push(f); } }
         if (mode === 'dark') for (const x of await names(A.page)) nameFails.add(`[${key}] ${x}`);
         for (const f of r.fails) { const k = f.t + f.fg; if (!seen.has(k)) { seen.add(k); a.fails.push(f); } }
       }
+      // A label that failed while partly covered is let off only if the same
+      // element was measured in the clear on another screenful.
+      for (const f of covered) { const k = f.t + f.fg; if (!clearIds.has(f.id) && !seen.has(k)) { seen.add(k); a.fails.push(f); } }
       await A.page.evaluate(() => { const sc = document.querySelector('[data-appearance-scroller]'); if (sc) { sc.scrollTop = 0; sc.removeAttribute('data-appearance-scroller'); } });
       await A.page.clock.runFor(300); await A.page.waitForTimeout(80);
       totals[`${key}/${mode}`] = { measured: a.measured, media: a.media, fails: a.fails.length, steps };
@@ -535,6 +545,29 @@ try {
     for (const [t, c] of d) if (l.has(t) && l.get(t) !== c) check(false, `[${key}] "${t}" sits on a photo but changes colour with the mode (${c} → ${l.get(t)}); use --media-ink`);
   }
   check(true, 'names audit ran');
+
+  // The live bar only shows beside a stage (here through the app's own debug flag), so no screen above
+  // has it. It is dark in both modes: in Light its act name was dark on dark.
+  for (const pick of ['dark', 'light']) {
+    const { ctx, page } = await open({ pick, extra: { 'plursky-debug-live': 'true' } });
+    const bar = await page.waitForSelector('[data-live-bar]', { timeout: 15000 }).catch(() => null);
+    check(!!bar, `live bar (${pick}): not shown beside a live stage`);
+    if (bar) {
+      const text = await bar.innerText();
+      check(/LIVE ·/.test(text) && /CAPTURE/.test(text) && text.trim().split('\n').length >= 3, `live bar (${pick}): expected a stage, an act and CAPTURE, got ${JSON.stringify(text)}`);
+      await page.clock.runFor(1000); await page.waitForTimeout(500);
+      const a = await audit(page), inBar = (t) => t && text.replace(/\s+/g, ' ').includes(t.replace(/\s+/g, ' '));
+      const low = [...a.fails, ...(await mediaContrast(page, a.mediaBoxes))].filter(f => inBar(f.t));
+      check(!low.length, `live bar (${pick}): ${low.map(f => `"${f.t}" ${f.cr}:1`).join(', ')}`);
+    }
+    // On an iPhone the tab bar is taller by the home indicator's space.
+    const cdp = await ctx.newCDPSession(page);
+    await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 59, bottom: 34 } });
+    await page.waitForTimeout(200);
+    const over = await page.evaluate(() => { const b = document.querySelector('[data-live-bar]')?.getBoundingClientRect(), t = document.querySelector('.ps-tabbar')?.getBoundingClientRect(); return b && t ? { by: Math.round(b.bottom - t.top), tab: Math.round(t.height) } : null; });
+    check(over && over.tab >= 80 && over.by <= 0, `live bar (${pick}): with a home indicator it covers the tab bar (${JSON.stringify(over)})`);
+    await ctx.close();
+  }
 
   // ── Rules ─────────────────────────────────────────────────────────────────
   {

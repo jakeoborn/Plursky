@@ -1,0 +1,600 @@
+{
+ "note": "Acts a person matched by eye, only to show the right Spotify photo (scripts/build-spotify-ids.mjs). confirm: key to MusicBrainz id. linked: the Spotify artist a promoter that books the act links from its own page for it.",
+ "confirm": {
+  "2charm": "72e3ce54-fd0c-4396-b5d5-bc749e660940",
+  "33-below": "bfbf56a8-3de6-4389-8d57-d57428f5e80a",
+  "3oh-3": "125948ec-7f91-4d1a-8b83-accbf50fae3d",
+  "aerea": "874b75f5-f4ce-415b-9dd9-a07414c7dbe4",
+  "aeronave-adolescente": "b1208023-f1f3-4cc8-a1bb-571fba619859",
+  "ahmed-spins": "d6d516c2-e439-4f8a-a2eb-3cbe5a1af92a",
+  "alain-johannes": "89df2e69-b89b-410d-b792-00898f4e5abc",
+  "alcala-norte": "aef107dc-ad4e-4557-b794-6c6a221ee27d",
+  "alemeda": "787a4eb5-e9b7-4944-b503-57020255104d",
+  "alex-vs-alex": "ed9aa668-8213-4709-a384-a2edabf1e9e0",
+  "aline-rocha": "bcb86686-80be-4fb1-bac4-968a1e36d08c",
+  "aluna": "4d937f0c-1248-4b0d-93f5-427059092c33",
+  "alyssa-jolee": "d3dc6114-ca77-447e-a81c-84f9d4d24751",
+  "amprs-and-nd": "91659e01-fb74-4613-83b8-2914de35de9e",
+  "ank": "ebe6d434-7c75-49bd-8f37-9206683b6744",
+  "anohni": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
+  "anoushka-maskey": "590983e0-b00f-4c38-92c0-ebd428c417fd",
+  "apollonia": "66be8397-4c17-406f-af8f-5a185db1b3ad",
+  "arkiin": "2466df83-529e-4029-b4e9-539def5200ac",
+  "artifakts": "e76f8491-87d1-4df9-8784-a66876653b8e",
+  "b0yg1rl": "77665963-0d44-4586-83f1-6484b00e5a07",
+  "bashkka": "bb2b0f8f-c74b-4887-b4bb-289c36df5c21",
+  "bella-renee": "640345a1-b122-4b9a-933b-30cdec4925dd",
+  "big-florida": "0b53488a-2993-406b-bb25-e6c977f71dc6",
+  "big-tim": "8390361e-8e10-4cea-8eaf-addfe7471603",
+  "biishop": "9084dce5-7a2c-4100-8680-09a900df45b4",
+  "blackstratblues": "3638caae-fc1d-4a40-816b-1a4b6922a8cf",
+  "blanco-palamera": "fda5a625-9fef-44ee-83bb-fd7945c98480",
+  "blaya": "cd616295-3ede-4db2-9455-e03c61f60570",
+  "bloom": "d8307c09-e3d0-44df-a01c-7d2696295d05",
+  "blossom": "6c01d9e9-7b27-4d30-bc4b-296e0caa5b80",
+  "bonkers": "623e0466-aef9-4638-a252-03c36d7ab6e2",
+  "bonnie-prince-billy": "7b0a63b2-b8e8-490e-b724-1d30cb5edfe3",
+  "borne": "24c8b594-89f0-4fd7-a5b2-171e1eff1908",
+  "braydon-terzo": "5e860867-2d2d-40c1-b5e2-089d4bf100df",
+  "broke-carrey": "61351aca-094e-46ba-8d79-d504d2e7b213",
+  "brondo": "e54701c9-57ad-4740-8be9-0cb550ca7bc8",
+  "bryce-alakai": "00b10e44-c713-4287-9532-99198c4e79ac",
+  "budang": "b4314772-5bb4-4033-8f79-da8956320df6",
+  "bushbaby": "fbd0e178-9f59-4ac3-862b-d2c60f349b13",
+  "bynz": "07a464a7-89a4-4354-9bb9-6fe5a4b401d8",
+  "cain-culto": "82fd7218-a6bb-4ccc-b001-86bd49c3cec7",
+  "carre": "06b9e782-1557-4fc3-9895-7e43c3f898b2",
+  "celo": "c5c34216-1243-4144-83dc-a7777c09a01f",
+  "chanel-beads": "00a8bd6b-4cb2-491c-8fe5-3fca06909973",
+  "chasewest": "46ec9a7d-848a-40ab-b615-435f13d8b3dd",
+  "chozen": "5b93c971-771a-49d1-a3cd-7e33abbbae10",
+  "cid": "c0efb1ee-e36f-4d52-971a-bd8ffec15442",
+  "clarissa": "a784d9d9-a3ac-4d55-8fc3-9dbec73f3898",
+  "clementaum": "3b9a2eeb-9542-4fbc-ab42-d635761080e3",
+  "close-friends-only": "2b7e7ba9-b740-444a-900d-d01f22f60ad6",
+  "clouds": "b6a899e8-d886-4562-bc22-269b9589c760",
+  "collect-200": "afdf1c06-a7af-49dd-b18d-9a7a40e8e1f6",
+  "cornelius": "df765d93-621c-437f-99fe-fda9e135f89a",
+  "costa": "662c04a9-92e7-4e04-b251-558febe813cf",
+  "cpark": "0ebda06d-e758-48aa-b2bd-a796b25ca0f9",
+  "cult-member": "f2f3998a-9155-44b8-8c88-d604883aefa4",
+  "cyril": "16e3cf10-13c4-4873-af5c-5a91474c0f6c",
+  "d-nox": "2609aafa-5195-4349-bd28-5335f140d2c4",
+  "d-o-d": "62141b8b-a802-4736-913e-c29f74d9ef5c",
+  "daily-bread": "defd5f38-2374-494a-8467-094dd994e825",
+  "dame-area": "aaedfe7d-1f36-4c8c-8ef4-a6087f04ccbf",
+  "dan-ghenacia": "1e7928fc-1a48-48bb-85c9-bbf6e4daa4f5",
+  "dandara": "5bc939bc-6df3-4838-a8d9-9997dd28f222",
+  "dani-dicostas": "34da5bb7-30ec-494a-882d-c9ae86536035",
+  "dart": "bfad9313-9808-4756-8fdd-4a03e7f5b61e",
+  "david-latour": "e32ab9ef-b24e-4cd3-bddd-963346c86774",
+  "davyboi": "aead9626-28ba-46ad-90a2-c7c601e31f7d",
+  "deafkids": "44966c96-9e36-483d-bfea-2625f8543615",
+  "deerock": "c76bc05f-a6ef-4c13-a67d-cbc9c7fa29d0",
+  "delcu": "53b6a396-3e34-4efa-9ab4-f681a32a38a4",
+  "dimibo": "b08170ce-8597-4159-ac3b-4fa205649424",
+  "dinamarca": "ad35e71a-b119-4856-bc87-a022ac6ce376",
+  "dinner-party": "7345d55f-8b2c-4471-8727-ec46c9244115",
+  "dirtwire": "cb761761-4f52-4f29-9825-314c6e3d20ac",
+  "distant-matter": "aa21ab0c-3f06-4a01-ba0b-3f6df76c9af5",
+  "dizgo": "8374fe36-ccb2-463b-89c2-5f37a264400f",
+  "dj-dave": "c9d7470f-721f-4ade-9ef9-538993da0d91",
+  "dj-guestlist": "19f25708-4ef5-45b2-9da3-2b5137568160",
+  "dj-habibeats": "d54acdb8-9e8b-48e5-b2c8-5bbdb0a75b76",
+  "dj-mandy": "12c0bdc7-31bc-4165-a89e-2322221f757b",
+  "dj-ramemes": "ba50cc2b-fd75-4ca9-95f3-d645cde8ad42",
+  "dj-susan": "cbc3481d-0c82-4764-b518-927b0e971198",
+  "dj-torke": "702dbb25-af92-4ec9-9213-7996dd60a887",
+  "don-caballero": "b93697af-a318-417a-b16e-a9eb47fbe2f8",
+  "donn-bhat": "23e34095-9383-4967-bc2e-d1d741afd4b2",
+  "dr-rude": "c100a0db-6652-4052-97b9-41d67edb5e3b",
+  "dubba-d": "6606b969-72ee-410a-8fd5-c14d69ea968d",
+  "ear": "1e7abe4c-1583-4fb2-8e43-d6fda872d61c",
+  "ecchi-mp4": "b1f9c7e5-c262-4464-9cb3-0e6cc75afe6c",
+  "effe-serieus": "7b73381a-d2a7-48d5-a552-3fda4d033502",
+  "el-buen-hijo": "bdb93207-488b-4a61-90bc-8421933b436f",
+  "eli": "4fd24dad-dbf0-408b-9fa4-7291414ddcef",
+  "enzocerobulto": "e27a292d-d888-436d-ac69-3d22a78fae59",
+  "esdeekid": "3d253cbd-fb66-4752-a8d1-f9b0db75bcea",
+  "esse": "02f76eef-a696-43ba-8ddb-7b76a23c0250",
+  "estoy-bien": "77de5f19-c7fe-4f43-b0c3-170ea9cf1685",
+  "faster-horses": "819020fe-0d66-4da2-af77-2fdf41add6f3",
+  "faybl": "bea60128-db21-4724-a979-7f00356d151c",
+  "fezzo": "4a9eae2e-f4a8-4324-a889-8236eee36ceb",
+  "finnuh": "2e0defe2-2ff9-473c-86d3-5ab8c1d0c2a1",
+  "first-day-back": "6c03ef9f-ff21-40eb-ba7c-68c1c724b26f",
+  "friko": "718287f6-773f-4b43-a47d-15c8a6df89b9",
+  "fuentes-prod": "3d7c2f4b-56e3-4ebf-9cb5-746d315e3445",
+  "full-of-hell": "af2373bf-4b18-4e06-954c-ab83946992c9",
+  "fumi": "83984d6d-664f-4972-b3d6-7979108ffca2",
+  "gazella": "589ef35b-f8b1-48a7-9064-0c2bf57aa402",
+  "genesi": "92b50146-bfa8-4cde-903e-7419fe412f2a",
+  "getdown-services": "ca57dd61-590f-4605-85ec-72e947a6148b",
+  "ghengar": "f55ea76f-5d86-4420-9a5a-7cbda1e597d0",
+  "girl-ultra": "722c286b-39aa-4757-ad40-d2e5550bd254",
+  "glass-beams": "5bb54b77-2caa-4377-bdc3-3b8c0f5e507f",
+  "grag-queen": "f243fcf3-2528-46f0-aef0-4dcf2860ef20",
+  "green-matter": "ea141f6c-7a35-4b21-81d9-a0a1c608ddb3",
+  "greg-freeman": "d0abfd67-483b-4a2a-bf31-b525036d9401",
+  "gudfella": "05c342d3-f3b3-48c1-b9fb-c3b79ed99baf",
+  "guess-who": "2a9949f3-70c3-4499-aec0-2ec8795161e0",
+  "halo": "d10c0dc6-d00e-4ba3-8b3d-ef46381105f2",
+  "hana-fox": "b5eb1760-3ed2-42b9-874a-f8d8a41ef0f6",
+  "headache": "dbfe559d-594d-43ac-bd72-5e83fe25561b",
+  "hhunter": "b4298863-5d05-4293-82dc-cfbe6eda45f2",
+  "hills": "1e302f7c-fba0-49b1-962c-7b224a8ee9ff",
+  "hol": "b65e57f6-9bd4-4bd5-9088-4b844788ba00",
+  "hostage-situation": "06341afc-b7c5-43ec-85b0-a84de14bd0c6",
+  "hurtbox": "0786518b-2595-4ecc-a3e3-f9cff58c1312",
+  "hydraulix": "50b3eb33-9416-47cd-957a-952aaf09df46",
+  "ian-asher": "c055a36c-f41c-487e-ad6d-fec8318af336",
+  "inaktiv": "5a9ab93c-618f-4561-a2da-13672297833c",
+  "indian-ocean": "cf8b9160-72b3-4b0d-b2c9-88bb1b7aa80f",
+  "inqu": "24113398-39b1-4cb1-b3bd-7ddb35a4cf5a",
+  "irenegarry": "2b5046f6-a066-4f50-b27a-be03788860e0",
+  "islandman": "dfa9708f-d04e-4570-bd88-efff20b0da29",
+  "iza-tkm": "d00abd72-cb09-426f-b40a-78cfe5d91606",
+  "jamie-fielding": "bd999a41-b889-4251-8a43-07ca7d924777",
+  "janisht-joshi": "15dd4b36-c641-4fd5-9761-50bc122cd3a5",
+  "jenna-shaw": "94fa2d65-4d91-444a-826a-e47464422f3e",
+  "jev": "2d662808-1969-498a-8f04-e696cc634a93",
+  "joaco-burgos": "18655a18-0696-4877-9a26-1e1bb5776922",
+  "joaquim": "5d2eda65-69aa-4a47-8b66-d76343b48bb5",
+  "jord": "2daea4a5-6069-48da-9d68-c98bfdcf9a7a",
+  "josh-baker": "ec4f15e9-0a88-41d4-b73a-9dd972ba8843",
+  "josh-fawaz": "66a3bd89-6f2c-4538-b2dc-036ea4511def",
+  "joshua-slone": "4bb2086b-a487-4498-83d2-a68da7e3df4f",
+  "jowi": "694e290f-adef-44f1-a617-027463182c16",
+  "jt": "4b0e0fcf-87ac-4e40-bb3e-50edc88eae20",
+  "juan-hansen": "c4d2d3d2-8c93-499e-9c9e-571bf0d5cf29",
+  "juana-rozas": "76d1a165-2bb0-4236-b3bf-4c9f594c72ac",
+  "juos": "01b46b4c-4038-4962-90a2-b187e6abcfa5",
+  "k4os": "89f9469f-cd11-4b76-b793-bf8a8b77b09e",
+  "karina-rosee": "2dc0e3fd-426d-4118-ba09-69fdc563ed1d",
+  "kayan": "14e38179-10fc-4bd3-af05-aa7d1eda9fd9",
+  "khrome": "2d2db2c8-732f-44e5-b288-71c06c7742bb",
+  "kill-the-clowns": "1fcc3e6d-c901-4c13-9b7a-605c54e392fd",
+  "kimj": "176f8b99-ba22-455e-a4b7-297443752876",
+  "klara-lewis": "1975a6bd-4410-49f7-b07a-9f114a8640cb",
+  "klave-efectiva": "efa1f360-f2fa-422a-a9f5-278341f1d9be",
+  "knolldoll": "7f6f2e36-fdc0-44cc-99ed-1ebe3eb091f2",
+  "koastle": "1c0f3506-f4bc-4bff-85d9-aef9919ddbd2",
+  "korgi": "8d81db5c-d909-4fbb-81c0-d816164caf5d",
+  "kruelty": "10154cd1-3622-41c3-8f1b-d2d7dad2855b",
+  "ksofresko": "94e82758-d093-4a52-9dfc-f5a696b83fdd",
+  "kuina": "55e11d36-9278-45cf-aa51-18f0279af4be",
+  "kuko": "9efaf5b7-f90a-4c66-bf9b-0137bb0f0040",
+  "la-bad-curly": "64be3071-f99a-42ea-b14e-23c4d38d8611",
+  "la-texana": "6f78b9dc-f0ca-406b-a6af-5c96d926ace5",
+  "lamsi": "6585ec77-37e6-421d-83a5-9601063bc7f1",
+  "las-petunias": "035bdd4a-544e-4582-a913-710f56418512",
+  "las-sombras": "23c17d74-5f9f-4c93-83bc-c9db4975b3c8",
+  "lazy-syrup-orchestra": "d22b34e0-bef2-4b69-a314-25178fe81528",
+  "lennert-wolfs": "a1cff65d-f818-40ab-80d0-e008a2c458bd",
+  "leondis": "11df2aae-2517-4e89-b319-8699fe67d682",
+  "linney": "04a7afd1-2f6c-471b-881c-54289b1e5db9",
+  "lip-critic": "65337aaf-a187-43ff-a195-8ef83b7384a2",
+  "lisa-korver": "2c3f2820-2022-4aef-822a-fa4a32d6a0ea",
+  "liu": "043d3dbb-3c60-4b29-86df-49d9e042d47c",
+  "lokimitdermaske": "83707303-841f-4697-aec8-414f9fa12ef8",
+  "loojan": "84044407-3847-4dea-aa8b-fac3570dccb4",
+  "lorna": "a82012e4-bd1b-4eea-9d52-059c36a5049b",
+  "los-pibes-chorros": "b6f2a81c-fe34-4ab8-bc6d-7b9a199d1bda",
+  "los-punsetes": "e8ecd214-1ff2-4e4f-ba01-fc6d24555852",
+  "luana-flores": "2fd42133-1f27-4838-a182-e85263681750",
+  "luca-agnelli": "ccd90113-afff-496c-86f2-2f3a3f36864a",
+  "lucas-larvenz": "808f671d-b49b-42f1-90b5-1e1643b5f35c",
+  "luciana": "8003cec5-016c-490e-9b01-0b422efa48b1",
+  "lucky-brown": "2cda3184-14f1-487d-9742-560385f80561",
+  "luke-alexander": "1f340103-0cab-4995-80c5-13a7f39ec806",
+  "luke-dean": "72e1c799-934a-4b2a-a49b-a04e81cb590a",
+  "lum": "1dc98557-1838-421b-9018-1bdd3454d89f",
+  "mad-maxx": "1fa81090-170a-425b-93a2-9e2636769f22",
+  "madam-x": "ad41d969-fee1-42a5-a44d-c07de071379c",
+  "maesic": "4d204f65-df76-4693-b5e0-05b97890f1b6",
+  "make-u-sweat": "2a002b68-57cf-449c-8b8e-67cd0ac56281",
+  "malibu": "7204d3a1-7cf8-4089-9bdc-82f30e78721a",
+  "malive": "2cc36bf8-5f41-4ac2-bd79-9928ce0cdbf8",
+  "mandragora": "dd8bf94e-0bb9-4f9b-9d8a-f3b8a40b62e2",
+  "manuals": "7946d49a-559f-4845-9cf1-499e0bb07c89",
+  "marina-diniz": "9b521da2-45f4-4d5f-bc0e-cdd2d740fcf4",
+  "mario-santander": "f62f9743-4035-4ebf-9ef8-6fc05a97a2d1",
+  "marta-salogni": "6205f1d2-3da0-4415-b8e8-7aca0e9f8d7f",
+  "mateo-dufour": "328ebc0d-310c-44d8-aa5e-c2d5bf555ac5",
+  "max-dean": "94a6d4fa-c2d6-4e53-abe5-bfada0e64168",
+  "max-low": "55829ab9-796f-4c40-a902-33117b59b617",
+  "maz": "6c62cbc3-d7a8-42a6-a113-790849fd1c50",
+  "mc-stretch": "c1275280-550d-47a0-9129-70fe5d60b38f",
+  "me-n-u": "99ee5dc2-5c2d-4215-9ee8-f135a0759585",
+  "meek": "6982015a-b96e-4bcd-8875-6eecc12c16a8",
+  "mellizos": "4728d948-dadc-417b-bc3c-d72084897182",
+  "merow": "40f28252-d61e-4e38-bff3-25d05f0c56df",
+  "mira": "a1650cee-3166-403b-8e57-09fbf867eca0",
+  "mischluft": "2a5813d4-03b8-4b14-871b-e1f5866ce31f",
+  "miss-puss": "595be744-9f35-400a-acf8-d1cd9e7c8fbe",
+  "moceans": "453b9629-25ca-4893-b913-0336390f6cd5",
+  "modal-nodes": "509af9e8-b2bf-4ef6-82f8-2b339043962e",
+  "molle": "82321568-1932-40a4-a63d-c6da65320fb8",
+  "mori": "dd252cdd-b89d-460e-9961-4fa87d21c731",
+  "moses-yoofee-trio": "51466cc5-83e1-4ce3-857a-84c3bc109d65",
+  "mph": "59fb9339-0065-42e9-8c2c-110c9f7eb863",
+  "musclecars": "7b0838c7-61fa-4fce-b835-c87c1eb04085",
+  "mystery-affair": "92f4758d-fb60-4cb5-865d-3713c131c42d",
+  "nando-garcia": "dc7d5bf6-5448-4985-acd2-9505d947d244",
+  "napa": "d76eeba7-d35c-4fe8-bffa-ce2885c97765",
+  "nate-band": "4eab1f7a-1900-411f-837a-e314a48f6eb7",
+  "nate-wyatt": "89dd288a-6a64-44c2-8788-e7ed97880917",
+  "nell": "8ecfcb85-83fa-4387-84a1-8c150375245c",
+  "nick-leon": "03d1ff41-771f-46fc-85c2-921ebb4561cf",
+  "nikita-the-wicked": "72f2e467-d02e-4590-8d9c-c33b2041dd36",
+  "noise-mafia": "0deff22d-0b28-4149-a07e-e4f377146e60",
+  "nome": "0f97e7de-c8f8-474f-aa7c-93f942d4c299",
+  "nrg2000": "b3089b5d-d547-462e-81f1-0f07095f294c",
+  "nubia": "17dd5630-81f1-4e9e-9f01-1771878259e8",
+  "nullpvth": "3e7d622b-71ef-46ab-b67a-f388a6fb1439",
+  "numa-crew": "15b78fba-b745-4848-9012-3ed0751f7380",
+  "okayval": "3e6dcecd-d635-4d68-be65-e4edad8905bb",
+  "olisso": "6f935631-1835-4a05-ad5f-7d78131544e3",
+  "olswel": "a357f285-2c2f-4662-9288-2720accae4fd",
+  "omar": "91d7f956-3721-4c53-9035-f3aad3ae415a",
+  "omri": "30fb067b-349f-42bd-a64a-773bb70fd9e6",
+  "otta": "93f1e71d-9230-4699-92be-62e51cc600c2",
+  "pacs": "5dd1035c-5e8a-4db9-b5fd-80e6dc233020",
+  "paige-tomlinson": "ee47c2d4-c0bc-4051-96d1-4c836d759f28",
+  "paira": "e0bde873-7cab-4140-bf47-901cd2ca2fd2",
+  "palo": "bfc86041-d96a-4515-896d-a72105872146",
+  "paracek": "eb6a88b7-4410-40f9-8498-263d56cb3a30",
+  "pascual-arroyo": "2235b7f4-008a-4d50-b4fc-ebdf0e823b3b",
+  "paula-martin": "da987a0c-1a5b-424e-b375-3ba0bb0c57e5",
+  "pawlowski": "6a04e516-a8ff-42d7-b0cb-d46ddc57219a",
+  "perfect-stranger": "33853bf9-a642-4b77-bf8e-64ab362ad20d",
+  "philou": "e5c279a7-618e-4ce2-b78b-a1bd0e0e98ad",
+  "piss": "eda3c010-7950-47cf-acee-ef6dd4fdb7c7",
+  "player-dave": "7625110e-6360-4f3a-9360-cb396f5b1c37",
+  "primate": "e78f23b8-365c-4d80-a841-b3a129de4890",
+  "prostitute": "0dcd4b84-8c8d-4aab-92bb-2c59cba111ae",
+  "pushback": "b980e7ed-f21f-4bed-a6f4-fe1c3f66aa87",
+  "puya": "3a1e82fc-32fd-434d-90f5-e64284973053",
+  "raaket": "07931ae1-b1cd-4f36-96ae-ba6bf966c653",
+  "raecola": "60d3c087-1e69-46a4-8e1e-4da35cf15848",
+  "rakta": "117639bf-33d0-4d14-8250-41a92eccc04e",
+  "ranger-trucco": "39de9c60-14bb-4148-a29e-08df6303476a",
+  "rebe": "86c26cd5-41bd-4636-872b-4715e7e235c3",
+  "rommii": "107b22ff-980a-42b0-b69d-c0c0d9bbca6d",
+  "rommulas": "aa6310d6-97f8-4a01-8bb6-97aaad5240a2",
+  "romy": "b46efb1e-ecd9-4044-9820-14c64c2d657e",
+  "royel-otis": "2244c1f9-773f-4541-a4fe-ee6dc4f2ce60",
+  "ruze": "cc991d47-04aa-42c8-b768-c07a191faf1c",
+  "saint-ludo": "10b862f1-0863-4a71-a37f-f39b10f20705",
+  "salome": "610b950d-3ef0-420c-b73d-c68837665815",
+  "sam-blacky": "3425f9b5-ce82-40c5-beaa-52d4b5c18f65",
+  "saramalacara": "5a0c8036-b793-4dcb-90cf-a4606fa1abea",
+  "satra-b-e-n-z": "b65fb41d-8304-41a6-b3d3-59250354dae3",
+  "sebastian-morxx": "6409525f-6415-44ef-9663-7169c939230f",
+  "shanka-tribe": "86d6a02a-095f-4346-8788-32adbcf0310d",
+  "shannon-scott-williams": "a1ed9007-c38c-4407-b68f-1d1f03c09897",
+  "shiverz": "adf83d05-53b7-4dd1-abb5-d7753447e231",
+  "shriya-rao": "45859740-b656-462b-90f8-9d27af89368e",
+  "sidequest": "426a60b9-ada2-4823-b8fa-1f8e95dbf911",
+  "silva-bumpa": "980604d4-fc2b-4778-8fc5-a7d28e52ab85",
+  "silvio-soul": "cf7bfa87-fc59-4f30-bb41-74a4ad767170",
+  "sim0ne": "5e4535ae-3e63-4730-992f-21c264b866e2",
+  "simo-not-simon": "6bb1ca28-c1b3-4167-84a1-402ea85a0948",
+  "skiitour": "58db037a-c2c6-404c-9557-96a88b8c7a20",
+  "skilah": "2a93b9d4-ee3a-4bae-bf5b-f55396b0c7b8",
+  "skvlez": "af132ae5-ff12-4b41-a060-ffe29864adaa",
+  "sky-h1": "68c72821-d52e-46a7-a505-df0ec7d0a24c",
+  "sloth": "36f5ef7b-cbfd-46ad-979f-cd1f511e8e3f",
+  "sofia-mora": "fdf50799-6193-4b24-92a8-9471b26a99a5",
+  "sol-porro": "11dd3dcc-f0eb-4889-9d8e-48fdd617201d",
+  "solance": "79dd49f1-a158-432d-8dcd-b652ff28d608",
+  "sophia-stel": "e137e810-ed64-4d74-b2c8-9e24cff43dd3",
+  "sosa": "510274b6-919c-44f9-9e4d-d914c49f7478",
+  "sqishi": "59a0ff20-e27a-488d-99db-d25fc53ec6f5",
+  "sqwerv": "8d1c2b59-b51c-4ef6-9b19-7bf9647f0cbb",
+  "stayns": "78b2ee39-b760-451a-9e05-66991d950bab",
+  "steller": "a8319379-d569-4704-9ba0-be6e4d5685ab",
+  "strawbry": "0120b36a-86e3-4cf1-9a1a-8e109c453dba",
+  "stryker": "48d41e6f-6ee7-450e-8953-d2c572304955",
+  "sully": "141a3c98-366e-4b28-b2d6-dfd47ecd4d42",
+  "supertask": "3186ddb0-8395-4b95-ad6c-0a9d077c3315",
+  "swadesi": "53c6d5e3-4dea-44c6-bcdb-ab7930746542",
+  "symphony-of-unity": "1e73d500-a345-4f89-a477-6db870372042",
+  "tatyana-jane": "dce65c16-b721-42bf-9d22-3737d1796320",
+  "tdj": "55c3f15a-8e17-434c-a442-b923a2906b34",
+  "techno-tupac": "05097b4a-e2d7-4224-91f7-58b291e2db34",
+  "teodioteodio": "fa436965-a122-45fc-a1b2-3eaf3a16bf03",
+  "the-librarian": "8510cffd-3bcc-485e-8693-ad8dffff6222",
+  "the-mainliners": "60cf217e-0e7b-424c-9a79-7e290265b21a",
+  "the-resistance": "5a589678-9368-43df-827c-0b415556f17b",
+  "the-womack-sisters": "d76b40cc-3cff-483e-8ae8-f7551e85fa29",
+  "this-is-lorelei": "a2d140d8-ae17-4d72-b680-b89c77f1ed52",
+  "tinykvt": "ab2aca1d-d3e4-4e4b-960a-3d681953f41c",
+  "tk-mami": "6c13f5c2-4f9a-4bf5-8f5e-6ba14bd3e734",
+  "tobehonest": "8dd670ec-baa6-4d97-9dd8-dbb802f42cc9",
+  "tomas-grey": "9dbb06dc-ffc3-4ad0-b9e5-aeaf29311891",
+  "tommy-phillips": "0d8f917d-257c-4729-9281-7b8b1946de3b",
+  "trickpony": "4deab9ef-d666-419b-865c-41db4c157d65",
+  "tripolism": "0d842cd8-23c5-4722-a62e-dc16b94ed96d",
+  "tristan": "53037d80-d046-4ed9-88a5-29899c4da3d6",
+  "tul8te": "b2823e39-a432-4ad5-96e0-0e1279adb9e4",
+  "twin-tribes": "bf629fc0-2d07-4fa3-90dd-1e77629be935",
+  "twisted-teens": "c97b7cfb-3637-4cc7-a7c5-470f79a20a9d",
+  "twofaced": "43f488a8-a468-4f67-90e5-aaff912c7017",
+  "un-poco-de-ruido": "dd6e5878-b71f-4879-bb35-d28c4b4d3382",
+  "unpeople": "b0cbb906-8576-4b7c-9cc5-c790502eb043",
+  "valentino-merlo": "8b00338a-a7d1-4901-a76a-0d5e06785c3b",
+  "vani": "828afbc0-dd6a-402d-b285-470a1df0ed41",
+  "varese": "9d297737-8c6d-4efb-9119-841e09552bf6",
+  "verraco": "b90042a5-bb35-431d-8ef2-eef1bd9e5591",
+  "versa": "b7053cff-bd17-45b4-8cf9-f646371ba328",
+  "vicky-b": "90724a3f-0a4b-4b2c-8923-0455cf629dc4",
+  "victoryland": "c03ce9b2-6351-41c8-8014-0b82f50bd2b9",
+  "villanelle": "6f92467f-2b88-4837-a59b-29cbe55cc0f2",
+  "viot": "5ac8a1c2-b48a-4f46-8a29-85da42cabdd2",
+  "vktm": "4456181d-5674-4faf-a454-6a4ef4c1aec3",
+  "warning": "2b224291-a11c-4166-8d9f-f1730d92eec4",
+  "wes-mills": "ae86d10b-1131-4640-b70d-119ce247bed5",
+  "white-mj": "904d86ec-a969-4024-abf1-93391e09c6a4",
+  "william-black": "52424ece-0e29-42eb-8c61-3635e3e6b6af",
+  "yashraj": "50eb153b-1228-470d-8bb3-ee19218b54ef",
+  "yellow-fever": "bf7b78e9-1a0f-4dc1-99ac-5f3cb2a6310a",
+  "yorghaki": "76985339-8bbf-42a6-9452-021acf70c926",
+  "yosoymatt": "7a1ca058-27af-4083-814e-64bd862fd2e3",
+  "zac": "d3c14dd8-6c03-4745-8b3a-d44a06fc3a8b",
+  "ze-pequena": "1070fbfd-54a6-46cf-8294-75e6482340ed",
+  "zepelim-e-o-sopro-do-cao": "4dcb5ca4-71bd-4dee-8a4c-b322a665e699",
+  "zoey808": "947d9aa7-3366-49d8-9127-6499d9b5ea87",
+  "zuze": "4867a74e-e45f-4b8b-97f8-c2570635bdf9"
+ },
+ "linked": {
+  "9b49": {
+   "spotify": "0UFbEkC10vY6QJ9ytN4dg4",
+   "source": "https://www.insomniac.com/music/artists/9b49/"
+  },
+  "adalamoon": {
+   "spotify": "5UWvbKaUYy38G6HyKQXhpu",
+   "source": "https://www.insomniac.com/music/artists/adalamoon/"
+  },
+  "and-friends": {
+   "spotify": "0Z7zcsIphrPDnfZj9Ppqw0",
+   "source": "https://www.insomniac.com/music/artists/friends/"
+  },
+  "archie-hamilton": {
+   "spotify": "0DfYCARYRJ4vlSWlief3jv",
+   "source": "https://www.insomniac.com/music/artists/archie-hamilton/"
+  },
+  "arlo": {
+   "spotify": "2Ur1MpOU6IZEVyPvs2IBUW",
+   "source": "https://www.insomniac.com/music/artists/arlo/"
+  },
+  "awsumo": {
+   "spotify": "5Gi2KJXdtV5biO7CzhhmO1",
+   "source": "https://www.insomniac.com/music/artists/awsumo/"
+  },
+  "bagha": {
+   "spotify": "3NNinvt3V9x5qPOwQge1ON",
+   "source": "https://www.insomniac.com/music/artists/bagha/"
+  },
+  "bella-claxton": {
+   "spotify": "2imSh48JkQxpNcJr8ub8A7",
+   "source": "https://www.insomniac.com/music/artists/bella-claxton/"
+  },
+  "blaise-bracic": {
+   "spotify": "4r61NJYpoMYek97nrUPfvN",
+   "source": "https://www.insomniac.com/music/artists/blaise-bracic/"
+  },
+  "blossom": {
+   "spotify": "0FhgVFxDmcXH3blEWtt13V",
+   "source": "https://www.insomniac.com/music/artists/blossom/"
+  },
+  "bolo": {
+   "spotify": "4qaAcBXIagTIWYkJRlxYZ7",
+   "source": "https://www.insomniac.com/music/artists/bolo/"
+  },
+  "carola": {
+   "spotify": "1ms2l3rB6iHHxtPvR9kxgW",
+   "source": "https://www.insomniac.com/music/artists/carola/"
+  },
+  "cartel-de-los-hipopotamos": {
+   "spotify": "2Bz0aOoommb9sZdjIHLLyv",
+   "source": "https://www.insomniac.com/music/artists/cartel-de-los-hipopotamos/"
+  },
+  "champion": {
+   "spotify": "3cHya45cxGzLYIPg2LRCCR",
+   "source": "https://www.insomniac.com/music/artists/champion/"
+  },
+  "chelina-manuhutu": {
+   "spotify": "4IoT1ZwtqNYn1u7q9r62Sy",
+   "source": "https://www.insomniac.com/music/artists/chelina-manuhutu/"
+  },
+  "cirillo": {
+   "spotify": "1IuD1cimvvORvLFNGv6ygG",
+   "source": "https://www.insomniac.com/music/artists/cirillo/"
+  },
+  "deadmau5-retro5pective": {
+   "spotify": "2CIMQHirSU0MQqyYHq0eOx",
+   "source": "https://www.insomniac.com/music/artists/deadmau5/"
+  },
+  "deer-jade": {
+   "spotify": "0QJ6lXlYOHexjfIg4CQrgv",
+   "source": "https://www.insomniac.com/music/artists/deer-jade/"
+  },
+  "detox-unit": {
+   "spotify": "1avvbQAURNF8oTtXn40NHI",
+   "source": "https://www.insomniac.com/music/artists/detox-unit/"
+  },
+  "dj-mami": {
+   "spotify": "1K6cDuo2mI7CvYIxrRNeOP",
+   "source": "https://www.insomniac.com/music/artists/dj-mami/"
+  },
+  "dj-sash": {
+   "spotify": "5XTxV2ifoYkmNb13Gb6cKz",
+   "source": "https://www.insomniac.com/music/artists/dj-sash/"
+  },
+  "dj-stingray-313": {
+   "spotify": "7vZgYqMEApgWpMpXMSJj1o",
+   "source": "https://www.insomniac.com/music/artists/dj-stingray-313/"
+  },
+  "domina": {
+   "spotify": "2SaPpXmlY9agJpvlEbLMKD",
+   "source": "https://www.insomniac.com/music/artists/domina/"
+  },
+  "ella": {
+   "spotify": "2wP1AJJUJKhLk5k4agvujz",
+   "source": "https://www.insomniac.com/music/artists/ella/"
+  },
+  "elli-acula": {
+   "spotify": "4SttkjM3Nv9VUc7BNtJTQT",
+   "source": "https://www.insomniac.com/music/artists/elli-acula/"
+  },
+  "enzo-siragusa": {
+   "spotify": "3tXRNjxWCFyWyJdjMwtaSX",
+   "source": "https://www.insomniac.com/music/artists/enzo-siragusa/"
+  },
+  "fallon": {
+   "spotify": "73LVVE6OYOwlXlIJAFNJdR",
+   "source": "https://www.insomniac.com/music/artists/fallon/"
+  },
+  "fcukers-djs": {
+   "spotify": "3UtzOHYm3lQALkKzVD4wyO",
+   "source": "https://www.insomniac.com/music/artists/fcukers/"
+  },
+  "fernanda-pistelli": {
+   "spotify": "5igzfD3v4xlpL3Pap8zYek",
+   "source": "https://www.insomniac.com/music/artists/fernanda-pistelli/"
+  },
+  "fux-beat": {
+   "spotify": "6hftbcqGKIFB01XfseVMN1",
+   "source": "https://www.insomniac.com/music/artists/fux-beat/"
+  },
+  "hexx": {
+   "spotify": "5pbtSRuH6ZTb5LXawH3PKX",
+   "source": "https://www.insomniac.com/music/artists/hexx/"
+  },
+  "jay-ancor": {
+   "spotify": "5ibxpJ4mhEDkiAc7vIqznM",
+   "source": "https://www.insomniac.com/music/artists/jay-ancor/"
+  },
+  "jazzy": {
+   "spotify": "7zAAwgV5Wqmvpb4GzvlRkP",
+   "source": "https://www.insomniac.com/music/artists/jazzy/"
+  },
+  "joa": {
+   "spotify": "3rOSOkPQ5PHYOiR7mvLTMA",
+   "source": "https://www.insomniac.com/music/artists/joa/"
+  },
+  "jordy-medina": {
+   "spotify": "2x1b9kfFgo3WDrjUQFVNnX",
+   "source": "https://www.insomniac.com/music/artists/jordy-medina/"
+  },
+  "joust": {
+   "spotify": "39Jb76egd2GUtlbENj70V1",
+   "source": "https://www.insomniac.com/music/artists/joust/"
+  },
+  "kasia": {
+   "spotify": "7eHoBIirKPLD1FtgLZnjFV",
+   "source": "https://www.insomniac.com/music/artists/kasia/"
+  },
+  "luci": {
+   "spotify": "2eqKyzfDwncG8apOXQYCbt",
+   "source": "https://www.insomniac.com/music/artists/luci/"
+  },
+  "marron": {
+   "spotify": "0PJ0GLIwCcye8sDlinAhNc",
+   "source": "https://www.insomniac.com/music/artists/marron/"
+  },
+  "maylay": {
+   "spotify": "13RXh8qSl4tCe64cux2fQ2",
+   "source": "https://www.insomniac.com/music/artists/maylay/"
+  },
+  "mile32": {
+   "spotify": "4V2EkmRRF0qXqWKIQUkIop",
+   "source": "https://www.insomniac.com/music/artists/mile32/"
+  },
+  "mk": {
+   "spotify": "1yqxFtPHKcGcv6SXZNdyT9",
+   "source": "https://www.insomniac.com/music/artists/mk/"
+  },
+  "mk-marc-kinchen": {
+   "spotify": "1yqxFtPHKcGcv6SXZNdyT9",
+   "source": "https://www.insomniac.com/music/artists/mk/"
+  },
+  "neotek": {
+   "spotify": "44btqMHopGiWCGHMtFw3mv",
+   "source": "https://www.insomniac.com/music/artists/neotek/"
+  },
+  "ophion": {
+   "spotify": "3zRDpLv5Pwhgy08EwlS63n",
+   "source": "https://www.insomniac.com/music/artists/ophion/"
+  },
+  "postcard": {
+   "spotify": "5QpG84gIU4qExcd06OgLkw",
+   "source": "https://www.insomniac.com/music/artists/postcard/"
+  },
+  "rafael": {
+   "spotify": "3DHC2ZUVADRKLSmqPcqvc6",
+   "source": "https://www.insomniac.com/music/artists/rafael/"
+  },
+  "roi": {
+   "spotify": "3X9NFPrMHYe39NrNUGC9TI",
+   "source": "https://www.insomniac.com/music/artists/roi/"
+  },
+  "roz": {
+   "spotify": "0aULg7LximLNhI6lLzxcXI",
+   "source": "https://www.insomniac.com/music/artists/roz/"
+  },
+  "secret-echoes": {
+   "spotify": "5ErEUFju33yL0jk6AdT4j9",
+   "source": "https://www.insomniac.com/music/artists/secret-echoes/"
+  },
+  "supergloss": {
+   "spotify": "7uvZrAOASv4qg1VawEFR7Z",
+   "source": "https://www.insomniac.com/music/artists/supergloss/"
+  },
+  "the-masquerade": {
+   "spotify": "3A0QLUGgECmsWIQuVSZhJn",
+   "source": "https://www.insomniac.com/music/artists/the-masquerade/"
+  },
+  "tiffy-vera": {
+   "spotify": "0jUVqtJz5g4UnrFysOrbs0",
+   "source": "https://www.insomniac.com/music/artists/tiffy-vera/"
+  },
+  "tini": {
+   "spotify": "1u88vrRlJSMtOqP6ulmeCc",
+   "source": "https://www.insomniac.com/music/artists/tini/"
+  },
+  "vegas": {
+   "spotify": "5xk7F7RlG0tk0rsGmjFB7z",
+   "source": "https://www.insomniac.com/music/artists/vegas/"
+  },
+  "warlord": {
+   "spotify": "0XtHeAJ5i2P4T1tcHe7sxq",
+   "source": "https://www.insomniac.com/music/artists/warlord/"
+  },
+  "welker": {
+   "spotify": "2cKII1nypeEZZ1JsRSPs3t",
+   "source": "https://www.insomniac.com/music/artists/welker/"
+  },
+  "winson": {
+   "spotify": "2z9op9COiMU6QquVfY8HTN",
+   "source": "https://www.insomniac.com/music/artists/winson/"
+  },
+  "yamagucci": {
+   "spotify": "6EuSg8aungYTh6vNgL1EpG",
+   "source": "https://www.insomniac.com/music/artists/yamagucci/"
+  },
+  "ydg": {
+   "spotify": "286Ranmy5NZOVyIwNwAUE4",
+   "source": "https://www.insomniac.com/music/artists/ydg/"
+  },
+  "zero": {
+   "spotify": "6ocDQwCTkVro3cmejcF1DH",
+   "source": "https://www.insomniac.com/music/artists/zero/"
+  },
+  "zorza": {
+   "spotify": "3aAo0qwTvgRwURTzzQ3frr",
+   "source": "https://www.insomniac.com/music/artists/zorza/"
+  }
+ }
+}
