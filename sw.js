@@ -207,12 +207,9 @@ const LOCAL = [
   './artist-photos/zedd.webp',
   // Block prints (chrome.jsx FESTIVAL_PRINTS), made for Plursky: festival-prints/README.md. The rest are
   // kept as they are first shown, so a first visit does not download all of them.
-  './festival-prints/bay.webp',
-  './festival-prints/crowd.webp',
-  './festival-prints/desert.webp',
-  './festival-prints/fairpark.webp',
-  './festival-prints/fairpark-wide.webp',
-  './festival-prints/speedway.webp',
+  './festival-prints/decadence-arizona.webp',
+  './festival-prints/decadence-colorado.webp',
+  './festival-prints/lights-all-night.webp',
   './festival-art/acl-2026.webp',
   './festival-art/arc-2026.webp',
   './festival-art/awakenings-2027.webp',

@@ -1378,7 +1378,6 @@ function LandingNextUp({
   }, npNoBreak(c.dates || ""), m.place ? React.createElement(React.Fragment, null, " · ", React.createElement("span", null, m.place)) : null), React.createElement(PrintScene, {
     id: c.id,
     eager: true,
-    wide: true,
     photo: true
   }), React.createElement("div", {
     className: "pk-band lp-band"

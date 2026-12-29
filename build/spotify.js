@@ -797,7 +797,8 @@ function SoundtrackBand({
     className: "pk",
     "data-sky": festivalPrint(FESTIVAL_CONFIG.id).sky
   }, React.createElement(PrintScene, {
-    id: ""
+    id: FESTIVAL_CONFIG.id,
+    photo: true
   })));
 }
 function SafetyCards({

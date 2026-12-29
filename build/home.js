@@ -4826,7 +4826,7 @@ function NpPoster({
     eager: true,
     photo: true
   }), React.createElement("div", {
-    className: "np-cut pk-band pk-place",
+    className: `np-cut pk-band pk-place${festivalPrint(cfg.id).src ? "" : " pk-bare"}`,
     "data-np-cut": true
   }, ended ? React.createElement("b", {
     className: "pk-wrap"
@@ -4891,7 +4891,7 @@ function NpStrip({
     id: FESTIVAL_CONFIG.id,
     eager: true,
     photo: true
-  }), React.createElement("div", {
+  }), festivalPrint(FESTIVAL_CONFIG.id).src && React.createElement("div", {
     className: "pk-place"
   }, React.createElement(PrintScene, {
     id: FESTIVAL_CONFIG.id,

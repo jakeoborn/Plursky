@@ -3106,7 +3106,7 @@ function NpPoster({ ended = false }) {
       </NpTitle>
       <p className="pk-when">{npNoBreak(cfg.dates)}{place ? <> · <span>{place}</span></> : null}</p>
       <PrintScene id={cfg.id} eager photo />
-      <div className="np-cut pk-band pk-place" data-np-cut>
+      <div className={`np-cut pk-band pk-place${festivalPrint(cfg.id).src ? "" : " pk-bare"}`} data-np-cut>
         {ended ? <b className="pk-wrap">That's a wrap.</b> : m ? <PrintCount m={m} /> : null}
         <PrintScene id={cfg.id} art />
       </div>
@@ -3148,7 +3148,7 @@ function NpStrip({ status, startsAt, tba, sunrise, live }) {
       <p className="pk-now" data-fit-words data-fit-min="32">{hour === "sunrise" && live ? "Sunrise set." : npHourWords(NOW.time)}</p>
       <p className="pk-when">{line}</p>
       <PrintScene id={FESTIVAL_CONFIG.id} eager photo />
-      <div className="pk-place"><PrintScene id={FESTIVAL_CONFIG.id} art /></div>
+      {festivalPrint(FESTIVAL_CONFIG.id).src && <div className="pk-place"><PrintScene id={FESTIVAL_CONFIG.id} art /></div>}
       <div className="np-cut pk-band" data-np-cut>
         <div className="pk-row"><b>{status.replace(/\b([A-Z])([A-Z]{2})\b/g, (m, a, b) => a + b.toLowerCase())}</b>{sunrise && <span className="duo-sun">Sunrise {sunrise} AM</span>}</div>
         <NpNightBars />

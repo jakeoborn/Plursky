@@ -1095,7 +1095,7 @@ function LandingNextUp({ target, onEnter }) {
     <section className="lp-ticket" data-landing-countdown={c.id} aria-label={`${eyebrow}: ${c.name}`}>
       <h2 className="lp-tname" data-fit-words data-fit-min="34"><NpName name={c.name} /></h2>
       <p className="pk-when">{npNoBreak(c.dates || "")}{m.place ? <> · <span>{m.place}</span></> : null}</p>
-      <PrintScene id={c.id} eager wide photo />
+      <PrintScene id={c.id} eager photo />
       <div className="pk-band lp-band">
         <PrintCount m={m} />
         <button type="button" className="lp-go" onClick={() => onEnter(c.id)}>
