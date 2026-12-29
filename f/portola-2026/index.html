@@ -47,8 +47,12 @@
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
-  .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
+  .wordmark { color:var(--ink); text-decoration:none; }
+  /* The logo: letters take the text color, the sun its own (--logo-sun on warm skies). Shapes: logo-word.svg. */
+  .wordmark { display:inline-block; position:relative; flex:none; width:96px; aspect-ratio:1000/261.8; font-size:0; letter-spacing:0; }
+  .wordmark sup { display:none; }
+  .wordmark::before { content:""; position:absolute; inset:0; background:currentColor; -webkit-mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; }
+  .wordmark::after { content:""; position:absolute; left:4.27%; top:33.35%; width:6.40%; aspect-ratio:1; border-radius:50%; background:var(--logo-sun,#EE5430); }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
@@ -704,7 +708,7 @@
       "name": "Who is playing Portola 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "63 acts are announced for Portola 2026, including PARCELS, SWEDISH HOUSE MAFIA, DOG BLOOD (SKRILLEX + BOYS NOIZE), TIËSTO, FOUR TET, FATBOY SLIM, MOCHAKK and KETTAMA. Every one of them is listed on this page."
+        "text": "63 acts are announced for Portola 2026, including PARCELS, SWEDISH HOUSE MAFIA, DOG BLOOD (SKRILLEX + BOYS NOIZE), TIËSTO, FOUR TET, FATBOY SLIM, MOCHAKK and MAX STYLER. Every one of them is listed on this page."
       }
     },
     {
@@ -712,7 +716,7 @@
       "name": "What is the Portola 2026 lineup by day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Saturday, September 26: DOG BLOOD (SKRILLEX + BOYS NOIZE), FATBOY SLIM, KETTAMA, MAX STYLER, CHLOÉ CAILLET, PROSPA and 26 more. Sunday, September 27: PARCELS, SWEDISH HOUSE MAFIA, TIËSTO, FOUR TET, MOCHAKK, VTSS and 26 more."
+        "text": "Saturday, September 26: DOG BLOOD (SKRILLEX + BOYS NOIZE), FATBOY SLIM, MAX STYLER, KETTAMA, CHLOÉ CAILLET, PROSPA and 26 more. Sunday, September 27: PARCELS, SWEDISH HOUSE MAFIA, TIËSTO, FOUR TET, MOCHAKK, VTSS and 26 more."
       }
     },
     {
@@ -791,7 +795,7 @@
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Portola 2026</h2>
     <p class="bill-row bill-xl"><a href="/artists/parcels/">PARCELS</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/swedish-house-mafia/">SWEDISH HOUSE MAFIA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dog-blood/">DOG BLOOD (SKRILLEX + BOYS NOIZE)</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/tiesto/">TIËSTO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/four-tet/">FOUR TET</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fatboy-slim/">FATBOY SLIM</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mochakk/">MOCHAKK</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kettama/">KETTAMA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/max-styler/">MAX STYLER</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/tiesto/">TIËSTO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/four-tet/">FOUR TET</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fatboy-slim/">FATBOY SLIM</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mochakk/">MOCHAKK</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/max-styler/">MAX STYLER</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kettama/">KETTAMA</a></p>
     <p class="bill-row bill-md"><a href="/artists/vtss/">VTSS</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chloe-caillet/">CHLOÉ CAILLET</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/prospa/">PROSPA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/channel-tres/">CHANNEL TRES</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/azzecca/">AZZECCA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ben-ufo/">BEN UFO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tove-lo/">TOVE LO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/overmono/">OVERMONO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/horsegiirl/">HORSEGIIRL</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fcukers/">FCUKERS</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/skepta/">SKEPTA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sg-lewis/">SG LEWIS (LIVE)</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 42 acts more in the full lineup</a></p>
     <p class="note">The acts that closed each night on the biggest stages lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
@@ -823,9 +827,9 @@
       <dt>Have the Portola 2026 set times been announced?</dt>
       <dd>Yes. The full Portola 2026 schedule is on this page, day by day and stage by stage, from the official times.</dd>
       <dt>Who is playing Portola 2026?</dt>
-      <dd>63 acts are announced for Portola 2026, including PARCELS, SWEDISH HOUSE MAFIA, DOG BLOOD (SKRILLEX + BOYS NOIZE), TIËSTO, FOUR TET, FATBOY SLIM, MOCHAKK and KETTAMA. Every one of them is listed on this page.</dd>
+      <dd>63 acts are announced for Portola 2026, including PARCELS, SWEDISH HOUSE MAFIA, DOG BLOOD (SKRILLEX + BOYS NOIZE), TIËSTO, FOUR TET, FATBOY SLIM, MOCHAKK and MAX STYLER. Every one of them is listed on this page.</dd>
       <dt>What is the Portola 2026 lineup by day?</dt>
-      <dd>Saturday, September 26: DOG BLOOD (SKRILLEX + BOYS NOIZE), FATBOY SLIM, KETTAMA, MAX STYLER, CHLOÉ CAILLET, PROSPA and 26 more. Sunday, September 27: PARCELS, SWEDISH HOUSE MAFIA, TIËSTO, FOUR TET, MOCHAKK, VTSS and 26 more.</dd>
+      <dd>Saturday, September 26: DOG BLOOD (SKRILLEX + BOYS NOIZE), FATBOY SLIM, MAX STYLER, KETTAMA, CHLOÉ CAILLET, PROSPA and 26 more. Sunday, September 27: PARCELS, SWEDISH HOUSE MAFIA, TIËSTO, FOUR TET, MOCHAKK, VTSS and 26 more.</dd>
     </dl>
     <details class="more">
     <summary>2 more answers</summary>

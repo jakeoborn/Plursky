@@ -47,8 +47,12 @@
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
-  .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
+  .wordmark { color:var(--ink); text-decoration:none; }
+  /* The logo: letters take the text color, the sun its own (--logo-sun on warm skies). Shapes: logo-word.svg. */
+  .wordmark { display:inline-block; position:relative; flex:none; width:96px; aspect-ratio:1000/261.8; font-size:0; letter-spacing:0; }
+  .wordmark sup { display:none; }
+  .wordmark::before { content:""; position:absolute; inset:0; background:currentColor; -webkit-mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; }
+  .wordmark::after { content:""; position:absolute; left:4.27%; top:33.35%; width:6.40%; aspect-ratio:1; border-radius:50%; background:var(--logo-sun,#EE5430); }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
@@ -457,7 +461,7 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="bill-h">Who played Boom Festival 2025</h2>
     <p class="note">Boom Festival 2027's lineup is not on Plursky yet. These acts played the 2025 edition.</p>
     <p class="bill-row bill-xl"><a href="/artists/richie-hawtin/">Richie Hawtin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/anna/">Anna</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/astrix/">Astrix</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/ida-engberg/">Ida Engberg</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/outsiders/">Outsiders</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ace-ventura/">Ace Ventura</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/avalon/">Avalon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-marky/">DJ Marky</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/patrice-baumel/">Patrice Bäumel</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/ida-engberg/">Ida Engberg</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/outsiders/">Outsiders</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ace-ventura/">Ace Ventura</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-marky/">DJ Marky</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/avalon/">Avalon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/patrice-baumel/">Patrice Bäumel</a></p>
     <p class="bill-row bill-md"><a href="/artists/john-00-fleming/">John 00 Fleming</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/captain-hook/">Captain Hook</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/freedom-fighters/">Freedom Fighters</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fernanda-pistelli/">Fernanda Pistelli</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/magik/">Magik</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/govinda/">Govinda</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ritmo/">Ritmo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/emok/">Emok</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaufmann/">Kaufmann</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tristan/">Tristan</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-maria/">DJ Maria</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=boom-festival-2025">Open Boom Festival 2025 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>

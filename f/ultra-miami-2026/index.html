@@ -47,8 +47,12 @@
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
-  .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
+  .wordmark { color:var(--ink); text-decoration:none; }
+  /* The logo: letters take the text color, the sun its own (--logo-sun on warm skies). Shapes: logo-word.svg. */
+  .wordmark { display:inline-block; position:relative; flex:none; width:96px; aspect-ratio:1000/261.8; font-size:0; letter-spacing:0; }
+  .wordmark sup { display:none; }
+  .wordmark::before { content:""; position:absolute; inset:0; background:currentColor; -webkit-mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; }
+  .wordmark::after { content:""; position:absolute; left:4.27%; top:33.35%; width:6.40%; aspect-ratio:1; border-radius:50%; background:var(--logo-sun,#EE5430); }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
@@ -1286,7 +1290,7 @@
     <h2 id="bill-h">Who's playing Ultra Miami 2026</h2>
     <p class="bill-row bill-xl"><a href="/artists/armin-van-buuren/">Armin van Buuren</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/afrojack/">Afrojack</a></p>
     <p class="bill-row bill-lg"><a href="/artists/excision/">Excision</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-snake/">DJ Snake</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/coone/">Coone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/da-tweekaz/">Da Tweekaz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vintage-culture/">Vintage Culture</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hardwell/">Hardwell</a></p>
-    <p class="bill-row bill-md"><a href="/artists/carl-cox/">Carl Cox</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vini-vici/">Vini Vici</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/illenium/">Illenium</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boys-noize/">Boys Noize Live</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/eric-prydz/">Eric Prydz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/john-summit/">John Summit</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nicky-romero/">Nicky Romero</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-martinez-brothers/">The Martinez Brothers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jessica-audiffred/">Jessica Audiffred</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alan-walker/">Alan Walker</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/r3hab/">R3HAB</a></p>
+    <p class="bill-row bill-md"><a href="/artists/carl-cox/">Carl Cox</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vini-vici/">Vini Vici</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/illenium/">Illenium</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boys-noize/">Boys Noize Live</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/eric-prydz/">Eric Prydz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/john-summit/">John Summit</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nicky-romero/">Nicky Romero</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-martinez-brothers/">The Martinez Brothers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jessica-audiffred/">Jessica Audiffred</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/r3hab/">R3HAB</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alan-walker/">Alan Walker</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 143 acts more in the full lineup</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
@@ -2018,7 +2022,7 @@
       <li><span class="yr" aria-hidden="true">2016</span><a href="/past/ultra-miami-2016/">Ultra Miami 2016</a><span class="sep"> — </span>Mar 18–20, 2016, 214 acts, 217 sets</li>
       <li><span class="yr" aria-hidden="true">2015</span><a href="/past/ultra-miami-2015/">Ultra Miami 2015</a><span class="sep"> — </span>Mar 27–29, 2015, 220 acts, 222 sets</li>
       <li><span class="yr" aria-hidden="true">2014</span><a href="/past/ultra-miami-2014/">Ultra Miami 2014</a><span class="sep"> — </span>Mar 28–30, 2014, 195 acts, 197 sets</li>
-      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/ultra-miami-2013/">Ultra Miami 2013</a><span class="sep"> — </span>Mar 15–24, 2013, 300 acts, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/ultra-miami-2013/">Ultra Miami 2013</a><span class="sep"> — </span>Mar 15–24, 2013, 310 acts, 383 sets</li>
       <li><span class="yr" aria-hidden="true">2012</span><a href="/past/ultra-miami-2012/">Ultra Miami 2012</a><span class="sep"> — </span>Mar 23–25, 2012, 235 acts, 244 sets</li>
       <li><span class="yr" aria-hidden="true">2011</span><a href="/past/ultra-miami-2011/">Ultra Miami 2011</a><span class="sep"> — </span>Mar 25–27, 2011, 168 acts, 169 sets</li>
       <li><span class="yr" aria-hidden="true">2010</span><a href="/past/ultra-miami-2010/">Ultra Miami 2010</a><span class="sep"> — </span>Mar 26–27, 2010, 246 acts, 251 sets</li>
@@ -2029,28 +2033,28 @@
     <h2 id="numbers-h">Ultra Miami in numbers</h2>
     <div class="stats">
       <p><b>14</b><span>years on Plursky, 2010 to 2025</span></p>
-      <p><b>1,587</b><span>different artists billed</span></p>
-      <p><b>300</b><span>acts in 2013, the biggest lineup</span></p>
+      <p><b>1,599</b><span>different artists billed</span></p>
+      <p><b>310</b><span>acts in 2013, the biggest lineup</span></p>
       <p><b>14</b><span>years for Afrobeta, the most of any act</span></p>
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.820"><a href="/past/ultra-miami-2010/" aria-label="Ultra Miami 2010: 246 acts"><span class="v">246</span><span class="b"></span><span class="y">’10</span></a></li>
-      <li style="--p:0.560"><a href="/past/ultra-miami-2011/" aria-label="Ultra Miami 2011: 168 acts"><span class="v">168</span><span class="b"></span><span class="y">’11</span></a></li>
-      <li style="--p:0.783"><a href="/past/ultra-miami-2012/" aria-label="Ultra Miami 2012: 235 acts"><span class="v">235</span><span class="b"></span><span class="y">’12</span></a></li>
-      <li style="--p:1.000"><a href="/past/ultra-miami-2013/" aria-label="Ultra Miami 2013: 300 acts"><span class="v">300</span><span class="b"></span><span class="y">’13</span></a></li>
-      <li style="--p:0.650"><a href="/past/ultra-miami-2014/" aria-label="Ultra Miami 2014: 195 acts"><span class="v">195</span><span class="b"></span><span class="y">’14</span></a></li>
-      <li style="--p:0.733"><a href="/past/ultra-miami-2015/" aria-label="Ultra Miami 2015: 220 acts"><span class="v">220</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.713"><a href="/past/ultra-miami-2016/" aria-label="Ultra Miami 2016: 214 acts"><span class="v">214</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.643"><a href="/past/ultra-miami-2017/" aria-label="Ultra Miami 2017: 193 acts"><span class="v">193</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:0.657"><a href="/past/ultra-miami-2018/" aria-label="Ultra Miami 2018: 197 acts"><span class="v">197</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.660"><a href="/past/ultra-miami-2019/" aria-label="Ultra Miami 2019: 198 acts"><span class="v">198</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.794"><a href="/past/ultra-miami-2010/" aria-label="Ultra Miami 2010: 246 acts"><span class="v">246</span><span class="b"></span><span class="y">’10</span></a></li>
+      <li style="--p:0.542"><a href="/past/ultra-miami-2011/" aria-label="Ultra Miami 2011: 168 acts"><span class="v">168</span><span class="b"></span><span class="y">’11</span></a></li>
+      <li style="--p:0.758"><a href="/past/ultra-miami-2012/" aria-label="Ultra Miami 2012: 235 acts"><span class="v">235</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:1.000"><a href="/past/ultra-miami-2013/" aria-label="Ultra Miami 2013: 310 acts"><span class="v">310</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:0.629"><a href="/past/ultra-miami-2014/" aria-label="Ultra Miami 2014: 195 acts"><span class="v">195</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.710"><a href="/past/ultra-miami-2015/" aria-label="Ultra Miami 2015: 220 acts"><span class="v">220</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.690"><a href="/past/ultra-miami-2016/" aria-label="Ultra Miami 2016: 214 acts"><span class="v">214</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.623"><a href="/past/ultra-miami-2017/" aria-label="Ultra Miami 2017: 193 acts"><span class="v">193</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.635"><a href="/past/ultra-miami-2018/" aria-label="Ultra Miami 2018: 197 acts"><span class="v">197</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.639"><a href="/past/ultra-miami-2019/" aria-label="Ultra Miami 2019: 198 acts"><span class="v">198</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’21</span><span class="sr"> 2021: Canceled</span></li>
-      <li style="--p:0.527"><a href="/past/ultra-miami-2022/" aria-label="Ultra Miami 2022: 158 acts"><span class="v">158</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.547"><a href="/past/ultra-miami-2023/" aria-label="Ultra Miami 2023: 164 acts"><span class="v">164</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.457"><a href="/past/ultra-miami-2024/" aria-label="Ultra Miami 2024: 137 acts"><span class="v">137</span><span class="b"></span><span class="y">’24</span></a></li>
-      <li style="--p:0.550"><a href="/past/ultra-miami-2025/" aria-label="Ultra Miami 2025: 165 acts"><span class="v">165</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.510"><a href="/past/ultra-miami-2022/" aria-label="Ultra Miami 2022: 158 acts"><span class="v">158</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.529"><a href="/past/ultra-miami-2023/" aria-label="Ultra Miami 2023: 164 acts"><span class="v">164</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.442"><a href="/past/ultra-miami-2024/" aria-label="Ultra Miami 2024: 137 acts"><span class="v">137</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.532"><a href="/past/ultra-miami-2025/" aria-label="Ultra Miami 2025: 165 acts"><span class="v">165</span><span class="b"></span><span class="y">’25</span></a></li>
     </ol>
   </section>
 

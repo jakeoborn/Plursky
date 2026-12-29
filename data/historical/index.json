@@ -5276,7 +5276,7 @@
    "top": [
     "Zedd",
     "Marco Carola",
-    "Maceo Plex"
+    "Nina Kraviz"
    ]
   },
   {
@@ -14472,10 +14472,10 @@
    "name": "Groove Cruise Miami 2024",
    "year": 2024,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mp3-mag.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -14498,22 +14498,17 @@
      "day": 4,
      "date": "2024-01-27",
      "label": "Saturday"
-    },
-    {
-     "day": 5,
-     "date": "2024-01-28",
-     "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 70,
-    "sets": 0
+    "stages": 11,
+    "artists": 149,
+    "sets": 242
    },
    "top": [
-    "John Summit",
     "Tiesto",
-    "Aly & Fila"
+    "Aly & Fila",
+    "Markus Schulz"
    ]
   },
   {
@@ -14523,11 +14518,11 @@
    "name": "Groove Cruise Miami 2023",
    "year": 2023,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder",
+    "scope": "full"
    },
    "days": [
     {
@@ -14549,22 +14544,17 @@
      "day": 4,
      "date": "2023-01-22",
      "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2023-01-23",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 23,
-    "sets": 0
+    "stages": 11,
+    "artists": 151,
+    "sets": 255
    },
    "top": [
-    "Claptone",
-    "Markus Schulz",
-    "JAUZ"
+    "MARKUS SCHULZ",
+    "CLAPTONE",
+    "NORA EN PURE"
    ]
   },
   {
@@ -15175,8 +15165,8 @@
    },
    "top": [
     "Vintage Culture",
-    "Maceo Plex",
-    "Charlotte de Witte"
+    "Charlotte de Witte",
+    "Maceo Plex"
    ]
   },
   {
@@ -25527,8 +25517,8 @@
    },
    "top": [
     "Charlotte de Witte",
-    "Boys Noize",
-    "Dom Dolla"
+    "Dom Dolla",
+    "Boys Noize"
    ]
   },
   {
@@ -28998,8 +28988,8 @@
    },
    "top": [
     "Joseph Capriati",
-    "Maceo Plex",
-    "Sven Väth"
+    "Sven Väth",
+    "Maceo Plex"
    ]
   },
   {
@@ -31742,10 +31732,10 @@
    "name": "Ultra Miami 2013",
    "year": 2013,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -31781,14 +31771,15 @@
     }
    ],
    "counts": {
-    "stages": 9,
-    "artists": 300,
-    "sets": 0
+    "stages": 7,
+    "artists": 310,
+    "sets": 383,
+    "billedOnly": 13
    },
    "top": [
-    "Deadmau5",
-    "Zedd",
-    "Pretty Lights"
+    "Armin Van Buuren",
+    "Steve Aoki",
+    "Afrojack"
    ]
   },
   {

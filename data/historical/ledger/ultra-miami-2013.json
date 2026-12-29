@@ -1,29 +1,30 @@
 {
   "id": "ultra-miami-2013",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/ultra-music-festival-2013s-lineup-and-set-times-6455022/",
-    "title": "Ultra Music Festival 2013’s Lineup and Set Times",
-    "publisher": "Miami New Times",
-    "published": "2013-03-15",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/ultra13/",
+    "title": "Ultra Music Festival 2013 Weekend 1 & Weekend 2",
+    "edited": "2026-02-04",
+    "fetchedAt": "2026-12-21",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "5ac54a9d67dec0e2f051911fc66a8f1ae5d1505807388c17d3ea9380af5badc2",
-    "bytes": 15333
+    "sha256": "e69bed5129aa03d2550ef3594b2787104111114626d5f1643b842322f629ef19",
+    "bytes": 14130
   },
   "printed": {
-    "days": {
-      "1": "Friday, March 15",
-      "2": "Saturday, March 16",
-      "3": "Sunday, March 17",
-      "4": "Friday, March 22",
-      "5": "Saturday, March 23",
-      "6": "Sunday, March 24"
-    }
+    "title": "Ultra Music Festival 2013 Weekend 1 & Weekend 2",
+    "days": [
+      "Friday 15th March",
+      "Saturday 16th March",
+      "Sunday 17th March",
+      "Friday 22nd March",
+      "Saturday 23rd March",
+      "Sunday 24th March"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,21 +35,94 @@
     "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
     "published": "2026-11-04T03:10:48Z rev 1383677840"
   },
-  "note": "The full schedule for both weekends by day and stage as published on 15 March 2013 (times not kept); later changes are not shown. Stage sub-brands (presenters, hosted rooms) are not kept as stage names.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "miaminewtimes.com",
+        "url": "https://www.miaminewtimes.com/music/ultra-music-festival-2013s-lineup-and-set-times-6455022/",
+        "title": "Ultra Music Festival 2013’s Lineup and Set Times",
+        "publisher": "Miami New Times",
+        "published": "2013-03-15",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "5ac54a9d67dec0e2f051911fc66a8f1ae5d1505807388c17d3ea9380af5badc2",
+        "bytes": 15333
+      },
+      "dates": "W1 2013-03-15..2013-03-17; W2 2013-03-22..2013-03-24",
+      "sheetSha256": "e86986e26fd90a67ed7d4bf5bc2d43fae58dc72ffc8bfe5a74243a22ac5f4ec7"
+    },
+    "acts": [
+      {
+        "billing": "Swedish House Mafia",
+        "day": 1
+      },
+      {
+        "billing": "Helena",
+        "day": 1
+      },
+      {
+        "billing": "Carl Cox",
+        "day": 1
+      },
+      {
+        "billing": "Jamie Jones",
+        "day": 1
+      },
+      {
+        "billing": "Cassy",
+        "day": 1
+      },
+      {
+        "billing": "Carl Cox",
+        "day": 2
+      },
+      {
+        "billing": "Alvaro",
+        "day": 3
+      },
+      {
+        "billing": "Y100",
+        "day": 3
+      },
+      {
+        "billing": "Carl Cox",
+        "day": 4
+      },
+      {
+        "billing": "Yousef",
+        "day": 4
+      },
+      {
+        "billing": "Carl Cox",
+        "day": 5
+      },
+      {
+        "billing": "Just Be",
+        "day": 5
+      },
+      {
+        "billing": "Swedish House Mafia",
+        "day": 6
+      }
+    ]
+  },
   "verified": {
-    "billings": 300,
-    "inSourceText": true
+    "billings": 301,
+    "inSourceText": true,
+    "sets": 383
   },
   "stageOrder": [
-    "Main Stage",
-    "Carl Cox and Friends Arena",
-    "Live Stage",
-    "Ultra Worldwide",
-    "Bayfront Stage",
-    "UMF Radio",
-    "Eco Village",
-    "Ultra Ibiza/Space Ibiza",
-    "A State of Trance"
+    "MAIN STAGE",
+    "MEGASTRUCTURE",
+    "LIVE STAGE",
+    "ULTRA WORLDWIDE",
+    "BAYFRONT STAGE",
+    "UMF RADIO",
+    "ECO VILLAGE",
+    "No set time found"
   ],
   "dropped": []
 }

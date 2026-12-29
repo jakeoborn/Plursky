@@ -4660,14 +4660,19 @@ function NpHead({
   }, React.createElement("span", {
     className: "np-mono-m",
     style: {
-      fontWeight: 600
+      display: "flex",
+      flexDirection: "column",
+      gap: 3
     }
-  }, "PLURSKY®", !online ? React.createElement("b", {
+  }, React.createElement(PlurskyLogo, {
+    height: online ? 24 : 21
+  }), !online ? React.createElement("b", {
     style: {
-      fontWeight: 400,
-      marginLeft: 8
+      fontWeight: 500,
+      whiteSpace: "nowrap",
+      lineHeight: 1.2
     }
-  }, "· NO SIGNAL") : null), React.createElement("span", {
+  }, "NO SIGNAL") : null), React.createElement("span", {
     className: "np-tools"
   }, React.createElement(NpSaveTool, null), onSearch && React.createElement(NpTool, {
     label: "Search artists, stages, genres",

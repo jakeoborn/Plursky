@@ -47,8 +47,12 @@
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
-  .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
+  .wordmark { color:var(--ink); text-decoration:none; }
+  /* The logo: letters take the text color, the sun its own (--logo-sun on warm skies). Shapes: logo-word.svg. */
+  .wordmark { display:inline-block; position:relative; flex:none; width:96px; aspect-ratio:1000/261.8; font-size:0; letter-spacing:0; }
+  .wordmark sup { display:none; }
+  .wordmark::before { content:""; position:absolute; inset:0; background:currentColor; -webkit-mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; }
+  .wordmark::after { content:""; position:absolute; left:4.27%; top:33.35%; width:6.40%; aspect-ratio:1; border-radius:50%; background:var(--logo-sun,#EE5430); }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
@@ -954,7 +958,7 @@
       "name": "What is the Tomorrowland Brasil 2027 lineup by day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Friday, April 30: Fisher, Alok, Lost Frequencies, Alan Walker, Kölsch, R3hab and 35 more. Saturday, May 1: Steve Aoki, NGHTMRE, Nervo, Miss Monique, Meduza, Ray Volpe and 30 more. Sunday, May 2: Alok, Illenium, Sub Zero Project, Timmy Trumpet, The Chainsmokers, Sara Landry and 35 more."
+        "text": "Friday, April 30: Fisher, Alok, Lost Frequencies, R3hab, Alan Walker, Kölsch and 35 more. Saturday, May 1: Steve Aoki, NGHTMRE, Nervo, Miss Monique, Meduza, Ray Volpe and 30 more. Sunday, May 2: Alok, Illenium, Sub Zero Project, Timmy Trumpet, The Chainsmokers, Sara Landry and 35 more."
       }
     },
     {
@@ -1070,7 +1074,7 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="bill-h">Who's playing Tomorrowland Brasil 2027</h2>
     <p class="bill-row bill-xl"><a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fisher/">Fisher</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nghtmre/">NGHTMRE</a></p>
     <p class="bill-row bill-lg"><a href="/artists/alok/">Alok</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/illenium/">Illenium</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sub-zero-project/">Sub Zero Project</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/timmy-trumpet/">Timmy Trumpet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-chainsmokers/">The Chainsmokers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lost-frequencies/">Lost Frequencies</a></p>
-    <p class="bill-row bill-md"><a href="/artists/alan-walker/">Alan Walker</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kolsch/">Kölsch</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/r3hab/">R3hab</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nervo/">Nervo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sara-landry/">Sara Landry</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/gareth-emery/">Gareth Emery</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-monique/">Miss Monique</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/maddix/">Maddix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/meduza/">Meduza</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/999999999/">999999999</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ray-volpe/">Ray Volpe</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mandy/">MANDY</a></p>
+    <p class="bill-row bill-md"><a href="/artists/r3hab/">R3hab</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alan-walker/">Alan Walker</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kolsch/">Kölsch</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nervo/">Nervo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sara-landry/">Sara Landry</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/gareth-emery/">Gareth Emery</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-monique/">Miss Monique</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/maddix/">Maddix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/meduza/">Meduza</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/999999999/">999999999</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ray-volpe/">Ray Volpe</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mandy/">MANDY</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 92 acts more in the full lineup</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
@@ -1109,7 +1113,7 @@ two.parentNode.insertBefore(twenty, two);
       <dt>Who is playing Tomorrowland Brasil 2027?</dt>
       <dd>113 acts are announced for Tomorrowland Brasil 2027, including Steve Aoki, Fisher, NGHTMRE, Alok, Illenium, Sub Zero Project, Timmy Trumpet and The Chainsmokers. Every one of them is listed on this page.</dd>
       <dt>What is the Tomorrowland Brasil 2027 lineup by day?</dt>
-      <dd>Friday, April 30: Fisher, Alok, Lost Frequencies, Alan Walker, Kölsch, R3hab and 35 more. Saturday, May 1: Steve Aoki, NGHTMRE, Nervo, Miss Monique, Meduza, Ray Volpe and 30 more. Sunday, May 2: Alok, Illenium, Sub Zero Project, Timmy Trumpet, The Chainsmokers, Sara Landry and 35 more.</dd>
+      <dd>Friday, April 30: Fisher, Alok, Lost Frequencies, R3hab, Alan Walker, Kölsch and 35 more. Saturday, May 1: Steve Aoki, NGHTMRE, Nervo, Miss Monique, Meduza, Ray Volpe and 30 more. Sunday, May 2: Alok, Illenium, Sub Zero Project, Timmy Trumpet, The Chainsmokers, Sara Landry and 35 more.</dd>
     </dl>
     <details class="more">
     <summary>1 more answers</summary>

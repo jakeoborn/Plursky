@@ -47,8 +47,12 @@
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
-  .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
+  .wordmark { color:var(--ink); text-decoration:none; }
+  /* The logo: letters take the text color, the sun its own (--logo-sun on warm skies). Shapes: logo-word.svg. */
+  .wordmark { display:inline-block; position:relative; flex:none; width:96px; aspect-ratio:1000/261.8; font-size:0; letter-spacing:0; }
+  .wordmark sup { display:none; }
+  .wordmark::before { content:""; position:absolute; inset:0; background:currentColor; -webkit-mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; }
+  .wordmark::after { content:""; position:absolute; left:4.27%; top:33.35%; width:6.40%; aspect-ratio:1; border-radius:50%; background:var(--logo-sun,#EE5430); }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
   .top nav a.lnk:hover { color:var(--ink); }
@@ -1005,7 +1009,7 @@
       "name": "What is the EDC Thailand 2026 lineup by day?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Friday, December 18: Dom Dolla, Charlotte de Witte, Above & Beyond, Andy C, ATLiens, CamelPhat and 35 more. Saturday, December 19: Kaskade, Subtronics (Sunset Set), Martin Garrix, Andrew Rayel, I Hate Models, Paul van Dyk and 37 more. Sunday, December 20: Tiësto, DJ Snake, Loco Dice, Jamie Jones, Coone, Da Tweekaz and 36 more."
+        "text": "Friday, December 18: Dom Dolla, Charlotte de Witte, Above & Beyond, Andy C, ATLiens, CamelPhat and 35 more. Saturday, December 19: Kaskade, Subtronics (Sunset Set), Martin Garrix, Paul van Dyk, Andrew Rayel, I Hate Models and 37 more. Sunday, December 20: Tiësto, DJ Snake, Loco Dice, Jamie Jones, Coone, Da Tweekaz and 36 more."
       }
     },
     {
@@ -1085,7 +1089,7 @@
     <h2 id="bill-h">Who's playing EDC Thailand 2026</h2>
     <p class="bill-row bill-xl"><a href="/artists/dom-dolla/">Dom Dolla</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaskade/">Kaskade</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/subtronics/">Subtronics (Sunset Set)</a></p>
     <p class="bill-row bill-lg"><a href="/artists/tiesto/">Tiësto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/martin-garrix/">Martin Garrix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-snake/">DJ Snake</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/loco-dice/">Loco Dice</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jamie-jones/">Jamie Jones</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/coone/">Coone</a></p>
-    <p class="bill-row bill-md"><a href="/artists/da-tweekaz/">Da Tweekaz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/above-and-beyond/">Above &amp; Beyond</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andrew-rayel/">Andrew Rayel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/i-hate-models/">I Hate Models</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/paul-van-dyk/">Paul van Dyk</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/atliens/">ATLiens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/steve-angello/">Steve Angello</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/james-hype/">James Hype</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sofi-tukker/">Sofi Tukker</a></p>
+    <p class="bill-row bill-md"><a href="/artists/da-tweekaz/">Da Tweekaz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/above-and-beyond/">Above &amp; Beyond</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/paul-van-dyk/">Paul van Dyk</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andrew-rayel/">Andrew Rayel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/i-hate-models/">I Hate Models</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/atliens/">ATLiens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/steve-angello/">Steve Angello</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/james-hype/">James Hype</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sofi-tukker/">Sofi Tukker</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 105 billed sets more in the full lineup</a></p>
     <p class="note">Acts that headlined festivals on Plursky within two years of 2026 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
@@ -1112,7 +1116,7 @@
       <dt>Who is playing EDC Thailand 2026?</dt>
       <dd>126 billed sets are in the published EDC Thailand 2026 lineup, including Dom Dolla, Kaskade, Subtronics (Sunset Set), Tiësto, Martin Garrix, DJ Snake, Loco Dice and Jamie Jones. Every one of them is listed on this page.</dd>
       <dt>What is the EDC Thailand 2026 lineup by day?</dt>
-      <dd>Friday, December 18: Dom Dolla, Charlotte de Witte, Above &amp; Beyond, Andy C, ATLiens, CamelPhat and 35 more. Saturday, December 19: Kaskade, Subtronics (Sunset Set), Martin Garrix, Andrew Rayel, I Hate Models, Paul van Dyk and 37 more. Sunday, December 20: Tiësto, DJ Snake, Loco Dice, Jamie Jones, Coone, Da Tweekaz and 36 more.</dd>
+      <dd>Friday, December 18: Dom Dolla, Charlotte de Witte, Above &amp; Beyond, Andy C, ATLiens, CamelPhat and 35 more. Saturday, December 19: Kaskade, Subtronics (Sunset Set), Martin Garrix, Paul van Dyk, Andrew Rayel, I Hate Models and 37 more. Sunday, December 20: Tiësto, DJ Snake, Loco Dice, Jamie Jones, Coone, Da Tweekaz and 36 more.</dd>
     </dl>
     <details class="more">
     <summary>2 more answers</summary>

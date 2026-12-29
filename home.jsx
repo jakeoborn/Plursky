@@ -3030,7 +3030,7 @@ function NpSaveTool() {
 function NpHead({ online, offline, onToggleOffline, unread, onAlerts, onSearch }) {
   return (
     <div className="np-head" data-np-head>
-      <span className="np-mono-m" style={{ fontWeight: 600 }}>PLURSKY®{!online ? <b style={{ fontWeight: 400, marginLeft: 8 }}>· NO SIGNAL</b> : null}</span>
+      <span className="np-mono-m" style={{ display: "flex", flexDirection: "column", gap: 3 }}><PlurskyLogo height={online ? 24 : 21} />{!online ? <b style={{ fontWeight: 500, whiteSpace: "nowrap", lineHeight: 1.2 }}>NO SIGNAL</b> : null}</span>
       <span className="np-tools">
         <NpSaveTool />
         {onSearch && (
