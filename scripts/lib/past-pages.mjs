@@ -25,6 +25,17 @@ export function pastPageIds(root, regIds) {
   return out;
 }
 
+// Which of those pages Google is asked to list. A year with no set times and a
+// short bill says little beyond a list of names, so its page carries
+// <meta name="robots" content="noindex, follow"> and stays out of
+// sitemap-past.xml. The page and every link to it stay. A year is listed again on
+// the next run once it has set times or INDEX_MIN_ACTS acts.
+export const INDEX_MIN_ACTS = 20;
+export function pastPageListed(e) {
+  const timed = e.completeness !== 'lineup_only' && (e.counts?.sets ?? 0) > 0;
+  return timed || (e.counts?.artists ?? 0) >= INDEX_MIN_ACTS;
+}
+
 // The short name people type for a festival, where the full name does not
 // contain it ("dwp 2015 lineup" was the most common search that reached a /past/
 // page, and none of them said DWP). Only names in wide use.
