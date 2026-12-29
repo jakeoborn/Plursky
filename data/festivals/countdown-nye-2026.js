@@ -376,6 +376,7 @@
     // Where the lineup rows came from (the SOURCE note above), as data so the
     // public /f/ page can cite it. observedAt = the date it was read.
     lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-27", official: true },
+    scheduleSource: { url: "https://countdownnye.com/set-times/", observedAt: "2026-12-28", official: true, dayUrls: { 2: "https://countdownnye.com/set-times/day-2/" } },
     name: "Countdown NYE 2026",
     shortName: "Countdown",
     brand: "Countdown",
