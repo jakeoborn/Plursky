@@ -3196,12 +3196,16 @@ function useNativeClockColor(sky, screen) {
 var FESTIVAL_LEAD_PHOTO = {
   "medusa": 1,
   "veld": 1,
-  "sziget": 3,
+  "sziget": 1,
   "bumbershoot": 1,
   "bottlerock": 1,
   "sonar": 1,
   "ilesoniq": 1,
-  "lollapalooza-brasil": 1
+  "lollapalooza-brasil": 1,
+  "primavera-sound": 6,
+  "summerfest": 3,
+  "world-club-dome": 1,
+  "edc-lv-2027": 1
 };
 function festivalPhotos(id) {
   var series = String(id || "").replace(/-\d{4}$/, ""),
@@ -3213,7 +3217,7 @@ function festivalPhotos(id) {
   var editions = Object.keys(art).filter(k => k !== id && k.replace(/-\d{4}$/, "") === series).sort().reverse();
   var pics = typeof festivalGalleryFor === "function" ? festivalGalleryFor(id) : [];
   var shot = n => pics[n - 1] ? festivalGallerySrc(pics[n - 1].file) : null;
-  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
+  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[id] || FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
 }
 function PrintScene({
   id,

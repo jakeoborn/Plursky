@@ -261,7 +261,6 @@ const LOCAL = [
   './festival-art/ultra-europe-2027.webp',
   './festival-art/ultra-miami-2026.webp',
   './festival-art/ultra-miami-2027.webp',
-  './festival-art/outside-lands-2027.webp',
   './festival-art/feq-2027.webp',
   './festival-art/mysteryland-2027.webp',
   './festival-art/untold-2027.webp',

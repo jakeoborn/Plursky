@@ -2600,7 +2600,7 @@ function useNativeClockColor(sky, screen) {
   }, [sky, screen]);
 }
 // A few festivals look better in one of their gallery photos than on their card.
-const FESTIVAL_LEAD_PHOTO = { "medusa": 1, "veld": 1, "sziget": 3, "bumbershoot": 1, "bottlerock": 1, "sonar": 1, "ilesoniq": 1, "lollapalooza-brasil": 1 };
+const FESTIVAL_LEAD_PHOTO = { "medusa": 1, "veld": 1, "sziget": 1, "bumbershoot": 1, "bottlerock": 1, "sonar": 1, "ilesoniq": 1, "lollapalooza-brasil": 1, "primavera-sound": 6, "summerfest": 3, "world-club-dome": 1, "edc-lv-2027": 1 };
 // Real photos of a festival, best first; the next one stands in when a file
 // cannot load (the gallery is not on a phone with no signal). Never key art.
 function festivalPhotos(id) {
@@ -2609,7 +2609,7 @@ function festivalPhotos(id) {
   const editions = Object.keys(art).filter(k => k !== id && k.replace(/-\d{4}$/, "") === series).sort().reverse();
   const pics = typeof festivalGalleryFor === "function" ? festivalGalleryFor(id) : [];
   const shot = n => pics[n - 1] ? festivalGallerySrc(pics[n - 1].file) : null;
-  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
+  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[id] || FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
 }
 // `photo` leads with the real photo; without it the block print leads. `art` is
 // the print that stands under a photo, so it never falls back to that photo.

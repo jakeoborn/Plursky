@@ -62,10 +62,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "beyond-wonderland-gorge-2027": {
     tile: "festival-art/tiles/beyond-wonderland-gorge-2027.webp", card: "festival-art/beyond-wonderland-gorge-2027.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://pnw.beyondwonderland.com/",
-    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/75/2024/06/26164328/BWPNW2024_0623_010518-3387_TLR-Enhanced-NR_530x240.jpg",
-    credit: "Photo served by the festival's own site", retrieved: "2026-09-30",
-    license: "Official festival site; reuse terms not granted. Jake-requested card art 2026-09-30 (#273).",
+    kind: "photo", sourcePage: "https://www.insomniac.com/photos/beyond-wonderland-at-the-gorge-2026/",
+    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/2026/07/08232413/bwpnw26-recap-1200x630-1.jpg",
+    credit: "The Gorge from above at Beyond Wonderland 2026, from the organizer's own photo recap", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "beyond-wonderland-socal-2027": {
     tile: "festival-art/tiles/beyond-wonderland-socal-2027.webp", card: "festival-art/beyond-wonderland-socal-2027.webp", width: 168, height: 168,
@@ -83,10 +83,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "dreamstate-socal-2026": {
     tile: "festival-art/tiles/dreamstate-socal-2026.webp", card: "festival-art/dreamstate-socal-2026.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://socal.dreamstateusa.com/",
-    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/53/2025/09/02134010/DSSC2024_1123_212553-6741_JAE-Enhanced-NR-Edit-3_530x240-1.webp",
-    credit: "Photo served by the festival's own site", retrieved: "2026-09-30",
-    license: "Official festival site; reuse terms not granted. Jake-requested card art 2026-09-30 (#273).",
+    kind: "photo", sourcePage: "https://socal.dreamstateusa.com/experience/world-of-dreamstate/",
+    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/53/2026/11/30160948/The-Dream-2026-compressed-1080x473-1.jpg",
+    credit: "The Dream stage at Dreamstate SoCal, from the festival's own site", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "edc-mexico-2027": {
     tile: "festival-art/tiles/edc-mexico-2027.webp", card: "festival-art/edc-mexico-2027.webp", width: 168, height: 168,
@@ -161,9 +161,9 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   "outside-lands-2026": {
     tile: "festival-art/tiles/outside-lands-2026.webp", card: "festival-art/outside-lands-2026.webp", width: 168, height: 168,
     kind: "photo", sourcePage: "https://www.sfoutsidelands.com/",
-    assetUrl: "https://www.sfoutsidelands.com/assets/ol2026_0808_193131-_alive-(1).jpg",
-    credit: "Photo served by the festival's own site", retrieved: "2026-09-30",
-    license: "Official festival site; reuse terms not granted. Jake-requested card art 2026-09-30 (#273).",
+    assetUrl: "https://www.sfoutsidelands.com/assets/ol2026_0809_125659-8372_alive.jpg",
+    credit: "Outside Lands 2026 crowd and costumes in Golden Gate Park, file credit ALIVE Coverage", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "summerfest-2026": {
     tile: "festival-art/tiles/summerfest-2026.webp", card: "festival-art/summerfest-2026.webp", width: 168, height: 168,
@@ -225,9 +225,9 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   "sunset-on-the-river-2027": {
     tile: "festival-art/tiles/sunset-on-the-river-2027.webp", card: "festival-art/sunset-on-the-river-2027.webp", width: 168, height: 168,
     kind: "photo", sourcePage: "https://sunsetotr.com/",
-    assetUrl: "https://2027-sunsetotr-com.imgix.net/2026/02/e1a25c66-871gn17e64-smf2023_0527_165200-6900_alivecoverage.jpg",
-    credit: "Sunset Music Festival crowd on the field, file credit ALIVE Coverage", retrieved: "2026-11-12",
-    license: "Official festival site; reuse terms not granted. Interim card art for the photo pass 2026-11-12.",
+    assetUrl: "https://2027-sunsetotr-com.imgix.net/2026/02/bb7a1906-esr71r1qv7-tylerchurch-2.jpg?auto=compress",
+    credit: "The Sunset stage at night with flames, file credit Tyler Church", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "edc-thailand-2026": {
     tile: "festival-art/tiles/edc-thailand-2026.webp", card: "festival-art/edc-thailand-2026.webp", width: 168, height: 168,
@@ -364,11 +364,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "tomorrowland-thailand-2026": {
     tile: "festival-art/tiles/tomorrowland-thailand-2026.webp", card: "festival-art/tomorrowland-thailand-2026.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://commons.wikimedia.org/wiki/File:Tomorrowland_2026_Mainstage_Night_Show_Boom_Belgium.jpg",
-    assetUrl: "https://upload.wikimedia.org/wikipedia/commons/9/97/Tomorrowland_2026_Mainstage_Night_Show_Boom_Belgium.jpg",
-    credit: "Tomorrowland 2026 mainstage night show, Boom, Belgium. Photo by Ludovic Delot, Wikimedia Commons", retrieved: "2026-11-12",
-    license: "CC BY 4.0. Shows the Belgian edition: the Thailand site is closed to the agent browser and Commons has no Thailand photo yet.",
-    author: "Ludovic Delot", licenseId: "CC-BY-4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", changes: "Cropped",
+    kind: "photo", sourcePage: "https://thailand.tomorrowland.com/",
+    assetUrl: "https://thailand.tomorrowland.com/assets/3XqbkQ5DofwX-X1rWgk5JC2GZDiC26jGJOmrXzPdXWo/w:768/f:webp/czM6Ly93YW93LXNrcy1wcm9kdWN0aW9uLWZlc3RpdmFsLXRoYWlsYW5kLWFzc2V0cy8yMDI2L3dlbGNvbWUvMTc5NzA3MzY4NDQyOF9kYjlkYzFjYS0wNjcwLTRkMTUtYjk1OC02Y2M3YzZiNjFhN2YuanBnXzBfNzE1NzAxOTQwMzA1NzMxNDc4NS5qcGc.webp",
+    credit: "The mainstage at dusk in the hills, Tomorrowland Thailand 2026, from the festival's own site", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "tomorrowland-brasil-2027": {
     tile: "festival-art/tiles/tomorrowland-brasil-2027.webp", card: "festival-art/tomorrowland-brasil-2027.webp", width: 168, height: 168,
@@ -420,11 +419,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "ultra-south-africa-2027": {
     tile: "festival-art/tiles/ultra-south-africa-2027.webp", card: "festival-art/ultra-south-africa-2027.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://commons.wikimedia.org/wiki/File:Ultra_South_Africa.JPG",
-    assetUrl: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ultra_South_Africa.JPG",
-    credit: "Crowd and stage at Ultra South Africa. Photo by Emad2710, Wikimedia Commons", retrieved: "2026-11-23",
-    license: "CC BY-SA 4.0 (own work). Replaces the letter-tile fallback; Commons uploader, credit and EXIF checked 2026-11-23.",
-    author: "Emad2710", licenseId: "CC-BY-SA-4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", changes: "Cropped",
+    kind: "photo", sourcePage: "https://ultrasouthafrica.com/gallery/",
+    assetUrl: "https://ultrasouthafrica.com/wp-content/uploads/2022/09/2.png",
+    credit: "Fireworks over the main stage, from Ultra South Africa's own gallery", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "lightning-in-a-bottle-2027": {
     tile: "festival-art/tiles/lightning-in-a-bottle-2027.webp", card: "festival-art/lightning-in-a-bottle-2027.webp", width: 168, height: 168,
@@ -468,11 +466,10 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   },
   "time-warp-2027": {
     tile: "festival-art/tiles/time-warp-2027.webp", card: "festival-art/time-warp-2027.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://commons.wikimedia.org/wiki/File:TDK_Time_Warp_2006.jpg",
-    assetUrl: "https://upload.wikimedia.org/wikipedia/commons/2/25/TDK_Time_Warp_2006.jpg",
-    credit: "Crowd and stage at TDK Time Warp 2006, Maimarkt Mannheim. Photo by ftf, Wikimedia Commons", retrieved: "2026-11-25",
-    license: "CC BY-SA 2.5 (Flickr upload reviewed by FlickrLickr (2006-08-09); Commons notes the Flickr licence changed later, the reviewed grant stands). Replaces the letter-tile fallback; uploader, credit and EXIF checked 2026-11-25.",
-    author: "ftf", licenseId: "CC-BY-SA-2.5", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/", changes: "Cropped",
+    kind: "photo", sourcePage: "https://www.time-warp.de/",
+    assetUrl: "https://www.time-warp.de/e4890/2000L-1736945500.jpeg",
+    credit: "Light beams over the floor at Time Warp, from the festival's own site", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "edc-lv-2027": {
     tile: "festival-art/tiles/edc-lv-2027.webp", card: "festival-art/edc-lv-2027.webp", width: 168, height: 168,
@@ -582,12 +579,11 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     author: "Robert Giordano", licenseId: "CC-BY-SA-3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", changes: "Cropped",
   },
   "outside-lands-2027": {
-    tile: "festival-art/tiles/outside-lands-2027.webp", card: "festival-art/outside-lands-2027.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://commons.wikimedia.org/wiki/File:Outside_Lands_festival_crowd.jpg",
-    assetUrl: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Outside_Lands_festival_crowd.jpg",
-    credit: "The crowd at Outside Lands 2013, Golden Gate Park. Photo by Steve, Wikimedia Commons", retrieved: "2026-12-13",
-    license: "CC BY-SA 2.0 (Wikimedia Commons). Picked for the festival photo gallery 2026-12-13; the official 2027 art was never fetched.",
-    author: "Steve", licenseId: "CC-BY-SA-2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", changes: "Cropped",
+    tile: "festival-art/tiles/outside-lands-2027.webp", card: "festival-art/outside-lands-2026.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://www.sfoutsidelands.com/",
+    assetUrl: "https://www.sfoutsidelands.com/assets/ol2026_0809_125659-8372_alive.jpg",
+    credit: "Outside Lands 2026 crowd and costumes in Golden Gate Park, file credit ALIVE Coverage", retrieved: "2026-12-29",
+    license: "Official festival site; reuse terms not granted. Replaced a weaker photo 2026-12-29.",
   },
   "feq-2027": {
     tile: "festival-art/tiles/feq-2027.webp", card: "festival-art/feq-2027.webp", width: 168, height: 168,
