@@ -3086,9 +3086,11 @@ function npBarcode(id) {
 // The festival's name, its year dropped. A Roman numeral (III Points) is set in
 // a serif, as the festival sets it: three sans capitals read as "lll".
 function NpName({ name }) {
-  return duoFestivalName(name).split(/\s+/).filter(Boolean).map((w, i) => (
-    <React.Fragment key={i}>{i ? " " : ""}<span className={/^[IVX]{2,}$/.test(w) ? "np-roman" : undefined}>{w}</span></React.Fragment>
-  ));
+  // Only the numeral gets its own element, so the fit sizes the rest as one line of type.
+  return duoFestivalName(name).split(/\s+/).filter(Boolean).map((w, i) => {
+    const lead = i ? " " : "";
+    return /^[IVX]{2,}$/.test(w) ? <React.Fragment key={i}>{lead}<span className="np-roman">{w}</span></React.Fragment> : lead + w;
+  });
 }
 // The festival's name, when and where, its place as a block print, then the ink
 // band: the days to go before it, "That's a wrap" after.

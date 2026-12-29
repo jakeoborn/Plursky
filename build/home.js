@@ -4785,11 +4785,14 @@ function npBarcode(id) {
 function NpName({
   name
 }) {
-  return duoFestivalName(name).split(/\s+/).filter(Boolean).map((w, i) => React.createElement(React.Fragment, {
-    key: i
-  }, i ? " " : "", React.createElement("span", {
-    className: /^[IVX]{2,}$/.test(w) ? "np-roman" : undefined
-  }, w)));
+  return duoFestivalName(name).split(/\s+/).filter(Boolean).map((w, i) => {
+    var lead = i ? " " : "";
+    return /^[IVX]{2,}$/.test(w) ? React.createElement(React.Fragment, {
+      key: i
+    }, lead, React.createElement("span", {
+      className: "np-roman"
+    }, w)) : lead + w;
+  });
 }
 function NpPoster({
   ended = false

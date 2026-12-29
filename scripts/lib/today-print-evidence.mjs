@@ -18,7 +18,7 @@
 
 export const PRINT_FONT_SAMPLES = [
   // selector, the face it must render with
-  ['.np-word > span:not(.np-roman), .np-strip-word > span:not(.np-roman)', 'Chivo'], // the Roman numeral is set in a serif by design
+  ['.np-word:not(:has(.np-roman)), .np-strip-word:not(:has(.np-roman))', 'Chivo'], // the Roman numeral is set in a serif by design
   ['.np-claim > span, .np-claim', 'Chivo'],
   ['.np-jt > span', 'Chivo'],
   ['.np-mono', 'Geologica'],
