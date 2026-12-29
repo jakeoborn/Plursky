@@ -600,23 +600,27 @@ function SpotifyFullLogo({ height = 21, title = "Spotify" }) {
 // Only the artist page asks for one: there it is shown whole, with Spotify's
 // logo linking to that artist (Spotify's policy wants both beside every photo,
 // and a 40 px face in a list has room for neither). Lists use our own reviewed
-// photos or initials. A connected listener searches with their own token;
-// everyone else asks Plursky's spotify-artist-image function, which searches
-// with the app's own key (supabase/functions/spotify-artist-image). Both keep
-// only an exact name match, and both store the URL under the 24 h Spotify rule.
+// photos or initials. An act whose Spotify artist is known is asked for by that
+// artist (knownSpotifyIds). Any other act goes by name: a connected listener
+// searches with their own token, everyone else asks Plursky's
+// spotify-artist-image function, which searches with the app's own key
+// (supabase/functions/spotify-artist-image). Both keep only an exact name match.
+// Every URL is stored under the 24 h Spotify rule.
 const SPOTIFY_PHOTO_PROXY_URL = "https://pzoijbqsbbwyuyjinjtj.functions.supabase.co/spotify-artist-image";
 // Off for the rest of the session once the function says it is not set up
 // (or is not deployed), and paused after a rate limit, so a full lineup does
 // not knock on a closed door a hundred times.
 let _photoProxyOff = false;
 let _photoProxyPausedUntil = 0;
-function _photoProxyUsable() {
-  // A browser test (navigator.webdriver) never reaches the live function, so
-  // no real photo lands in a test's page; a test that drives the function
-  // stubs it and opts in with window.__plurskyPhotoProxyInTests.
+// A browser test (navigator.webdriver) never reaches Spotify or the live
+// function, so no real photo lands in a test's page; a test that drives them
+// stubs them and opts in with window.__plurskyPhotoProxyInTests.
+function _photoLookupAllowed() {
   if (typeof navigator !== "undefined" && navigator.webdriver && !window.__plurskyPhotoProxyInTests) return false;
-  return !_photoProxyOff && Date.now() >= _photoProxyPausedUntil
-    && (typeof navigator === "undefined" || navigator.onLine !== false);
+  return typeof navigator === "undefined" || navigator.onLine !== false;
+}
+function _photoProxyUsable() {
+  return _photoLookupAllowed() && !_photoProxyOff && Date.now() >= _photoProxyPausedUntil;
 }
 function _spotifyNameKey(s) {
   return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "")
@@ -655,21 +659,58 @@ function _spotifyExactArtist(items, name) {
   const k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
-// The proxy's answer for one name: { url, spotifyId } or null. Stores the URL
-// (24 h) so every face of this act picks it up.
-function _fetchProxyPhoto(billed) {
-  const name = photoLookupName(billed);
-  if (nameLookupHeld(billed) || nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
-  return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
+// The act's exact Spotify artists, as Wikidata, MusicBrainz or a promoter names
+// them (data/artists/spotify-ids, from gen-spotify-id-slices.mjs; the public
+// artist pages use the same list). { ids, held }: `held` is an act known to
+// share a better-known act's name with nobody matched yet, so its name is
+// never looked up. No list (offline, not deployed) reads as an unknown act.
+const SPOTIFY_IDS_DIR = "data/artists/spotify-ids/";
+const _spotifyIdSlices = {};
+function knownSpotifyIds(billed) {
+  const K = window.PlurskyArtistKey;
+  const keys = K ? [...new Set([billed, photoLookupName(billed)].map(n => K.artistKey(n || "")).filter(Boolean))] : [];
+  const read = key => {
+    const f = /^[a-z]/.test(key) ? key[0] : "0";
+    if (!_spotifyIdSlices[f]) _spotifyIdSlices[f] = fetch(SPOTIFY_IDS_DIR + f + ".json").then(r => {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).catch(() => { delete _spotifyIdSlices[f]; return {}; });
+    return _spotifyIdSlices[f].then(d => (Object.prototype.hasOwnProperty.call(d, key) ? d[key] : null));
+  };
+  return Promise.all(keys.map(read)).then(found => {
+    const v = found.find(x => x != null);
+    return { ids: String(v || "").split(" ").filter(id => /^[A-Za-z0-9]{22}$/.test(id)), held: v === "" };
+  });
+}
+// The photo on that artist's own Spotify page, through Spotify's public oEmbed:
+// no key, no search, so a namesake cannot answer. The profiles in turn, until
+// one has a photo.
+function _fetchExactPhoto(ids) {
+  const id = ids[0];
+  if (!id || !_photoLookupAllowed()) return Promise.resolve(null);
+  return fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent("https://open.spotify.com/artist/" + id), { credentials: "omit" })
+    .then(r => (r.ok ? r.json() : null)).catch(() => null)
+    .then(d => (d && /^https:\/\/(?:i\.scdn\.co|image-cdn-[a-z]+\.spotifycdn\.com)\/image\/[a-z0-9]+$/i.test(d.thumbnail_url || "")
+      ? { url: d.thumbnail_url, spotifyId: id } : _fetchExactPhoto(ids.slice(1))));
+}
+// Plursky's photo function, by name. With known ids, only one of them counts.
+function _fetchPhotoByName(billed, ids) {
+  if (!_photoProxyUsable()) return Promise.resolve(null);
+  return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(photoLookupName(billed))).then(r => {
     if (r.status === 429) { _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60); return null; }
     if (r.status === 404 || r.status === 503) { _photoProxyOff = true; return null; }
     return r.ok ? r.json() : null;
-  }).then(d => {
-    if (!d || !d.url) return null;
-    // Filed under the printed billing, which is what every face reads.
-    putArtistImage(billed, d.url, "spotify", { spotifyId: d.spotifyId });
-    return { url: d.url, spotifyId: d.spotifyId || null };
-  }).catch(() => null);
+  }).then(d => (d && d.url && (!ids.length || ids.includes(d.spotifyId)) ? { url: d.url, spotifyId: d.spotifyId || null } : null)).catch(() => null);
+}
+// The photo for one billing with no Spotify account: { url, spotifyId } or
+// null. The exact artist first, the name only when that gives nothing. Stores
+// the URL (24 h) under the printed billing, which is what every face reads.
+function _fetchProxyPhoto(billed) {
+  if (nameLookupHeld(billed) || nameLookupHeld(photoLookupName(billed)) || !_photoLookupAllowed()) return Promise.resolve(null);
+  return knownSpotifyIds(billed)
+    .then(({ ids, held }) => (held ? null : _fetchExactPhoto(ids).then(hit => hit || _fetchPhotoByName(billed, ids))))
+    .then(hit => { if (hit) putArtistImage(billed, hit.url, "spotify", { spotifyId: hit.spotifyId }); return hit; })
+    .catch(() => null);
 }
 
 // ── Artist photo machine ─────────────────────────────────────────────────────
@@ -4536,7 +4577,7 @@ function plurskyHaptic(style = "LIGHT") {
 Object.assign(window, {
   ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, PlurskyLogo,
   photoLookupName, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistHeroPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
-  PhotoCreditLink, SpotifyFullLogo, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
+  PhotoCreditLink, SpotifyFullLogo, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, knownSpotifyIds, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,
   getAllAttended, getAttendedStore, getAttendedForNight, getAttendedCount, markAttended, unmarkAttended,

@@ -1519,14 +1519,24 @@ function _ArtistScreenBody({
         heroPhotoMachine.noLookup();
         return;
       }
-      fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`, {
+      var ask = path => fetch("https://api.spotify.com/v1/" + path, {
         headers: {
           Authorization: "Bearer " + token
         },
         signal: ctrl.signal
-      }).then(r => r.ok ? r.json() : null).then(d => {
-        var items = d?.artists?.items || [];
-        var match = (typeof _spotifyExactArtist === "function" ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName)) : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
+      }).then(r => r.ok ? r.json() : null);
+      var byId = ids => !ids.length ? Promise.resolve(null) : ask("artists/" + ids[0]).then(x => x?.images?.[0]?.url ? x : byId(ids.slice(1)));
+      knownSpotifyIds(lookupName).then(({
+        ids,
+        held
+      }) => {
+        if (held) return null;
+        if (ids.length) return byId(ids);
+        return ask(`search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`).then(d => {
+          var items = d?.artists?.items || [];
+          return _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName));
+        });
+      }).then(match => {
         var img = match?.images?.[0]?.url || null;
         heroPhotoMachine.report(img);
         if (img) putArtistImage(activeName, img, "spotify", {

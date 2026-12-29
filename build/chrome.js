@@ -698,9 +698,12 @@ function SpotifyFullLogo({
 var SPOTIFY_PHOTO_PROXY_URL = "https://pzoijbqsbbwyuyjinjtj.functions.supabase.co/spotify-artist-image";
 var _photoProxyOff = false;
 var _photoProxyPausedUntil = 0;
-function _photoProxyUsable() {
+function _photoLookupAllowed() {
   if (typeof navigator !== "undefined" && navigator.webdriver && !window.__plurskyPhotoProxyInTests) return false;
-  return !_photoProxyOff && Date.now() >= _photoProxyPausedUntil && (typeof navigator === "undefined" || navigator.onLine !== false);
+  return typeof navigator === "undefined" || navigator.onLine !== false;
+}
+function _photoProxyUsable() {
+  return _photoLookupAllowed() && !_photoProxyOff && Date.now() >= _photoProxyPausedUntil;
 }
 function _spotifyNameKey(s) {
   return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "");
@@ -734,10 +737,43 @@ function _spotifyExactArtist(items, name) {
   var k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
-function _fetchProxyPhoto(billed) {
-  var name = photoLookupName(billed);
-  if (nameLookupHeld(billed) || nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
-  return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
+var SPOTIFY_IDS_DIR = "data/artists/spotify-ids/";
+var _spotifyIdSlices = {};
+function knownSpotifyIds(billed) {
+  var K = window.PlurskyArtistKey;
+  var keys = K ? [...new Set([billed, photoLookupName(billed)].map(n => K.artistKey(n || "")).filter(Boolean))] : [];
+  var read = key => {
+    var f = /^[a-z]/.test(key) ? key[0] : "0";
+    if (!_spotifyIdSlices[f]) _spotifyIdSlices[f] = fetch(SPOTIFY_IDS_DIR + f + ".json").then(r => {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).catch(() => {
+      delete _spotifyIdSlices[f];
+      return {};
+    });
+    return _spotifyIdSlices[f].then(d => Object.prototype.hasOwnProperty.call(d, key) ? d[key] : null);
+  };
+  return Promise.all(keys.map(read)).then(found => {
+    var v = found.find(x => x != null);
+    return {
+      ids: String(v || "").split(" ").filter(id => /^[A-Za-z0-9]{22}$/.test(id)),
+      held: v === ""
+    };
+  });
+}
+function _fetchExactPhoto(ids) {
+  var id = ids[0];
+  if (!id || !_photoLookupAllowed()) return Promise.resolve(null);
+  return fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent("https://open.spotify.com/artist/" + id), {
+    credentials: "omit"
+  }).then(r => r.ok ? r.json() : null).catch(() => null).then(d => d && /^https:\/\/(?:i\.scdn\.co|image-cdn-[a-z]+\.spotifycdn\.com)\/image\/[a-z0-9]+$/i.test(d.thumbnail_url || "") ? {
+    url: d.thumbnail_url,
+    spotifyId: id
+  } : _fetchExactPhoto(ids.slice(1)));
+}
+function _fetchPhotoByName(billed, ids) {
+  if (!_photoProxyUsable()) return Promise.resolve(null);
+  return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(photoLookupName(billed))).then(r => {
     if (r.status === 429) {
       _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60);
       return null;
@@ -747,15 +783,21 @@ function _fetchProxyPhoto(billed) {
       return null;
     }
     return r.ok ? r.json() : null;
-  }).then(d => {
-    if (!d || !d.url) return null;
-    putArtistImage(billed, d.url, "spotify", {
-      spotifyId: d.spotifyId
+  }).then(d => d && d.url && (!ids.length || ids.includes(d.spotifyId)) ? {
+    url: d.url,
+    spotifyId: d.spotifyId || null
+  } : null).catch(() => null);
+}
+function _fetchProxyPhoto(billed) {
+  if (nameLookupHeld(billed) || nameLookupHeld(photoLookupName(billed)) || !_photoLookupAllowed()) return Promise.resolve(null);
+  return knownSpotifyIds(billed).then(({
+    ids,
+    held
+  }) => held ? null : _fetchExactPhoto(ids).then(hit => hit || _fetchPhotoByName(billed, ids))).then(hit => {
+    if (hit) putArtistImage(billed, hit.url, "spotify", {
+      spotifyId: hit.spotifyId
     });
-    return {
-      url: d.url,
-      spotifyId: d.spotifyId || null
-    };
+    return hit;
   }).catch(() => null);
 }
 var ARTIST_PHOTO_EVENTS = ["MOUNT", "PARAM_CHANGE", "CACHE_HIT", "CACHE_MISS", "FETCH_RESOLVE", "FETCH_MISS", "FETCH_REJECT", "CACHE_WRITTEN", "CACHE_EXPIRED", "RETRY", "ONLINE", "UNMOUNT"];
@@ -6321,6 +6363,7 @@ Object.assign(window, {
   SpotifyFullLogo,
   SPOTIFY_IMAGE_TTL_MS,
   _fetchProxyPhoto,
+  knownSpotifyIds,
   nameLookupHeld,
   _photoProxyUsable,
   _spotifyExactArtist,

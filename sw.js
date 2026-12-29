@@ -429,6 +429,8 @@ function isPassThrough(url) {
   return url.includes('plursky-pack=1')         ||
          url.includes('accounts.spotify.com') ||
          url.includes('api.spotify.com')       ||
+         // Spotify photos and their addresses live 24 h at most; a copy here has no expiry.
+         /^https:\/\/(open\.spotify\.com\/oembed|i\.scdn\.co\/|[a-z0-9-]+\.spotifycdn\.com\/)/.test(url) ||
          url.includes('api.music.apple.com')   ||
          url.includes('anthropic.com')          ||
          url.includes('/v1/messages')           ||
