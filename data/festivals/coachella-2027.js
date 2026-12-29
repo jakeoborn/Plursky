@@ -36,8 +36,13 @@
 //     or W2-only act, if one is ever announced, gets `weekend: "W1"|"W2"`.
 //   - id: "coa27-" + the source slug; the source _id is on each line.
 //
-// Counts: 155 unique billings · 310 day appearances (155 × 2 weekends) ·
-// Fri 54 / Sat 52 / Sun 48 / day pending 1. Two weekends never double the
+// CHANGED 2026-12-29 (lineup page and its feed re-read in Chrome, every BY DAY
+// tab pressed): Love Spells (Fri) is off the lineup and removed here. Anni Noya
+// is new: in the artist index, on the Friday Apr 9 tab and not on the Apr 16
+// tab, one dated feed row (Apr 9), so weekend one only. Still 155 names.
+// Counts: 155 unique billings · 309 day appearances (154 × 2 weekends, plus
+// Anni Noya once) · Fri 54 / Sat 52 / Sun 48 / day pending 1. Two weekends
+// never double the
 // billing count: the same act is ONE id on both weekends.
 //
 // ── DISCREPANCIES ──
@@ -45,7 +50,7 @@
 //     the artist index, the public A-Z, the public BY DAY or the poster.
 //     EXCLUDED: only an internal feed row supports it, and `-1` is not an
 //     identity. Re-check on the next capture. (The feed's Friday count of 55
-//     is these 54 plus NOYA.)
+//     was 54 of these plus NOYA.)
 //   Jakob Nowell and THE CASTLE — feed and public BY DAY say Sunday; the
 //     poster prints it on the last line of the FRIDAY block. Two official
 //     sources disagree, so `day: null` (the existing "Day TBA" state). Both
@@ -66,11 +71,14 @@
 
   const STAGES = [];
   const AMENITIES = [];
-  const mk = (id, name, day) => ({
+  // weekend: "W1" or "W2" only when the organizer lists the act on one of them.
+  const mk = (id, name, day, weekend) => ({
     id, name, genre: "—", country: "—",
     stage: null, day, start: "", end: "", tier: 2,
     img: "linear-gradient(135deg, #4E6234, #44A1A4)",
-    bio: "Playing Coachella 2027 on both weekends. " +
+    ...(weekend ? { weekend } : {}),
+    bio: (weekend ? `Playing Coachella 2027 on weekend ${weekend === "W1" ? "one" : "two"} only. `
+                  : "Playing Coachella 2027 on both weekends. ") +
          (day == null ? "Day, stage and set time are not published yet."
                       : "Stage and set time are not published yet."),
     provisional: true,
@@ -80,6 +88,7 @@
     // ── FRIDAY · Apr 9 & 16 — 54 billings ──
     mk("coa27-american-football", "American Football", 1),  // src 01M74MNQ74957XSMV91XV8QKDF
     mk("coa27-angine-de-poitrine", "Angine De Poitrine", 1),  // src 01M74MNQ741VKV0HA6F7KYT8C4
+    mk("coa27-anni-noya", "Anni Noya", 1, "W1"),  // src 01M7K81RGCWNTCWN0HVV033TC7
     mk("coa27-atarashii-gakko", "ATARASHII GAKKO!", 1),  // src 01M74MNQ768YPGDTH0XZD1HEAG
     mk("coa27-bea-miller", "Bea Miller", 1),  // src 01M74MNQ77M7WP6PFHRV4VFSJ0
     mk("coa27-bella-kay", "Bella Kay", 1),  // src 01M74MNQ78N7NTRR1TEZRPY70C
@@ -106,7 +115,6 @@
     mk("coa27-las-petunias", "Las Petunias", 1),  // src 01M74MNQ7N4KMV3JZDVPT1A8SH
     mk("coa27-leenalchi", "LEENALCHI", 1),  // src 01M74MNQ7P4P0Z2AX4HHCTV2WT
     mk("coa27-leon-thomas", "Leon Thomas", 1),  // src 01M74MNQ7P3GV00GPQE0RCNZ6D
-    mk("coa27-love-spells", "Love Spells", 1),  // src 01M74MNQ7PSKFFNS72QJDGN4WW
     mk("coa27-madonna", "Madonna", 1),  // src 01M74MNQ7Q2RA6TQEG7R4YHDKC
     mk("coa27-mary-in-the-junkyard", "mary in the junkyard", 1),  // src 01M74MNQ7QY15W6WC1Q9EXYKKT
     mk("coa27-mike-d-5d", "Mike D 5D", 1),  // src 01M74MNQ7R1N0MX3JJWT721WH8
@@ -241,7 +249,7 @@
   const PDT = 7;  // hours behind UTC in April 2027
   const CONFIG = {
     id: "coachella-2027",
-    lineupSource: { url: "https://www.coachella.com/lineup", observedAt: "2026-11-13", official: true },
+    lineupSource: { url: "https://www.coachella.com/lineup", observedAt: "2026-12-29", official: true },
     officialEvent: { website: "https://www.coachella.com/", tickets: "https://www.coachella.com/passes", observedAt: "2026-11-22" },
     // The festival's OWN maps page (2026 venue map + directions, parking,
     // camping). Link the page; never hotlink or re-host the images. There is
