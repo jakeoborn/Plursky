@@ -1,27 +1,61 @@
 {
   "id": "untold-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "gazetadecluj.ro",
-    "url": "https://gazetadecluj.ro/programul-pe-zile-untold-ia-ti-acum-biletul-de-o-zi-la-cel-mai-bun-festival-din-europa/",
-    "title": "Programul pe zile UNTOLD! Ia-ți acum biletul de o zi la cel mai bun festival din Europa",
-    "publisher": "Gazeta de Cluj",
-    "published": "2016-05-12",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "f428272e703cd42fa701f490415cb765fec13113da4744cbf15c1535afa13118",
-    "bytes": 2528
+    "kind": "schedule_graphic",
+    "site": "gherlainfo.ro",
+    "url": "https://gherlainfo.ro/untold-2016-programul-pe-zile-hodor-din-game-of-thrones-urca-pe-scena/",
+    "title": "Untold 2016 - programul pe zile! Hodor din Game Of Thrones urcă pe scenă",
+    "publisher": "Gherla Info",
+    "published": "2016-07-20",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "fe87741ef389611a74805377efdae683a530ebfb22637924eff9fd056acff0ca",
+    "bytes": 6605,
+    "images": [
+      {
+        "url": "https://www.gherlainfo.ro/wp-content/uploads/2016/07/untold2016program1.jpg",
+        "width": 660,
+        "height": 643
+      },
+      {
+        "url": "https://www.gherlainfo.ro/wp-content/uploads/2016/07/untold2016program2.jpg",
+        "width": 660,
+        "height": 630
+      },
+      {
+        "url": "https://www.gherlainfo.ro/wp-content/uploads/2016/07/untold2016program3.jpg",
+        "width": 660,
+        "height": 635
+      },
+      {
+        "url": "https://www.gherlainfo.ro/wp-content/uploads/2016/07/untold2016program4.jpg",
+        "width": 660,
+        "height": 633
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:28:20Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:36:34Z",
+        "zoom": 2.6
+      }
+    ],
+    "read2Sha256": "2780cd5b640c553e0e84e9b33c0c69a438e0293433a6ed30ae816a3cf1716c5b"
   },
   "printed": {
     "days": {
-      "1": "JOI, 4 AUGUST",
-      "2": "VINERI, 5 AUGUST",
-      "3": "SÂMBĂTĂ, 6 AUGUST",
-      "4": "DUMINICĂ, 7 AUGUST"
-    }
+      "1": "Thursday",
+      "2": "Friday",
+      "3": "Saturday",
+      "4": "Sunday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,11 +66,18 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Untold_Festival&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-18T15:42:04Z rev 1386441408"
   },
-  "note": "The headliners and early names per day as the organisers announced them on 12 May 2016; the article says about 150 acts would play, so stages, smaller acts and later changes are not shown.",
   "verified": {
-    "billings": 28,
-    "inSourceText": true
+    "billings": 183,
+    "inSourceText": true,
+    "sets": 184
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ursus Untold Arena",
+    "Galaxy",
+    "Alchemy",
+    "Daydreaming",
+    "Forest",
+    "Stormkeep"
+  ],
   "dropped": []
 }

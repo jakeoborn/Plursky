@@ -43,7 +43,7 @@
     "year": 2012,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-12-29",
@@ -183,8 +183,7 @@
     "year": 2019,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-12-27",

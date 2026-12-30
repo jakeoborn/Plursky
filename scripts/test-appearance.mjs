@@ -52,7 +52,7 @@ const RECAP_PLAIN = { plursky_attended_v1: RECAP_DATA.plursky_attended_v1 };
 const ARTIST_LFM = { lfm_charlotte_de_witte_v2: JSON.stringify({ fetchedAt: Date.parse(AT), data: {
   listeners: 412345, playcount: 9876543, tags: ['techno', 'belgian', 'electronic'], bio: '', similar: [], topTrackNames: [], url: null } }) };
 const SCREENS = [
-  ['home',     'tab=home',            {},                                   '#root > *', null, { h1: 'EDC Las Vegas', tab: 'Today' }],
+  ['home',     'tab=home',            {},                                   '#root > *', null, { h1: 'EDC Las Vegas', tab: 'Home' }],
   ['lineup',   'tab=lineup',          { plursky_lineup_view: 'list' },      '[data-lineup-scroll]', null, { h1: 'Lineup', tab: 'Lineup' }],
   // The list again in a wider face than this Mac's, as CI's runner has: it
   // puts names on the fit borderline, where a re-measure during the mode
@@ -61,7 +61,7 @@ const SCREENS = [
   // 11px on a Dark load and 14px on a Light one (an inline `font:` shorthand
   // with a var() could not be resized, and the fit's attempts stuck), and a
   // mode switch kept whichever it had.
-  ['home-wide', 'tab=home',           {},                                   '#root > *', 'Verdana', { h1: 'EDC Las Vegas', tab: 'Today' }],
+  ['home-wide', 'tab=home',           {},                                   '#root > *', 'Verdana', { h1: 'EDC Las Vegas', tab: 'Home' }],
   ['lineup-wide', 'tab=lineup',       { plursky_lineup_view: 'list' },      '[data-lineup-scroll]', 'Verdana', { h1: 'Lineup', tab: 'Lineup' }],
   ['grid',     'tab=lineup',          { plursky_lineup_view: 'grid' },      '[data-grid-scroll]', null, { h1: 'Lineup', tab: 'Lineup' }],
   ['map',      'tab=map',             {},                                   '#root > *', null, { tab: 'Map' }],
@@ -76,7 +76,8 @@ const SCREENS = [
   ['recap-plain', 'tab=home',         RECAP_PLAIN,                          '#root > *', null, { h1: 'Recap', text: 'SETS CAUGHT' }, { tab: 'recap' }],
   ['past',     'tab=past',            {},                                   '#root > *', null, { h1: 'Past festivals' }],
   ['spotify',  'tab=spotify',         {},                                   '#root > *', null, { h1: 'Music' }],
-  ['landing',  null,                  {},                                   '#root > *', null, { h1: 'Plursky' }],
+  ['landing',  null,                  {},                                   '#root > *', null, { h1: 'Plursky', tab: 'Home' }],
+  ['find',     'tab=find',            {},                                   '#root > *', null, { h1: 'Find a festival', tab: 'Home' }],
 ].filter(([k]) => !ONLY.length || ONLY.includes(k));
 
 const PORT = await reservePort();
@@ -708,12 +709,12 @@ try {
     }
     await ctx.close();
   }
-  // General Home's search placeholder at 200% text: whole inside the field at
+  // Find a festival's search placeholder at 200% text: whole inside the field at
   // the smallest phone (and at 280, margin for the runner's wider fonts, in a
   // wide face too), and unchanged at 393, where it always fit. 200% = every
   // resolved font size doubled, as test-memories-a11y does it.
   for (const font of [null, 'Verdana']) for (const [width, big] of [[320, true], [280, true], [393, true], [393, false], [320, false]]) {
-    const { ctx, page } = await open({ query: null, width, font });
+    const { ctx, page } = await open({ query: 'tab=find', width, font });
     if (big) {
       await page.evaluate(() => {
         const els = [...document.body.querySelectorAll('*')]; const sz = els.map(e => parseFloat(getComputedStyle(e).fontSize));

@@ -5,7 +5,7 @@
  "year": 2015,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,162 +18,23 @@
    "label": "Thursday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "decadence-colorado-2015:city-hall",
+   "name": "City Hall"
+  },
+  {
+   "id": "decadence-colorado-2015:spaceport",
+   "name": "Spaceport"
+  }
+ ],
  "artists": [
-  {
-   "id": "decadence-colorado-2015:uz",
-   "name": "UZ",
-   "key": "uz",
-   "performers": [
-    "uz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:salva",
-   "name": "Salva",
-   "key": "salva",
-   "performers": [
-    "salva"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:jacklndn",
-   "name": "jackLNDN",
-   "key": "jacklndn",
-   "performers": [
-    "jacklndn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:dabin",
-   "name": "Dabin",
-   "key": "dabin",
-   "performers": [
-    "dabin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:what-so-not",
-   "name": "What So Not",
-   "key": "what-so-not",
-   "performers": [
-    "what-so-not"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:tommy-trash",
-   "name": "Tommy Trash",
-   "key": "tommy-trash",
-   "performers": [
-    "tommy-trash"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:galantis",
-   "name": "Galantis",
-   "key": "galantis",
-   "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:the-floozies",
-   "name": "The Floozies",
-   "key": "the-floozies",
-   "performers": [
-    "the-floozies"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:figure",
-   "name": "Figure",
-   "key": "figure",
-   "performers": [
-    "figure"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
   {
    "id": "decadence-colorado-2015:gramatik",
    "name": "Gramatik",
    "key": "gramatik",
    "performers": [
     "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2015:jack-u",
-   "name": "Jack Ü",
-   "key": "jack-u",
-   "performers": [
-    "jack-u"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -182,115 +43,94 @@
    "key": "bassnectar",
    "performers": [
     "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2015:son-of-kick",
-   "name": "Son of Kick",
-   "key": "son-of-kick",
+   "id": "decadence-colorado-2015:the-floozies",
+   "name": "The Floozies",
+   "key": "the-floozies",
    "performers": [
-    "son-of-kick"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-floozies"
    ]
   },
   {
-   "id": "decadence-colorado-2015:matthew-koma",
-   "name": "Matthew Koma",
-   "key": "matthew-koma",
+   "id": "decadence-colorado-2015:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
    "performers": [
-    "matthew-koma"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "what-so-not"
    ]
   },
   {
-   "id": "decadence-colorado-2015:jai-wolf",
-   "name": "Jai Wolf",
-   "key": "jai-wolf",
+   "id": "decadence-colorado-2015:salva",
+   "name": "Salva",
+   "key": "salva",
    "performers": [
-    "jai-wolf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "salva"
    ]
   },
   {
-   "id": "decadence-colorado-2015:gareth-emery",
-   "name": "Gareth Emery",
-   "key": "gareth-emery",
+   "id": "decadence-colorado-2015:jacklndn",
+   "name": "jackLNDN",
+   "key": "jacklndn",
    "performers": [
-    "gareth-emery"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jacklndn"
    ]
   },
   {
-   "id": "decadence-colorado-2015:black-tiger-sex-machine",
-   "name": "Black Tiger Sex Machine",
-   "key": "black-tiger-sex-machine",
+   "id": "decadence-colorado-2015:dabin",
+   "name": "Dabin",
+   "key": "dabin",
    "performers": [
-    "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dabin"
    ]
   },
   {
-   "id": "decadence-colorado-2015:odesza",
-   "name": "ODESZA",
-   "key": "odesza",
+   "id": "decadence-colorado-2015:tommy-trash",
+   "name": "Tommy Trash",
+   "key": "tommy-trash",
    "performers": [
-    "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tommy-trash"
    ]
   },
   {
-   "id": "decadence-colorado-2015:big-gigantic",
-   "name": "Big Gigantic",
-   "key": "big-gigantic",
+   "id": "decadence-colorado-2015:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
    "performers": [
-    "big-gigantic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hot-since-82"
    ]
   },
   {
-   "id": "decadence-colorado-2015:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
+   "id": "decadence-colorado-2015:galantis",
+   "name": "Galantis",
+   "key": "galantis",
    "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "galantis"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:jack-u",
+   "name": "Jack Ü",
+   "key": "jack-u",
+   "performers": [
+    "jack-u"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:figure",
+   "name": "Figure",
+   "key": "figure",
+   "performers": [
+    "figure"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:uz",
+   "name": "UZ",
+   "key": "uz",
+   "performers": [
+    "uz"
    ]
   },
   {
@@ -299,11 +139,6 @@
    "key": "excision",
    "performers": [
     "excision"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -312,36 +147,330 @@
    "key": "deadmau5",
    "performers": [
     "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:bass-physics",
+   "name": "Bass Physics",
+   "key": "bass-physics",
+   "performers": [
+    "bass-physics"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:son-of-kick",
+   "name": "Son of Kick",
+   "key": "son-of-kick",
+   "performers": [
+    "son-of-kick"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:big-gigantic",
+   "name": "Big Gigantic",
+   "key": "big-gigantic",
+   "performers": [
+    "big-gigantic"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:matthew-koma",
+   "name": "Matthew Koma",
+   "key": "matthew-koma",
+   "performers": [
+    "matthew-koma"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2015:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2015:d1:city-hall:0120:gramatik",
+   "artistId": "decadence-colorado-2015:gramatik",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "01:20",
+   "end": "02:20"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:city-hall:2340:bassnectar",
+   "artistId": "decadence-colorado-2015:bassnectar",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "23:40",
+   "end": "01:10"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:city-hall:2230:the-floozies",
+   "artistId": "decadence-colorado-2015:the-floozies",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:city-hall:2130:what-so-not",
+   "artistId": "decadence-colorado-2015:what-so-not",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:city-hall:2030:salva",
+   "artistId": "decadence-colorado-2015:salva",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:city-hall:1945:jacklndn",
+   "artistId": "decadence-colorado-2015:jacklndn",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:city-hall:1900:dabin",
+   "artistId": "decadence-colorado-2015:dabin",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:spaceport:0115:tommy-trash",
+   "artistId": "decadence-colorado-2015:tommy-trash",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:spaceport:0015:hot-since-82",
+   "artistId": "decadence-colorado-2015:hot-since-82",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "00:15",
+   "end": "01:15"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:spaceport:2300:galantis",
+   "artistId": "decadence-colorado-2015:galantis",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:spaceport:2115:jack-u",
+   "artistId": "decadence-colorado-2015:jack-u",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:spaceport:2000:figure",
+   "artistId": "decadence-colorado-2015:figure",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2015:d1:spaceport:1900:uz",
+   "artistId": "decadence-colorado-2015:uz",
+   "day": 1,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:city-hall:0130:excision",
+   "artistId": "decadence-colorado-2015:excision",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:city-hall:0000:deadmau5",
+   "artistId": "decadence-colorado-2015:deadmau5",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:city-hall:2200:odesza",
+   "artistId": "decadence-colorado-2015:odesza",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:city-hall:2050:illenium",
+   "artistId": "decadence-colorado-2015:illenium",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "20:50",
+   "end": "21:45"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:city-hall:1950:bass-physics",
+   "artistId": "decadence-colorado-2015:bass-physics",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "19:50",
+   "end": "20:40"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:city-hall:1900:son-of-kick",
+   "artistId": "decadence-colorado-2015:son-of-kick",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:city-hall",
+   "start": "19:00",
+   "end": "19:50"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:spaceport:0100:hardwell",
+   "artistId": "decadence-colorado-2015:hardwell",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "01:00",
+   "end": "02:15"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:spaceport:2320:big-gigantic",
+   "artistId": "decadence-colorado-2015:big-gigantic",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "23:20",
+   "end": "00:40"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:spaceport:2200:gareth-emery",
+   "artistId": "decadence-colorado-2015:gareth-emery",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:spaceport:2100:matthew-koma",
+   "artistId": "decadence-colorado-2015:matthew-koma",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:spaceport:2000:black-tiger-sex-machine",
+   "artistId": "decadence-colorado-2015:black-tiger-sex-machine",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2015:d2:spaceport:1900:jai-wolf",
+   "artistId": "decadence-colorado-2015:jai-wolf",
+   "day": 2,
+   "stageId": "decadence-colorado-2015:spaceport",
+   "start": "19:00",
+   "end": "20:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/decadence-nye-2015",
-   "title": "Decadence NYE 2015",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "schedule_graphic",
+   "site": "thissongslaps.com",
+   "url": "https://www.thissongslaps.com/2015/12/6-acts-wont-want-miss-decadence-set-times/",
+   "title": "6 Acts You Wont Want To Miss At Decadence + Set Times",
+   "publisher": "This Song Slaps",
+   "published": "2015-12-29",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
    "scope": "full",
-   "sha256": "3eb98efff350aeb70b3f25425ff657e2604d210460f8596b5b1636e9ee9a9ca6",
-   "bytes": 549
+   "sha256": "f859981ee630f4dac394d344c33966a9da01e3eed5b86f71fee60f21238a3edd",
+   "bytes": 915,
+   "image": {
+    "url": "https://www.thissongslaps.com/wp-content/uploads/2015/12/set-times-deca.jpg",
+    "width": 960,
+    "height": 960
+   },
+   "reads": [
+    {
+     "at": "2026-12-29T21:21:35Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:32:53Z",
+     "zoom": 2
+    }
+   ],
+   "read2Sha256": "12a365e1235397ffb9079a986a1058e6e4d40f5f204f9677a722a3b1b0a54924",
+   "heldOut": "The silent disco garden, where two acts played at a time, and one unnamed Thursday slot are not listed."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/decadence-nye-2015",
-    "fetchedAt": "2026-12-02",
-    "sha256": "3eb98efff350aeb70b3f25425ff657e2604d210460f8596b5b1636e9ee9a9ca6"
+    "page": "schedule",
+    "url": "https://www.thissongslaps.com/2015/12/6-acts-wont-want-miss-decadence-set-times/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "f859981ee630f4dac394d344c33966a9da01e3eed5b86f71fee60f21238a3edd"
    }
   ]
  }

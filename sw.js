@@ -95,8 +95,6 @@ const LOCAL = [
   `./data/festival-gallery.js?v=${APP_VER}`,
   // Each festival's own safety page (Me tab, Safety & care).
   `./data/festival-safety.js?v=${APP_VER}`,
-  // General Home's dotted world (scripts/gen-world-dots.mjs).
-  `./data/world-dots.js?v=${APP_VER}`,
   // Public plan-share payload contract (#74): the in-app link builds through it.
   `./data/plan-share-contract.js?v=${APP_VER}`,
   // Ground plates (mapImage targets). Not every festival module has one: ARC,
@@ -205,13 +203,11 @@ const LOCAL = [
   './artist-photos/underworld.webp',
   './artist-photos/you-uk-yuk1mat-u.webp',
   './artist-photos/zedd.webp',
-  // Block prints (chrome.jsx FESTIVAL_PRINTS), made for Plursky: festival-prints/README.md.
-  './festival-prints/bay.webp',
-  './festival-prints/crowd.webp',
-  './festival-prints/desert.webp',
-  './festival-prints/fairpark.webp',
-  './festival-prints/fairpark-wide.webp',
-  './festival-prints/speedway.webp',
+  // Block prints (chrome.jsx FESTIVAL_PRINTS), made for Plursky: festival-prints/README.md. The rest are
+  // kept as they are first shown, so a first visit does not download all of them.
+  './festival-prints/decadence-arizona.webp',
+  './festival-prints/decadence-colorado.webp',
+  './festival-prints/lights-all-night.webp',
   './festival-art/acl-2026.webp',
   './festival-art/arc-2026.webp',
   './festival-art/awakenings-2027.webp',
@@ -225,6 +221,7 @@ const LOCAL = [
   './festival-art/crssd-fall-2026.webp',
   './festival-art/das-energi-2027.webp',
   './festival-art/decadence-arizona-2026.webp',
+  './festival-art/decadence-colorado-2026.webp',
   './festival-art/defqon1-2027.webp',
   './festival-art/dreamstate-socal-2026.webp',
   './festival-art/dwp-2026.webp',
@@ -240,6 +237,7 @@ const LOCAL = [
   './festival-art/governors-ball-2026.webp',
   './festival-art/hard-summer-2026.webp',
   './festival-art/iii-points-2026.webp',
+  './festival-art/jackpot-2026.webp',
   './festival-art/kappa-futurfestival-2027.webp',
   './festival-art/lights-all-night-2026.webp',
   './festival-art/lollapalooza-2026.webp',
@@ -261,7 +259,6 @@ const LOCAL = [
   './festival-art/ultra-europe-2027.webp',
   './festival-art/ultra-miami-2026.webp',
   './festival-art/ultra-miami-2027.webp',
-  './festival-art/outside-lands-2027.webp',
   './festival-art/feq-2027.webp',
   './festival-art/mysteryland-2027.webp',
   './festival-art/untold-2027.webp',
@@ -292,6 +289,8 @@ const LOCAL = [
   './festival-art/wobbleland-2027.webp',
   './festival-art/tomorrowland-winter-2027.webp',
   './festival-art/tiles/acl-2026.webp',
+  './festival-art/tiles/jackpot-2026.webp',
+  './festival-art/tiles/edc-thailand-2027.webp',
   './festival-art/tiles/arc-2026.webp',
   './festival-art/tiles/awakenings-2027.webp',
   './festival-art/tiles/bass-coast-2027.webp',
@@ -391,6 +390,7 @@ const LOCAL = [
   `./build/historical.js?v=${APP_VER}`,
   `./build/artists.js?v=${APP_VER}`,
   `./build/landing.js?v=${APP_VER}`,
+  `./build/home-hub.js?v=${APP_VER}`,
   `./build/poster.js?v=${APP_VER}`,
   `./build/spotify.js?v=${APP_VER}`,
   `./build/app.js?v=${APP_VER}`,

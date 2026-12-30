@@ -4,9 +4,8 @@
  "name": "Groove Cruise Miami 2015",
  "year": 2015,
  "timezone": "America/New_York",
- "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "rolloverHour": 11,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -27,77 +26,46 @@
    "day": 4,
    "date": "2015-01-31",
    "label": "Saturday"
-  },
-  {
-   "day": 5,
-   "date": "2015-02-01",
-   "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "groove-cruise-2015:main-pool",
+   "name": "Main Pool"
+  },
+  {
+   "id": "groove-cruise-2015:theatre",
+   "name": "Theatre"
+  },
+  {
+   "id": "groove-cruise-2015:atrium",
+   "name": "Atrium"
+  },
+  {
+   "id": "groove-cruise-2015:casino",
+   "name": "Casino"
+  },
+  {
+   "id": "groove-cruise-2015:spinnaker",
+   "name": "Spinnaker"
+  },
+  {
+   "id": "groove-cruise-2015:great-stirrup-cay",
+   "name": "Great Stirrup Cay"
+  },
+  {
+   "id": "groove-cruise-2015:bliss",
+   "name": "Bliss"
+  }
+ ],
  "artists": [
   {
-   "id": "groove-cruise-2015:aly-and-fila",
-   "name": "Aly & Fila",
-   "key": "aly-and-fila",
+   "id": "groove-cruise-2015:doc-brown",
+   "name": "Doc Brown",
+   "key": "doc-brown",
    "performers": [
-    "aly-and-fila"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:anthony-attalla",
-   "name": "Anthony Attalla",
-   "key": "anthony-attalla",
-   "performers": [
-    "anthony-attalla"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:arty",
-   "name": "Arty",
-   "key": "arty",
-   "performers": [
-    "arty"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:atb",
-   "name": "ATB",
-   "key": "atb",
-   "performers": [
-    "atb"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:benjamin-boom",
-   "name": "Benjamin Boom",
-   "key": "benjamin-boom",
-   "performers": [
-    "benjamin-boom"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:boris",
-   "name": "Boris",
-   "key": "boris",
-   "performers": [
-    "boris"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:bynon",
-   "name": "Bynon",
-   "key": "bynon",
-   "performers": [
-    "bynon"
-   ],
-   "appearances": []
+    "doc-brown"
+   ]
   },
   {
    "id": "groove-cruise-2015:cato-k",
@@ -105,125 +73,7 @@
    "key": "cato-k",
    "performers": [
     "cato-k"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:chus-and-ceballos",
-   "name": "Chus & Ceballos",
-   "key": "chus-and-ceballos",
-   "performers": [
-    "chus-and-ceballos"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:cocodrills",
-   "name": "Cocodrills",
-   "key": "cocodrills",
-   "performers": [
-    "cocodrills"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:darude",
-   "name": "Darude",
-   "key": "darude",
-   "performers": [
-    "darude"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:dean-mason",
-   "name": "Dean Mason",
-   "key": "dean-mason",
-   "performers": [
-    "dean-mason"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:doc-brown",
-   "name": "Doc Brown",
-   "key": "doc-brown",
-   "performers": [
-    "doc-brown"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:dsk-chk",
-   "name": "DSK CHK",
-   "key": "dsk-chk",
-   "performers": [
-    "dsk-chk"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:erick-morillo",
-   "name": "Erick Morillo",
-   "key": "erick-morillo",
-   "performers": [
-    "erick-morillo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:feenixpawl",
-   "name": "Feenixpawl",
-   "key": "feenixpawl",
-   "performers": [
-    "feenixpawl"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:funkagenda",
-   "name": "Funkagenda",
-   "key": "funkagenda",
-   "performers": [
-    "funkagenda"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:george-acosta",
-   "name": "George Acosta",
-   "key": "george-acosta",
-   "performers": [
-    "george-acosta"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:ivano-bellini",
-   "name": "Ivano Bellini",
-   "key": "ivano-bellini",
-   "performers": [
-    "ivano-bellini"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:kalendr",
-   "name": "Kalendr",
-   "key": "kalendr",
-   "performers": [
-    "kalendr"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:louie-corrales",
-   "name": "Louie Corrales",
-   "key": "louie-corrales",
-   "performers": [
-    "louie-corrales"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "groove-cruise-2015:louis-dee-and-bam-bam-buddha",
@@ -231,35 +81,7 @@
    "key": "louis-dee-and-bam-bam-buddha",
    "performers": [
     "louis-dee-and-bam-bam-buddha"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:lujan",
-   "name": "Lujan",
-   "key": "lujan",
-   "performers": [
-    "lujan"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:michael-woods",
-   "name": "Michael Woods",
-   "key": "michael-woods",
-   "performers": [
-    "michael-woods"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:new-world-punx",
-   "name": "New World Punx",
-   "key": "new-world-punx",
-   "performers": [
-    "new-world-punx"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "groove-cruise-2015:oliver-heldens",
@@ -267,89 +89,15 @@
    "key": "oliver-heldens",
    "performers": [
     "oliver-heldens"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2015:patrick-m",
-   "name": "Patrick M",
-   "key": "patrick-m",
+   "id": "groove-cruise-2015:george-acosta",
+   "name": "George Acosta",
+   "key": "george-acosta",
    "performers": [
-    "patrick-m"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:prok-and-fitch",
-   "name": "Prok & Fitch",
-   "key": "prok-and-fitch",
-   "performers": [
-    "prok-and-fitch"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:roger-sanchez",
-   "name": "Roger Sanchez",
-   "key": "roger-sanchez",
-   "performers": [
-    "roger-sanchez"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:saeed-younan",
-   "name": "Saeed Younan",
-   "key": "saeed-younan",
-   "performers": [
-    "saeed-younan"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:scooter-and-lavelle",
-   "name": "Scooter & Lavelle",
-   "key": "scooter-and-lavelle",
-   "performers": [
-    "scooter-and-lavelle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:scotty-boy",
-   "name": "Scotty Boy",
-   "key": "scotty-boy",
-   "performers": [
-    "scotty-boy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:sharam",
-   "name": "Sharam",
-   "key": "sharam",
-   "performers": [
-    "sharam"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:sidney-samson",
-   "name": "Sidney Samson",
-   "key": "sidney-samson",
-   "performers": [
-    "sidney-samson"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2015:sydney-blu",
-   "name": "Sydney Blu",
-   "key": "sydney-blu",
-   "performers": [
-    "sydney-blu"
-   ],
-   "appearances": []
+    "george-acosta"
+   ]
   },
   {
    "id": "groove-cruise-2015:teenage-mutants",
@@ -357,17 +105,279 @@
    "key": "teenage-mutants",
    "performers": [
     "teenage-mutants"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2015:thomas-gold",
-   "name": "Thomas Gold",
-   "key": "thomas-gold",
+   "id": "groove-cruise-2015:sharam",
+   "name": "Sharam",
+   "key": "sharam",
    "performers": [
-    "thomas-gold"
-   ],
-   "appearances": []
+    "sharam"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:prok-and-fitch",
+   "name": "Prok & Fitch",
+   "key": "prok-and-fitch",
+   "performers": [
+    "prok-and-fitch"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:keith-christopher",
+   "name": "Keith Christopher",
+   "key": "keith-christopher",
+   "performers": [
+    "keith-christopher"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:dean-mason",
+   "name": "Dean Mason",
+   "key": "dean-mason",
+   "performers": [
+    "dean-mason"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:erick-morillo",
+   "name": "Erick Morillo",
+   "key": "erick-morillo",
+   "performers": [
+    "erick-morillo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:shannon-williams",
+   "name": "Shannon Williams",
+   "key": "shannon-williams",
+   "performers": [
+    "shannon-williams"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:louie-corrales",
+   "name": "Louie Corrales",
+   "key": "louie-corrales",
+   "performers": [
+    "louie-corrales"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:patrick-m",
+   "name": "Patrick M",
+   "key": "patrick-m",
+   "performers": [
+    "patrick-m"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:sydney-blu",
+   "name": "Sydney Blu",
+   "key": "sydney-blu",
+   "performers": [
+    "sydney-blu"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:ivano-bellini",
+   "name": "Ivano Bellini",
+   "key": "ivano-bellini",
+   "performers": [
+    "ivano-bellini"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:lujan",
+   "name": "Lujan",
+   "key": "lujan",
+   "performers": [
+    "lujan"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:lavelle-dupree",
+   "name": "Lavelle Dupree",
+   "key": "lavelle-dupree",
+   "performers": [
+    "lavelle-dupree"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:michael-woods",
+   "name": "Michael Woods",
+   "key": "michael-woods",
+   "performers": [
+    "michael-woods"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:dsk-chk",
+   "name": "DSK CHK",
+   "key": "dsk-chk",
+   "performers": [
+    "dsk-chk"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:bynon",
+   "name": "Bynon",
+   "key": "bynon",
+   "performers": [
+    "bynon"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:sidney-samson",
+   "name": "Sidney Samson",
+   "key": "sidney-samson",
+   "performers": [
+    "sidney-samson"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:scotty-boy",
+   "name": "Scotty Boy",
+   "key": "scotty-boy",
+   "performers": [
+    "scotty-boy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:mix-masterson",
+   "name": "Mix Masterson",
+   "key": "mix-masterson",
+   "performers": [
+    "mix-masterson"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:new-world-punx",
+   "name": "New World Punx",
+   "key": "new-world-punx",
+   "performers": [
+    "new-world-punx"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:darude",
+   "name": "Darude",
+   "key": "darude",
+   "performers": [
+    "darude"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:fyasko",
+   "name": "Fyasko",
+   "key": "fyasko",
+   "performers": [
+    "fyasko"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:ruben-prince",
+   "name": "Ruben Prince",
+   "key": "ruben-prince",
+   "performers": [
+    "ruben-prince"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:louis-dee",
+   "name": "Louis Dee",
+   "key": "louis-dee",
+   "performers": [
+    "louis-dee"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:funkagenda",
+   "name": "Funkagenda",
+   "key": "funkagenda",
+   "performers": [
+    "funkagenda"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:louis-corrales",
+   "name": "Louis Corrales",
+   "key": "louis-corrales",
+   "performers": [
+    "louis-corrales"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:saeed-younan",
+   "name": "Saeed Younan",
+   "key": "saeed-younan",
+   "performers": [
+    "saeed-younan"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:scooter",
+   "name": "Scooter",
+   "key": "scooter",
+   "performers": [
+    "scooter"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:feenixpawl",
+   "name": "Feenixpawl",
+   "key": "feenixpawl",
+   "performers": [
+    "feenixpawl"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:scooter-and-lavelle",
+   "name": "Scooter & Lavelle",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ]
   },
   {
    "id": "groove-cruise-2015:will-sparks",
@@ -375,33 +385,763 @@
    "key": "will-sparks",
    "performers": [
     "will-sparks"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:chus-and-ceballos",
+   "name": "Chus & Ceballos",
+   "key": "chus-and-ceballos",
+   "performers": [
+    "chus-and-ceballos"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:arty",
+   "name": "Arty",
+   "key": "arty",
+   "performers": [
+    "arty"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ]
+  },
+  {
+   "id": "groove-cruise-2015:bfm",
+   "name": "BFM",
+   "key": "bfm",
+   "performers": [
+    "bfm"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "groove-cruise-2015:d1:main-pool:1200:doc-brown",
+   "artistId": "groove-cruise-2015:doc-brown",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:main-pool:1400:cato-k",
+   "artistId": "groove-cruise-2015:cato-k",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:main-pool:1600:louis-dee-and-bam-bam-buddha",
+   "artistId": "groove-cruise-2015:louis-dee-and-bam-bam-buddha",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:main-pool:1800:oliver-heldens",
+   "artistId": "groove-cruise-2015:oliver-heldens",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:main-pool:2100:george-acosta",
+   "artistId": "groove-cruise-2015:george-acosta",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:main-pool:0300:teenage-mutants",
+   "artistId": "groove-cruise-2015:teenage-mutants",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:main-pool:0500:sharam",
+   "artistId": "groove-cruise-2015:sharam",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "05:00",
+   "end": "07:30"
+  },
+  {
+   "id": "groove-cruise-2015:d1:main-pool:0730:prok-and-fitch",
+   "artistId": "groove-cruise-2015:prok-and-fitch",
+   "day": 1,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "07:30",
+   "end": "10:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:theatre:2300:keith-christopher",
+   "artistId": "groove-cruise-2015:keith-christopher",
+   "day": 1,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:theatre:0000:dean-mason",
+   "artistId": "groove-cruise-2015:dean-mason",
+   "day": 1,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:theatre:0100:erick-morillo",
+   "artistId": "groove-cruise-2015:erick-morillo",
+   "day": 1,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "01:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:atrium:1200:shannon-williams",
+   "artistId": "groove-cruise-2015:shannon-williams",
+   "day": 1,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "12:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:atrium:2000:louie-corrales",
+   "artistId": "groove-cruise-2015:louie-corrales",
+   "day": 1,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:atrium:2100:patrick-m",
+   "artistId": "groove-cruise-2015:patrick-m",
+   "day": 1,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:atrium:2300:sydney-blu",
+   "artistId": "groove-cruise-2015:sydney-blu",
+   "day": 1,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:atrium:0100:ivano-bellini",
+   "artistId": "groove-cruise-2015:ivano-bellini",
+   "day": 1,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:casino:0000:shannon-williams",
+   "artistId": "groove-cruise-2015:shannon-williams",
+   "day": 1,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:casino:0200:lujan",
+   "artistId": "groove-cruise-2015:lujan",
+   "day": 1,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2015:d1:spinnaker:2000:lavelle-dupree",
+   "artistId": "groove-cruise-2015:lavelle-dupree",
+   "day": 1,
+   "stageId": "groove-cruise-2015:spinnaker",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:main-pool:1600:keith-christopher",
+   "artistId": "groove-cruise-2015:keith-christopher",
+   "day": 2,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:main-pool:1700:dean-mason",
+   "artistId": "groove-cruise-2015:dean-mason",
+   "day": 2,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:main-pool:1800:michael-woods",
+   "artistId": "groove-cruise-2015:michael-woods",
+   "day": 2,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:main-pool:2000:dsk-chk",
+   "artistId": "groove-cruise-2015:dsk-chk",
+   "day": 2,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:main-pool:0200:anthony-attalla",
+   "artistId": "groove-cruise-2015:anthony-attalla",
+   "day": 2,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "02:00",
+   "end": "07:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:theatre:2300:cato-k",
+   "artistId": "groove-cruise-2015:cato-k",
+   "day": 2,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2015:d2:theatre:0030:bynon",
+   "artistId": "groove-cruise-2015:bynon",
+   "day": 2,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:theatre:0200:sidney-samson",
+   "artistId": "groove-cruise-2015:sidney-samson",
+   "day": 2,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:theatre:0400:scotty-boy",
+   "artistId": "groove-cruise-2015:scotty-boy",
+   "day": 2,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:great-stirrup-cay:1100:mix-masterson",
+   "artistId": "groove-cruise-2015:mix-masterson",
+   "day": 2,
+   "stageId": "groove-cruise-2015:great-stirrup-cay",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:great-stirrup-cay:1200:george-acosta",
+   "artistId": "groove-cruise-2015:george-acosta",
+   "day": 2,
+   "stageId": "groove-cruise-2015:great-stirrup-cay",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:great-stirrup-cay:1300:new-world-punx",
+   "artistId": "groove-cruise-2015:new-world-punx",
+   "day": 2,
+   "stageId": "groove-cruise-2015:great-stirrup-cay",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:great-stirrup-cay:1500:darude",
+   "artistId": "groove-cruise-2015:darude",
+   "day": 2,
+   "stageId": "groove-cruise-2015:great-stirrup-cay",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:atrium:2000:lavelle-dupree",
+   "artistId": "groove-cruise-2015:lavelle-dupree",
+   "day": 2,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:atrium:2200:fyasko",
+   "artistId": "groove-cruise-2015:fyasko",
+   "day": 2,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:atrium:0000:doc-brown",
+   "artistId": "groove-cruise-2015:doc-brown",
+   "day": 2,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:casino:2000:keith-christopher",
+   "artistId": "groove-cruise-2015:keith-christopher",
+   "day": 2,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:casino:2200:mix-masterson",
+   "artistId": "groove-cruise-2015:mix-masterson",
+   "day": 2,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d2:casino:0000:ruben-prince",
+   "artistId": "groove-cruise-2015:ruben-prince",
+   "day": 2,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:main-pool:1100:lavelle-dupree",
+   "artistId": "groove-cruise-2015:lavelle-dupree",
+   "day": 3,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "11:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:main-pool:1300:louis-dee",
+   "artistId": "groove-cruise-2015:louis-dee",
+   "day": 3,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:main-pool:1500:roger-sanchez",
+   "artistId": "groove-cruise-2015:roger-sanchez",
+   "day": 3,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "15:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:main-pool:1800:funkagenda",
+   "artistId": "groove-cruise-2015:funkagenda",
+   "day": 3,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:main-pool:2100:louis-corrales",
+   "artistId": "groove-cruise-2015:louis-corrales",
+   "day": 3,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:main-pool:2300:saeed-younan",
+   "artistId": "groove-cruise-2015:saeed-younan",
+   "day": 3,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:main-pool:0100:boris",
+   "artistId": "groove-cruise-2015:boris",
+   "day": 3,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:theatre:2300:george-acosta",
+   "artistId": "groove-cruise-2015:george-acosta",
+   "day": 3,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:theatre:0000:aly-and-fila",
+   "artistId": "groove-cruise-2015:aly-and-fila",
+   "day": 3,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:theatre:0200:atb",
+   "artistId": "groove-cruise-2015:atb",
+   "day": 3,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:theatre:0400:darude",
+   "artistId": "groove-cruise-2015:darude",
+   "day": 3,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:bliss:1900:scooter",
+   "artistId": "groove-cruise-2015:scooter",
+   "day": 3,
+   "stageId": "groove-cruise-2015:bliss",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:bliss:2100:sidney-samson",
+   "artistId": "groove-cruise-2015:sidney-samson",
+   "day": 3,
+   "stageId": "groove-cruise-2015:bliss",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:bliss:2200:bynon",
+   "artistId": "groove-cruise-2015:bynon",
+   "day": 3,
+   "stageId": "groove-cruise-2015:bliss",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:atrium:1930:scotty-boy",
+   "artistId": "groove-cruise-2015:scotty-boy",
+   "day": 3,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:atrium:2100:dean-mason",
+   "artistId": "groove-cruise-2015:dean-mason",
+   "day": 3,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2015:d3:atrium:2230:feenixpawl",
+   "artistId": "groove-cruise-2015:feenixpawl",
+   "day": 3,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:atrium:0000:louis-dee-and-bam-bam-buddha",
+   "artistId": "groove-cruise-2015:louis-dee-and-bam-bam-buddha",
+   "day": 3,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:casino:2200:doc-brown",
+   "artistId": "groove-cruise-2015:doc-brown",
+   "day": 3,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:casino:0000:shannon-williams",
+   "artistId": "groove-cruise-2015:shannon-williams",
+   "day": 3,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d3:spinnaker:2000:louis-dee",
+   "artistId": "groove-cruise-2015:louis-dee",
+   "day": 3,
+   "stageId": "groove-cruise-2015:spinnaker",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:main-pool:1500:ruben-prince",
+   "artistId": "groove-cruise-2015:ruben-prince",
+   "day": 4,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:main-pool:1600:scooter-and-lavelle",
+   "artistId": "groove-cruise-2015:scooter-and-lavelle",
+   "day": 4,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:main-pool:1800:will-sparks",
+   "artistId": "groove-cruise-2015:will-sparks",
+   "day": 4,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:main-pool:2000:scotty-boy",
+   "artistId": "groove-cruise-2015:scotty-boy",
+   "day": 4,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:main-pool:0200:patrick-m",
+   "artistId": "groove-cruise-2015:patrick-m",
+   "day": 4,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:main-pool:0400:chus-and-ceballos",
+   "artistId": "groove-cruise-2015:chus-and-ceballos",
+   "day": 4,
+   "stageId": "groove-cruise-2015:main-pool",
+   "start": "04:00",
+   "end": "07:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:theatre:2300:lujan",
+   "artistId": "groove-cruise-2015:lujan",
+   "day": 4,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:theatre:0000:louis-dee",
+   "artistId": "groove-cruise-2015:louis-dee",
+   "day": 4,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:theatre:0100:arty",
+   "artistId": "groove-cruise-2015:arty",
+   "day": 4,
+   "stageId": "groove-cruise-2015:theatre",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:bliss:2000:lavelle-dupree",
+   "artistId": "groove-cruise-2015:lavelle-dupree",
+   "day": 4,
+   "stageId": "groove-cruise-2015:bliss",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:bliss:2100:sydney-blu",
+   "artistId": "groove-cruise-2015:sydney-blu",
+   "day": 4,
+   "stageId": "groove-cruise-2015:bliss",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:bliss:0000:funkagenda",
+   "artistId": "groove-cruise-2015:funkagenda",
+   "day": 4,
+   "stageId": "groove-cruise-2015:bliss",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:bliss:0100:cato-k",
+   "artistId": "groove-cruise-2015:cato-k",
+   "day": 4,
+   "stageId": "groove-cruise-2015:bliss",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:atrium:2000:cato-k",
+   "artistId": "groove-cruise-2015:cato-k",
+   "day": 4,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:atrium:2200:louis-corrales",
+   "artistId": "groove-cruise-2015:louis-corrales",
+   "day": 4,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:atrium:0000:saeed-younan",
+   "artistId": "groove-cruise-2015:saeed-younan",
+   "day": 4,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:atrium:0200:ivano-bellini",
+   "artistId": "groove-cruise-2015:ivano-bellini",
+   "day": 4,
+   "stageId": "groove-cruise-2015:atrium",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:casino:2000:mix-masterson",
+   "artistId": "groove-cruise-2015:mix-masterson",
+   "day": 4,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:casino:2200:ruben-prince",
+   "artistId": "groove-cruise-2015:ruben-prince",
+   "day": 4,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:casino:0000:keith-christopher",
+   "artistId": "groove-cruise-2015:keith-christopher",
+   "day": 4,
+   "stageId": "groove-cruise-2015:casino",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:great-stirrup-cay:1100:shannon-williams",
+   "artistId": "groove-cruise-2015:shannon-williams",
+   "day": 4,
+   "stageId": "groove-cruise-2015:great-stirrup-cay",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:great-stirrup-cay:1200:feenixpawl",
+   "artistId": "groove-cruise-2015:feenixpawl",
+   "day": 4,
+   "stageId": "groove-cruise-2015:great-stirrup-cay",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:great-stirrup-cay:1400:thomas-gold",
+   "artistId": "groove-cruise-2015:thomas-gold",
+   "day": 4,
+   "stageId": "groove-cruise-2015:great-stirrup-cay",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2015:d4:spinnaker:2000:bfm",
+   "artistId": "groove-cruise-2015:bfm",
+   "day": 4,
+   "stageId": "groove-cruise-2015:spinnaker",
+   "start": "20:00",
+   "end": "21:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
+   "kind": "schedule_graphic",
    "site": "groovecruisechris.com",
-   "url": "https://www.groovecruisechris.com/groove-cruise-miami-2015-lineup-40-artists-announced/",
-   "title": "Groove Cruise Miami 2015 Lineup - 40+ Artists Announced!",
+   "url": "https://www.groovecruisechris.com/set-times-released-gcmia-2015/",
+   "title": "Set Times Released for GCMIA 2015",
    "publisher": "Groove Cruise Chris",
-   "published": "2014-11-11",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "7c28430a058de0da0d09c68a5fed47505558995f54c22c73bd6ef6162fb524be",
-   "bytes": 1304
+   "published": "2015-01-26",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
+   "scope": "full",
+   "sha256": "12536ea92255a1da1284c10312750cd886a23671e6000ed823427daac8c65b47",
+   "bytes": 3006,
+   "images": [
+    {
+     "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/wednesday-set-times-groove-cruise-miami-2015.jpg",
+     "width": 1224,
+     "height": 792
+    },
+    {
+     "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/thursday-set-times-groove-cruise-miami-2015.jpg",
+     "width": 1224,
+     "height": 792
+    },
+    {
+     "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/friday-set-times-groove-cruise-miami-2015.jpg",
+     "width": 1224,
+     "height": 792
+    },
+    {
+     "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/saturday-set-times-groove-cruise-miami-2015.jpg",
+     "width": 1224,
+     "height": 792
+    }
+   ],
+   "reads": [
+    {
+     "at": "2026-12-29T21:24:15Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:33:52Z",
+     "zoom": 2
+    }
+   ],
+   "read2Sha256": "4f453c75d4f3421f622f239252fb59c74d19b317621de468048a536290e3488b",
+   "heldOut": "Two Main Pool sunrise sets run into the next day's music, so they are given here: Cocodrills, Friday 7 to 11 AM, and Carlo Lio B2B Nathan Barato, Saturday 4 to 11 AM. Benjamin Boom and Kalendr were billed, but no set time was found for them."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.groovecruisechris.com/groove-cruise-miami-2015-lineup-40-artists-announced/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "7c28430a058de0da0d09c68a5fed47505558995f54c22c73bd6ef6162fb524be"
+    "page": "schedule",
+    "url": "https://www.groovecruisechris.com/set-times-released-gcmia-2015/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "12536ea92255a1da1284c10312750cd886a23671e6000ed823427daac8c65b47"
    }
   ]
  }

@@ -5,8 +5,7 @@
  "year": 2013,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -14,61 +13,60 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "escape-halloween-2013:the-slaughter-house",
+   "name": "The Slaughter House"
+  },
+  {
+   "id": "escape-halloween-2013:ghoul-s-graveyard",
+   "name": "Ghoul's Graveyard"
+  },
+  {
+   "id": "escape-halloween-2013:the-chopping-block",
+   "name": "The Chopping Block"
+  },
+  {
+   "id": "escape-halloween-2013:cannibal-s-tea-party",
+   "name": "Cannibal's Tea Party"
+  },
+  {
+   "id": "escape-halloween-2013:wide-awake-art-car",
+   "name": "Wide Awake Art Car"
+  }
+ ],
  "artists": [
   {
-   "id": "escape-halloween-2013:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
+   "id": "escape-halloween-2013:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
    "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": []
+    "bassjackers"
+   ]
   },
   {
-   "id": "escape-halloween-2013:dubfire",
-   "name": "Dubfire",
-   "key": "dubfire",
+   "id": "escape-halloween-2013:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
    "performers": [
-    "dubfire"
-   ],
-   "appearances": []
+    "w-and-w"
+   ]
   },
   {
-   "id": "escape-halloween-2013:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
+   "id": "escape-halloween-2013:danny-avila",
+   "name": "Danny Avila",
+   "key": "danny-avila",
    "performers": [
-    "john-digweed"
-   ],
-   "appearances": []
+    "danny-avila"
+   ]
   },
   {
-   "id": "escape-halloween-2013:the-orb",
-   "name": "The Orb",
-   "key": "the-orb",
+   "id": "escape-halloween-2013:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
    "performers": [
-    "the-orb"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2013:guy-gerber",
-   "name": "Guy Gerber",
-   "key": "guy-gerber",
-   "performers": [
-    "guy-gerber"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2013:eats-everything",
-   "name": "Eats Everything",
-   "key": "eats-everything",
-   "performers": [
-    "eats-everything"
-   ],
-   "appearances": []
+    "cedric-gervais"
+   ]
   },
   {
    "id": "escape-halloween-2013:hardwell",
@@ -76,17 +74,55 @@
    "key": "hardwell",
    "performers": [
     "hardwell"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "escape-halloween-2013:madeon",
-   "name": "Madeon",
-   "key": "madeon",
+   "id": "escape-halloween-2013:umek",
+   "name": "Umek",
+   "key": "umek",
    "performers": [
-    "madeon"
-   ],
-   "appearances": []
+    "umek"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:the-orb",
+   "name": "The Orb",
+   "key": "the-orb",
+   "performers": [
+    "the-orb"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:trent-cantrelle",
+   "name": "Trent Cantrelle",
+   "key": "trent-cantrelle",
+   "performers": [
+    "trent-cantrelle"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:darin-epsilon",
+   "name": "Darin Epsilon",
+   "key": "darin-epsilon",
+   "performers": [
+    "darin-epsilon"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:isaac",
+   "name": "Isaac",
+   "key": "isaac",
+   "performers": [
+    "isaac"
+   ]
   },
   {
    "id": "escape-halloween-2013:mat-zo",
@@ -94,33 +130,626 @@
    "key": "mat-zo",
    "performers": [
     "mat-zo"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:deniz-koyu",
+   "name": "Deniz Koyu",
+   "key": "deniz-koyu",
+   "performers": [
+    "deniz-koyu"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:manufactured-superstars",
+   "name": "Manufactured Superstars",
+   "key": "manufactured-superstars",
+   "performers": [
+    "manufactured-superstars"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:rebecca-and-fiona",
+   "name": "Rebecca & Fiona",
+   "key": "rebecca-and-fiona",
+   "performers": [
+    "rebecca-and-fiona"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:emma-hewitt",
+   "name": "Emma Hewitt",
+   "key": "emma-hewitt",
+   "performers": [
+    "emma-hewitt"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:baggi-begovic",
+   "name": "Baggi Begovic",
+   "key": "baggi-begovic",
+   "performers": [
+    "baggi-begovic"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:adam-auburn",
+   "name": "Adam Auburn",
+   "key": "adam-auburn",
+   "performers": [
+    "adam-auburn"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:caspa",
+   "name": "Caspa",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:pendulum",
+   "name": "Pendulum",
+   "key": "pendulum",
+   "performers": [
+    "pendulum"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:delta-heavy",
+   "name": "Delta Heavy",
+   "key": "delta-heavy",
+   "performers": [
+    "delta-heavy"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:i-see-monstas",
+   "name": "I See MONSTAS",
+   "key": "i-see-monstas",
+   "performers": [
+    "i-see-monstas"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:ookay-b2b-kennedy-jones",
+   "name": "Ookay B2B Kennedy Jones",
+   "key": "ookay-b2b-kennedy-jones",
+   "performers": [
+    "ookay",
+    "kennedy-jones"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:optiv",
+   "name": "Optiv",
+   "key": "optiv",
+   "performers": [
+    "optiv"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:gaiser",
+   "name": "Gaiser",
+   "key": "gaiser",
+   "performers": [
+    "gaiser"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:guy-gerber",
+   "name": "Guy Gerber",
+   "key": "guy-gerber",
+   "performers": [
+    "guy-gerber"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:davi",
+   "name": "Davi",
+   "key": "davi",
+   "performers": [
+    "davi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:brainchild",
+   "name": "Brainchild",
+   "key": "brainchild",
+   "performers": [
+    "brainchild"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:emmy-j",
+   "name": "Emmy J",
+   "key": "emmy-j",
+   "performers": [
+    "emmy-j"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:sugarbeats",
+   "name": "Sugarbeats",
+   "key": "sugarbeats",
+   "performers": [
+    "sugarbeats"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:twofold",
+   "name": "Twofold",
+   "key": "twofold",
+   "performers": [
+    "twofold"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:subconxious",
+   "name": "Subconxious",
+   "key": "subconxious",
+   "performers": [
+    "subconxious"
+   ]
+  },
+  {
+   "id": "escape-halloween-2013:sweet-and-low",
+   "name": "Sweet & Low",
+   "key": "sweet-and-low",
+   "performers": [
+    "sweet-and-low"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:0100:bassjackers",
+   "artistId": "escape-halloween-2013:bassjackers",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:0000:w-and-w",
+   "artistId": "escape-halloween-2013:w-and-w",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:2300:danny-avila",
+   "artistId": "escape-halloween-2013:danny-avila",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:2150:cedric-gervais",
+   "artistId": "escape-halloween-2013:cedric-gervais",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "21:50",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:2050:hardwell",
+   "artistId": "escape-halloween-2013:hardwell",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:1950:umek",
+   "artistId": "escape-halloween-2013:umek",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:1850:john-digweed",
+   "artistId": "escape-halloween-2013:john-digweed",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:1750:the-orb",
+   "artistId": "escape-halloween-2013:the-orb",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "17:50",
+   "end": "18:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:1650:trent-cantrelle",
+   "artistId": "escape-halloween-2013:trent-cantrelle",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "16:50",
+   "end": "17:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-slaughter-house:1600:darin-epsilon",
+   "artistId": "escape-halloween-2013:darin-epsilon",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-slaughter-house",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:0100:isaac",
+   "artistId": "escape-halloween-2013:isaac",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:0000:mat-zo",
+   "artistId": "escape-halloween-2013:mat-zo",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:2300:madeon",
+   "artistId": "escape-halloween-2013:madeon",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:2200:steve-angello",
+   "artistId": "escape-halloween-2013:steve-angello",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:2050:deniz-koyu",
+   "artistId": "escape-halloween-2013:deniz-koyu",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "20:50",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:1950:manufactured-superstars",
+   "artistId": "escape-halloween-2013:manufactured-superstars",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:1850:rebecca-and-fiona",
+   "artistId": "escape-halloween-2013:rebecca-and-fiona",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:1820:emma-hewitt",
+   "artistId": "escape-halloween-2013:emma-hewitt",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "18:20",
+   "end": "18:50"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:1720:baggi-begovic",
+   "artistId": "escape-halloween-2013:baggi-begovic",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "escape-halloween-2013:d1:ghoul-s-graveyard:1600:adam-auburn",
+   "artistId": "escape-halloween-2013:adam-auburn",
+   "day": 1,
+   "stageId": "escape-halloween-2013:ghoul-s-graveyard",
+   "start": "16:00",
+   "end": "17:20"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:0100:caspa",
+   "artistId": "escape-halloween-2013:caspa",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:0000:carnage",
+   "artistId": "escape-halloween-2013:carnage",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:2300:pendulum",
+   "artistId": "escape-halloween-2013:pendulum",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:2200:noisia",
+   "artistId": "escape-halloween-2013:noisia",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:2100:delta-heavy",
+   "artistId": "escape-halloween-2013:delta-heavy",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:2000:i-see-monstas",
+   "artistId": "escape-halloween-2013:i-see-monstas",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:1900:brillz",
+   "artistId": "escape-halloween-2013:brillz",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:1800:ookay-b2b-kennedy-jones",
+   "artistId": "escape-halloween-2013:ookay-b2b-kennedy-jones",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:1700:ac-slater",
+   "artistId": "escape-halloween-2013:ac-slater",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:the-chopping-block:1600:optiv",
+   "artistId": "escape-halloween-2013:optiv",
+   "day": 1,
+   "stageId": "escape-halloween-2013:the-chopping-block",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:cannibal-s-tea-party:0000:dubfire",
+   "artistId": "escape-halloween-2013:dubfire",
+   "day": 1,
+   "stageId": "escape-halloween-2013:cannibal-s-tea-party",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:cannibal-s-tea-party:2200:richie-hawtin",
+   "artistId": "escape-halloween-2013:richie-hawtin",
+   "day": 1,
+   "stageId": "escape-halloween-2013:cannibal-s-tea-party",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:cannibal-s-tea-party:2100:gaiser",
+   "artistId": "escape-halloween-2013:gaiser",
+   "day": 1,
+   "stageId": "escape-halloween-2013:cannibal-s-tea-party",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:cannibal-s-tea-party:1900:guy-gerber",
+   "artistId": "escape-halloween-2013:guy-gerber",
+   "day": 1,
+   "stageId": "escape-halloween-2013:cannibal-s-tea-party",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:cannibal-s-tea-party:1700:eats-everything",
+   "artistId": "escape-halloween-2013:eats-everything",
+   "day": 1,
+   "stageId": "escape-halloween-2013:cannibal-s-tea-party",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:cannibal-s-tea-party:1600:davi",
+   "artistId": "escape-halloween-2013:davi",
+   "day": 1,
+   "stageId": "escape-halloween-2013:cannibal-s-tea-party",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:wide-awake-art-car:0000:brainchild",
+   "artistId": "escape-halloween-2013:brainchild",
+   "day": 1,
+   "stageId": "escape-halloween-2013:wide-awake-art-car",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:wide-awake-art-car:2230:emmy-j",
+   "artistId": "escape-halloween-2013:emmy-j",
+   "day": 1,
+   "stageId": "escape-halloween-2013:wide-awake-art-car",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:wide-awake-art-car:2100:sugarbeats",
+   "artistId": "escape-halloween-2013:sugarbeats",
+   "day": 1,
+   "stageId": "escape-halloween-2013:wide-awake-art-car",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "escape-halloween-2013:d1:wide-awake-art-car:1930:twofold",
+   "artistId": "escape-halloween-2013:twofold",
+   "day": 1,
+   "stageId": "escape-halloween-2013:wide-awake-art-car",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2013:d1:wide-awake-art-car:1800:subconxious",
+   "artistId": "escape-halloween-2013:subconxious",
+   "day": 1,
+   "stageId": "escape-halloween-2013:wide-awake-art-car",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "escape-halloween-2013:d1:wide-awake-art-car:1600:sweet-and-low",
+   "artistId": "escape-halloween-2013:sweet-and-low",
+   "day": 1,
+   "stageId": "escape-halloween-2013:wide-awake-art-car",
+   "start": "16:00",
+   "end": "18:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "icangiveyouhouse.com",
-   "url": "https://www.icangiveyouhouse.com/2013/10/10/escape-from-wonderland-finally-has-a-line-up/",
-   "title": "Escape from Wonderland FINALLY has a line-up",
-   "publisher": "I Can Give You House",
-   "published": "2013-10-10",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "034b4d6267fa9f289c8e02b49b5246024b478fe5331cc543e7f487acfad278cb",
-   "bytes": 1390
+   "kind": "schedule_graphic",
+   "site": "orangecountyedm.com",
+   "url": "https://orangecountyedm.com/2013/10/24/escape-from-wonderland-2013-set-times/",
+   "title": "Escape From Wonderland 2013 Set Times",
+   "publisher": "Orange County EDM",
+   "published": "2013-10-24",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
+   "scope": "full",
+   "sha256": "92b5914b0c2c0a5961c550f84ed58ba8b2a22c9ad71b1b43ee668898aa970f1b",
+   "bytes": 1900,
+   "image": {
+    "url": "https://orangecountyedm-com.b-cdn.net/wp-content/uploads/2013/10/1383939_761725267177191_1485415281_n.jpg",
+    "width": 640,
+    "height": 640
+   },
+   "reads": [
+    {
+     "at": "2026-12-29T21:57:17Z",
+     "zoom": 3
+    },
+    {
+     "at": "2026-12-29T21:59:23Z",
+     "zoom": 4
+    }
+   ],
+   "read2Sha256": "de25416cf6473f337a61e5c6e99217c1a73b732ede47896a9522c17129ee128c"
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.icangiveyouhouse.com/2013/10/10/escape-from-wonderland-finally-has-a-line-up/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "034b4d6267fa9f289c8e02b49b5246024b478fe5331cc543e7f487acfad278cb"
+    "page": "schedule",
+    "url": "https://orangecountyedm.com/2013/10/24/escape-from-wonderland-2013-set-times/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "92b5914b0c2c0a5961c550f84ed58ba8b2a22c9ad71b1b43ee668898aa970f1b"
    }
   ]
  }

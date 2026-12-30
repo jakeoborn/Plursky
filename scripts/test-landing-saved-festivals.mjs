@@ -44,7 +44,7 @@ ctx.addEventListener = noop; ctx.removeEventListener = noop; ctx.dispatchEvent =
 ctx.matchMedia = () => ({ matches: false, addEventListener: noop, addListener: noop });
 vm.createContext(ctx);
 vm.runInContext(MODS, ctx);
-for (const n of ["data", "photo-tag", "landing", "poster", "spotify"]) {
+for (const n of ["data", "photo-tag", "landing", "home-hub", "poster", "spotify"]) {
   vm.runInContext(readFileSync(join(ROOT, "build", `${n}.js`), "utf8"), ctx, { filename: `build/${n}.js` });
 }
 const S = vm.runInContext(
@@ -52,7 +52,7 @@ const S = vm.runInContext(
       toggleSavedFestival, runLandingMigration, landingShouldOpenGeneral,
       momentsForFestival, unattributedMoments, festivalMemoryCount,
       readFestivalView, writeFestivalView, _landingFestivalState,
-      _dedupeLibrary, _dedupeByMedia, _landingPrimary, landingCanEnter,
+      _dedupeLibrary, _dedupeByMedia, homeItems, homeDefaultPick, window, setRegistry(r) { FESTIVALS_REGISTRY = r; window.FESTIVALS_REGISTRY = r; }, landingCanEnter,
       _landingCountdownTarget, posterCountdownModel,
       _sortFestivalsForSwitcher, _festivalPhase,
       FESTIVALS_REGISTRY, FESTIVAL_CONFIG, _DATA_SETS,
@@ -367,47 +367,26 @@ if (gatedEntry) {
     "early access: Plus does NOT unlock a festival that simply is not open yet");
 }
 
-// ── 4e. The primary action obeys the same lock as the row ─────────────────
-// `primary` fell back to saved[0] with no eligibility check, so a festival
-// saved while it was open — or while the user had Plus — stayed the screen's
-// single most prominent button after it was gated, and entering it walked
-// past the lock its own browse row was drawing two inches below.
-if (typeof S._landingPrimary === "function") {
-  const mkEntry = (id, extra) => ({ available: false, previewOnly: false, config: {
-    id, name: id, location: "Somewhere", dates: "Jan 1",
-    startMs: Date.now() + 864e5, endMs: Date.now() + 1728e5 }, ...extra });
-  const gatedSaved  = mkEntry("saved-but-gated");
-  const previewSaved = mkEntry("saved-but-preview", { previewOnly: true });
-  const openOne      = mkEntry("open-one", { available: true });
-  // A gated festival that is LIVE right now. This is the fixture the
-  // "any live festival" fallback actually runs through, and without it that
-  // fallback can drop its availability check with every check still green.
-  const liveGated = { available: false, previewOnly: false, config: {
-    id: "live-but-gated", name: "Live But Gated", location: "Somewhere", dates: "Today",
-    startMs: Date.now() - 36e5, endMs: Date.now() + 36e5 } };
-  check(typeof S._festivalPhase === "function" && S._festivalPhase(liveGated, now2) === "live",
-    "primary fixture control: the gated fixture really is LIVE (otherwise the next check proves nothing)");
-  check(S._landingPrimary([liveGated], [], now2, false) === null,
-    "primary: a LIVE festival that is gated is never promoted to the primary action");
-  check(S._landingPrimary([liveGated, openOne], [], now2, false) === null,
-    "primary: an open-but-not-live festival is not promoted just to fill the slot");
-
-  check(S._landingPrimary([gatedSaved], [gatedSaved.config.id], now2, false) === null,
-    "primary: a saved festival that is now GATED is not offered as the primary action");
-  check(S._landingPrimary([previewSaved], [previewSaved.config.id], now2, false) === null,
-    "primary: a saved early-access festival is not the primary action without Plus");
-  check(S._landingPrimary([previewSaved], [previewSaved.config.id], now2, true) === previewSaved,
-    "primary: with Plus, that same saved early-access festival IS the primary action");
-  const pick = S._landingPrimary([gatedSaved, openOne], [gatedSaved.config.id, openOne.config.id], now2, false);
-  check(pick === openOne,
-    "primary: with one gated and one open saved festival, the OPEN one is offered");
-  check(S.landingCanEnter(gatedSaved, now2, true) === false,
-    "primary: Plus does not unlock a festival that is simply not open yet");
-  check(S.landingCanEnter(previewSaved, now2, false) === false
-     && S.landingCanEnter(previewSaved, now2, true) === true,
-    "primary: enterability is the SAME predicate the row locks on, entitlement included");
-} else {
-  check(false, "HARNESS: _landingPrimary not reachable from build/landing.js");
+// ── 4e. What Home opens on, and what the row holds ───────────────────────
+// Only the person's own marks fill the row; Home never claims one for them.
+{
+  const D = 864e5, mk = (id, startIn, days = 2, extra = {}) => ({ available: true, previewOnly: false, ...extra, config: { id, name: id, location: "Town, ST", dates: "Jan", startMs: now2 + startIn * D, endMs: now2 + (startIn + days) * D } });
+  const reg = [mk("aa-2027", 5), mk("bb-2027", 30), mk("live-2027", -1), mk("gone-2026", -90), mk("gated-live-2027", -1, 2, { available: false })];
+  const real = S.window.FESTIVALS_REGISTRY;
+  S.setRegistry(reg);
+  const items = (savedIds, been = {}) => S.homeItems({ savedIds, been, index: null, now: now2 });
+  const pick = (its, activeId = null) => S.homeDefaultPick({ items: its, activeId, now: now2, plus: false });
+  const keys = its => its.map(i => i.key).join(" ");
+  check(keys(items([])) === "", `home: nothing marked, nothing in the row (${keys(items([]))})`);
+  const none = pick(items([]), "bb-2027");
+  check(none && none.kind === "peek" && none.id !== "gated-live-2027", `home: with no marks the festival shown is a suggestion, never a gated one (${none && none.key})`);
+  check(keys(items(["bb-2027", "aa-2027"])) === "id:aa-2027 id:bb-2027", `home: going, soonest first (${keys(items(["bb-2027", "aa-2027"]))})`);
+  check(keys(items(["gone-2026", "aa-2027"])) === "id:aa-2027 been:gone", "home: a festival you were going to counts as been once it has ended");
+  check(keys(items([], { gone: [2025, 2024], old: [2019] })) === "been:gone been:old", "home: been marks follow, newest year first");
+  check(pick(items(["aa-2027", "bb-2027"])).id === "aa-2027", "home: opens on your next festival");
+  check(pick(items(["aa-2027", "bb-2027"]), "bb-2027").id === "bb-2027", "home: or on the one of yours already open");
+  check(pick(items(["aa-2027", "live-2027"]), "aa-2027").id === "live-2027", "home: one of yours that is on now comes first");
+  S.setRegistry(real);
 }
 
 // ── 4f. The home countdown: which festival, and what it says ─────────────

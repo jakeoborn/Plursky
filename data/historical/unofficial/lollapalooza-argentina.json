@@ -226,5 +226,26 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-argentina-2016": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2016",
+    "year": 2016,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2016-03-18",
+        "Friday"
+      ],
+      [
+        "2016-03-19",
+        "Saturday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   }
 }

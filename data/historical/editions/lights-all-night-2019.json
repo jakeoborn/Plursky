@@ -5,8 +5,7 @@
  "year": 2019,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -19,7 +18,28 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lights-all-night-2019:supernova",
+   "name": "Supernova"
+  },
+  {
+   "id": "lights-all-night-2019:intergalactic",
+   "name": "Intergalactic"
+  },
+  {
+   "id": "lights-all-night-2019:planet-prime",
+   "name": "Planet Prime"
+  },
+  {
+   "id": "lights-all-night-2019:galaxy-disco",
+   "name": "Galaxy Disco"
+  },
+  {
+   "id": "lights-all-night-2019:space-station",
+   "name": "Space Station"
+  }
+ ],
  "artists": [
   {
    "id": "lights-all-night-2019:skrillex",
@@ -27,8 +47,7 @@
    "key": "skrillex",
    "performers": [
     "skrillex"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "lights-all-night-2019:virtual-self",
@@ -36,89 +55,7 @@
    "key": "virtual-self",
    "performers": [
     "virtual-self"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:bassnectar",
-   "name": "Bassnectar",
-   "key": "bassnectar",
-   "performers": [
-    "bassnectar"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:louis-the-child",
-   "name": "Louis the Child",
-   "key": "louis-the-child",
-   "performers": [
-    "louis-the-child"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:3lau",
-   "name": "3LAU",
-   "key": "3lau",
-   "performers": [
-    "3lau"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
-   "performers": [
-    "ac-slater"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:carlyle",
-   "name": "Carlyle",
-   "key": "carlyle",
-   "performers": [
-    "carlyle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:com3t",
-   "name": "Com3t",
-   "key": "com3t",
-   "performers": [
-    "com3t"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:elephante",
-   "name": "Elephante",
-   "key": "elephante",
-   "performers": [
-    "elephante"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:gg-magree",
-   "name": "GG Magree",
-   "key": "gg-magree",
-   "performers": [
-    "gg-magree"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:herobust",
-   "name": "Herobust",
-   "key": "herobust",
-   "performers": [
-    "herobust"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "lights-all-night-2019:kayzo",
@@ -126,35 +63,7 @@
    "key": "kayzo",
    "performers": [
     "kayzo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:manila-killa",
-   "name": "Manila Killa",
-   "key": "manila-killa",
-   "performers": [
-    "manila-killa"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:said-the-sky",
-   "name": "Said the Sky",
-   "key": "said-the-sky",
-   "performers": [
-    "said-the-sky"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:san-holo",
-   "name": "San Holo",
-   "key": "san-holo",
-   "performers": [
-    "san-holo"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "lights-all-night-2019:slushii",
@@ -162,35 +71,15 @@
    "key": "slushii",
    "performers": [
     "slushii"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "lights-all-night-2019:softest-hard",
-   "name": "Softest Hard",
-   "key": "softest-hard",
+   "id": "lights-all-night-2019:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
    "performers": [
-    "softest-hard"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:tritonal",
-   "name": "Tritonal",
-   "key": "tritonal",
-   "performers": [
-    "tritonal"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "lights-all-night-2019:y2k",
-   "name": "Y2K",
-   "key": "y2k",
-   "performers": [
-    "y2k"
-   ],
-   "appearances": []
+    "ac-slater"
+   ]
   },
   {
    "id": "lights-all-night-2019:young-franco",
@@ -198,17 +87,55 @@
    "key": "young-franco",
    "performers": [
     "young-franco"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "lights-all-night-2019:zomboy",
-   "name": "Zomboy",
-   "key": "zomboy",
+   "id": "lights-all-night-2019:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
    "performers": [
-    "zomboy"
-   ],
-   "appearances": []
+    "tritonal"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:elephante",
+   "name": "Elephante",
+   "key": "elephante",
+   "performers": [
+    "elephante"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:yung-bae",
+   "name": "Yung Bae",
+   "key": "yung-bae",
+   "performers": [
+    "yung-bae"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:manila-killa",
+   "name": "Manila Killa",
+   "key": "manila-killa",
+   "performers": [
+    "manila-killa"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:com3t",
+   "name": "Com3t",
+   "key": "com3t",
+   "performers": [
+    "com3t"
+   ]
   },
   {
    "id": "lights-all-night-2019:jack-beats-b2b-bijou",
@@ -217,8 +144,7 @@
    "performers": [
     "jack-beats",
     "bijou"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "lights-all-night-2019:flava-d-b2b-taiki-nulight",
@@ -227,8 +153,7 @@
    "performers": [
     "flava-d",
     "taiki-nulight"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "lights-all-night-2019:golf-clap-b2b-codes",
@@ -237,29 +162,239 @@
    "performers": [
     "golf-clap",
     "codes"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "lights-all-night-2019:blossom-b2b-greed-b2b-isenberg",
-   "name": "Blossom b2b Greed b2b Isenberg",
-   "key": "blossom-b2b-greed-b2b-isenberg",
+   "id": "lights-all-night-2019:blossom",
+   "name": "Blossom",
+   "key": "blossom",
    "performers": [
-    "blossom",
-    "greed",
+    "blossom"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:isenberg",
+   "name": "Isenberg",
+   "key": "isenberg",
+   "performers": [
     "isenberg"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "lights-all-night-2019:boogie-t-b2b-he-h",
-   "name": "Boogie T b2b He$h",
-   "key": "boogie-t-b2b-he-h",
+   "id": "lights-all-night-2019:greed",
+   "name": "Greed",
+   "key": "greed",
    "performers": [
-    "boogie-t",
+    "greed"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:minesweepa",
+   "name": "Minesweepa",
+   "key": "minesweepa",
+   "performers": [
+    "minesweepa"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:yung-cloud",
+   "name": "Yung Cloud",
+   "key": "yung-cloud",
+   "performers": [
+    "yung-cloud"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:nonchalant",
+   "name": "Nonchalant",
+   "key": "nonchalant",
+   "performers": [
+    "nonchalant"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:atwood",
+   "name": "Atwood",
+   "key": "atwood",
+   "performers": [
+    "atwood"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:frooot",
+   "name": "Frooot",
+   "key": "frooot",
+   "performers": [
+    "frooot"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:tripnotic",
+   "name": "Tripnotic",
+   "key": "tripnotic",
+   "performers": [
+    "tripnotic"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:kenzi-sway",
+   "name": "Kenzi Sway",
+   "key": "kenzi-sway",
+   "performers": [
+    "kenzi-sway"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:medulla",
+   "name": "Medulla",
+   "key": "medulla",
+   "performers": [
+    "medulla"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:foreign-twiinz",
+   "name": "Foreign Twiinz",
+   "key": "foreign-twiinz",
+   "performers": [
+    "foreign-twiinz"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:m3nace",
+   "name": "M3nace",
+   "key": "m3nace",
+   "performers": [
+    "m3nace"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:valent",
+   "name": "Valent",
+   "key": "valent",
+   "performers": [
+    "valent"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:said-the-sky",
+   "name": "Said the Sky",
+   "key": "said-the-sky",
+   "performers": [
+    "said-the-sky"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:zander",
+   "name": "Zander",
+   "key": "zander",
+   "performers": [
+    "zander"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:3lau",
+   "name": "3LAU",
+   "key": "3lau",
+   "performers": [
+    "3lau"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:softest-hard",
+   "name": "Softest Hard",
+   "key": "softest-hard",
+   "performers": [
+    "softest-hard"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:y2k",
+   "name": "Y2K",
+   "key": "y2k",
+   "performers": [
+    "y2k"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:carlyle",
+   "name": "Carlyle",
+   "key": "carlyle",
+   "performers": [
+    "carlyle"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:he-h",
+   "name": "He$h",
+   "key": "he-h",
+   "performers": [
     "he-h"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "lights-all-night-2019:al-ross-b2b-bommer",
@@ -268,8 +403,7 @@
    "performers": [
     "al-ross",
     "bommer"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "lights-all-night-2019:zia-b2b-vampa",
@@ -278,33 +412,602 @@
    "performers": [
     "zia",
     "vampa"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:x-and-g",
+   "name": "X&G",
+   "key": "x-and-g",
+   "performers": [
+    "x-and-g"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:ghost-data",
+   "name": "Ghost Data",
+   "key": "ghost-data",
+   "performers": [
+    "ghost-data"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:ruvio",
+   "name": "Ruvio",
+   "key": "ruvio",
+   "performers": [
+    "ruvio"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:faucon",
+   "name": "Faucon",
+   "key": "faucon",
+   "performers": [
+    "faucon"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:metaphysic",
+   "name": "Metaphysic",
+   "key": "metaphysic",
+   "performers": [
+    "metaphysic"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:jsph",
+   "name": "JSPH",
+   "key": "jsph",
+   "performers": [
+    "jsph"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:toto",
+   "name": "Toto",
+   "key": "toto",
+   "performers": [
+    "toto"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:dessigner-toys",
+   "name": "Dessigner Toys",
+   "key": "dessigner-toys",
+   "performers": [
+    "dessigner-toys"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:btw",
+   "name": "BTW",
+   "key": "btw",
+   "performers": [
+    "btw"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:kuan",
+   "name": "Kuan",
+   "key": "kuan",
+   "performers": [
+    "kuan"
+   ]
+  },
+  {
+   "id": "lights-all-night-2019:myfriendjose-b2b-partyof1",
+   "name": "myfriendjose B2B Partyof1",
+   "key": "myfriendjose-b2b-partyof1",
+   "performers": [
+    "myfriendjose",
+    "partyof1"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lights-all-night-2019:d1:supernova:0045:skrillex",
+   "artistId": "lights-all-night-2019:skrillex",
+   "day": 1,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:supernova:2315:virtual-self",
+   "artistId": "lights-all-night-2019:virtual-self",
+   "day": 1,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2019:d1:supernova:2200:kayzo",
+   "artistId": "lights-all-night-2019:kayzo",
+   "day": 1,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:supernova:2045:slushii",
+   "artistId": "lights-all-night-2019:slushii",
+   "day": 1,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:supernova:1930:ac-slater",
+   "artistId": "lights-all-night-2019:ac-slater",
+   "day": 1,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2019:d1:supernova:1815:young-franco",
+   "artistId": "lights-all-night-2019:young-franco",
+   "day": 1,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2019:d1:intergalactic:0045:tritonal",
+   "artistId": "lights-all-night-2019:tritonal",
+   "day": 1,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:intergalactic:2330:herobust",
+   "artistId": "lights-all-night-2019:herobust",
+   "day": 1,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2019:d1:intergalactic:2215:elephante",
+   "artistId": "lights-all-night-2019:elephante",
+   "day": 1,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2019:d1:intergalactic:2100:yung-bae",
+   "artistId": "lights-all-night-2019:yung-bae",
+   "day": 1,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:intergalactic:1945:manila-killa",
+   "artistId": "lights-all-night-2019:manila-killa",
+   "day": 1,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:intergalactic:1830:com3t",
+   "artistId": "lights-all-night-2019:com3t",
+   "day": 1,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2019:d1:planet-prime:2345:jack-beats-b2b-bijou",
+   "artistId": "lights-all-night-2019:jack-beats-b2b-bijou",
+   "day": 1,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:planet-prime:2245:flava-d-b2b-taiki-nulight",
+   "artistId": "lights-all-night-2019:flava-d-b2b-taiki-nulight",
+   "day": 1,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:planet-prime:2145:golf-clap-b2b-codes",
+   "artistId": "lights-all-night-2019:golf-clap-b2b-codes",
+   "day": 1,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:planet-prime:2045:blossom",
+   "artistId": "lights-all-night-2019:blossom",
+   "day": 1,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:planet-prime:1945:isenberg",
+   "artistId": "lights-all-night-2019:isenberg",
+   "day": 1,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:planet-prime:1830:greed",
+   "artistId": "lights-all-night-2019:greed",
+   "day": 1,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:galaxy-disco:0100:minesweepa",
+   "artistId": "lights-all-night-2019:minesweepa",
+   "day": 1,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:galaxy-disco:2345:yung-cloud",
+   "artistId": "lights-all-night-2019:yung-cloud",
+   "day": 1,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:galaxy-disco:2230:nonchalant",
+   "artistId": "lights-all-night-2019:nonchalant",
+   "day": 1,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2019:d1:galaxy-disco:2115:atwood",
+   "artistId": "lights-all-night-2019:atwood",
+   "day": 1,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2019:d1:galaxy-disco:1830:frooot",
+   "artistId": "lights-all-night-2019:frooot",
+   "day": 1,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "18:30",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:space-station:0045:tripnotic",
+   "artistId": "lights-all-night-2019:tripnotic",
+   "day": 1,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:space-station:2330:kenzi-sway",
+   "artistId": "lights-all-night-2019:kenzi-sway",
+   "day": 1,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2019:d1:space-station:2215:medulla",
+   "artistId": "lights-all-night-2019:medulla",
+   "day": 1,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2019:d1:space-station:2100:foreign-twiinz",
+   "artistId": "lights-all-night-2019:foreign-twiinz",
+   "day": 1,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2019:d1:space-station:1945:m3nace",
+   "artistId": "lights-all-night-2019:m3nace",
+   "day": 1,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2019:d1:space-station:1830:valent",
+   "artistId": "lights-all-night-2019:valent",
+   "day": 1,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:supernova:0015:bassnectar",
+   "artistId": "lights-all-night-2019:bassnectar",
+   "day": 2,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "00:15",
+   "end": "01:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:supernova:2245:louis-the-child",
+   "artistId": "lights-all-night-2019:louis-the-child",
+   "day": 2,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:supernova:2130:san-holo",
+   "artistId": "lights-all-night-2019:san-holo",
+   "day": 2,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:supernova:2015:said-the-sky",
+   "artistId": "lights-all-night-2019:said-the-sky",
+   "day": 2,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2019:d2:supernova:1900:gg-magree",
+   "artistId": "lights-all-night-2019:gg-magree",
+   "day": 2,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:supernova:1745:zander",
+   "artistId": "lights-all-night-2019:zander",
+   "day": 2,
+   "stageId": "lights-all-night-2019:supernova",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2019:d2:intergalactic:0015:3lau",
+   "artistId": "lights-all-night-2019:3lau",
+   "day": 2,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "00:15",
+   "end": "01:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:intergalactic:2300:zomboy",
+   "artistId": "lights-all-night-2019:zomboy",
+   "day": 2,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:intergalactic:2200:liquid-stranger",
+   "artistId": "lights-all-night-2019:liquid-stranger",
+   "day": 2,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:intergalactic:2100:subtronics",
+   "artistId": "lights-all-night-2019:subtronics",
+   "day": 2,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:intergalactic:1945:softest-hard",
+   "artistId": "lights-all-night-2019:softest-hard",
+   "day": 2,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2019:d2:intergalactic:1830:y2k",
+   "artistId": "lights-all-night-2019:y2k",
+   "day": 2,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:intergalactic:1745:carlyle",
+   "artistId": "lights-all-night-2019:carlyle",
+   "day": 2,
+   "stageId": "lights-all-night-2019:intergalactic",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:planet-prime:2315:boogie-t",
+   "artistId": "lights-all-night-2019:boogie-t",
+   "day": 2,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "lights-all-night-2019:d2:planet-prime:2200:he-h",
+   "artistId": "lights-all-night-2019:he-h",
+   "day": 2,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:planet-prime:2045:al-ross-b2b-bommer",
+   "artistId": "lights-all-night-2019:al-ross-b2b-bommer",
+   "day": 2,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2019:d2:planet-prime:1800:zia-b2b-vampa",
+   "artistId": "lights-all-night-2019:zia-b2b-vampa",
+   "day": 2,
+   "stageId": "lights-all-night-2019:planet-prime",
+   "start": "18:00",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:galaxy-disco:0030:x-and-g",
+   "artistId": "lights-all-night-2019:x-and-g",
+   "day": 2,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:galaxy-disco:2315:ghost-data",
+   "artistId": "lights-all-night-2019:ghost-data",
+   "day": 2,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "lights-all-night-2019:d2:galaxy-disco:2200:ruvio",
+   "artistId": "lights-all-night-2019:ruvio",
+   "day": 2,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:galaxy-disco:2045:faucon",
+   "artistId": "lights-all-night-2019:faucon",
+   "day": 2,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2019:d2:galaxy-disco:1930:metaphysic",
+   "artistId": "lights-all-night-2019:metaphysic",
+   "day": 2,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:galaxy-disco:1800:jsph",
+   "artistId": "lights-all-night-2019:jsph",
+   "day": 2,
+   "stageId": "lights-all-night-2019:galaxy-disco",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2019:d2:space-station:2315:toto",
+   "artistId": "lights-all-night-2019:toto",
+   "day": 2,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "lights-all-night-2019:d2:space-station:2200:dessigner-toys",
+   "artistId": "lights-all-night-2019:dessigner-toys",
+   "day": 2,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2019:d2:space-station:2045:btw",
+   "artistId": "lights-all-night-2019:btw",
+   "day": 2,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2019:d2:space-station:1930:kuan",
+   "artistId": "lights-all-night-2019:kuan",
+   "day": 2,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2019:d2:space-station:1800:myfriendjose-b2b-partyof1",
+   "artistId": "lights-all-night-2019:myfriendjose-b2b-partyof1",
+   "day": 2,
+   "stageId": "lights-all-night-2019:space-station",
+   "start": "18:00",
+   "end": "19:15"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "edmidentity.com",
-   "url": "https://edmidentity.com/2019/08/21/lights-all-night-2019-lineup/",
-   "title": "Lights All Night Celebrates 10 Years With A Stacked Phase 1 Lineup",
-   "publisher": "EDM Identity",
-   "published": "2019-08-21",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "a169de338328999a9817f547ceaf8d0a9956eedfa3969bf79006368f76481970",
-   "bytes": 1359
+   "kind": "schedule_graphic",
+   "site": "thissongslaps.com",
+   "url": "https://www.thissongslaps.com/2019/12/lights-all-night-have-revealed-the-set-times/",
+   "title": "Lights All Night Have Revealed The Set Times",
+   "publisher": "This Song Slaps",
+   "published": "2019-12-09",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
+   "scope": "full",
+   "sha256": "cc6a83b833e0441b4365c9824d1b26b40a0888deae20a1a849133dffe50f8afb",
+   "bytes": 2167,
+   "images": [
+    {
+     "url": "https://www.thissongslaps.com/wp-content/uploads/2019/12/022C47DB-8C53-4DF9-8DC8-0CD9F9915E7D.jpeg",
+     "width": 2000,
+     "height": 2000
+    },
+    {
+     "url": "https://www.thissongslaps.com/wp-content/uploads/2019/12/39AF0BD7-7D57-469A-B095-81B3619699AA.jpeg",
+     "width": 2000,
+     "height": 2000
+    }
+   ],
+   "reads": [
+    {
+     "at": "2026-12-29T21:40:19Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:31:12Z",
+     "zoom": 2
+    }
+   ],
+   "read2Sha256": "bdfd333eef777189eed9920dbcdac226e5961b26d5c68bacebcc737ac0970295",
+   "heldOut": "Three closing back-to-back slots (Nightbass, Gravedancer and Aux Spot) name no acts and are not listed."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://edmidentity.com/2019/08/21/lights-all-night-2019-lineup/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "a169de338328999a9817f547ceaf8d0a9956eedfa3969bf79006368f76481970"
+    "page": "schedule",
+    "url": "https://www.thissongslaps.com/2019/12/lights-all-night-have-revealed-the-set-times/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "cc6a83b833e0441b4365c9824d1b26b40a0888deae20a1a849133dffe50f8afb"
    }
   ]
  }

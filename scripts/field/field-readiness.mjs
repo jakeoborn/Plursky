@@ -152,7 +152,7 @@ async function cell(f, [w, h], net) {
         const head = document.querySelector("[data-map-header]");
         const note = document.querySelector("[data-map-fallback-note]")?.innerText || "";
         const err = document.querySelector("[data-realmap-err]")?.innerText || "";
-        const nav = [...document.querySelectorAll("button")].find(b => /^(Today|Lineup)$/.test(b.textContent.trim()));
+        const nav = [...document.querySelectorAll("button")].find(b => /^(Home|Lineup)$/.test(b.textContent.trim()));
         const top = head ? head.getBoundingClientRect().bottom : 0;
         const bottom = nav ? nav.getBoundingClientRect().top : innerHeight;
         return { head: !!head, note, err, top, bottom };

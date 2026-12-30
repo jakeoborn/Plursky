@@ -1,12 +1,96 @@
 {
   "id": "defqon1-2013",
-  "method": "official_lineup_html",
-  "official": "http://defqon1.nl/timetable/",
-  "chosen": "20130616100129",
-  "archivedUrl": "https://web.archive.org/web/20130616100129/http://defqon1.nl/timetable/",
-  "sha256": "2c9cf3bbedd183cca3ee7b26afcf7621fe58eef7090e219068a4b19ece5753e6",
-  "title": "DEFQON.1 FESTIVAL - TIME-TABLE",
-  "relayedVia": "firecrawl",
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "schedule_graphic",
+    "site": "mixesdb.com",
+    "url": "https://www.mixesdb.com/w/File:2013-06-2X_-_Defqon_1_-_Weekend_Warriors,_Timetable.png",
+    "title": "File:2013-06-2X - Defqon 1 - Weekend Warriors, Timetable.png",
+    "publisher": "MixesDB",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "ee4c28d26186de046cfcc7de25ec35aeccb8a32cd9f7f7721da711406bbe4b34",
+    "bytes": 5139,
+    "image": {
+      "url": "https://www.mixesdb.com/w/images/f/f6/2013-06-2X_-_Defqon_1_-_Weekend_Warriors%2C_Timetable.png",
+      "width": 2661,
+      "height": 1250
+    },
+    "reads": [
+      {
+        "at": "2026-12-29T21:28:20Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:37:37Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "dfdc02e34b99f36c4be6741e2a54f7b0966e2697c63489a41222f2423ca8791b"
+  },
+  "printed": {
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    },
+    "heldOutRows": []
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "defqon1",
+    "year": 2013,
+    "lifecycle": "occurred",
+    "dates": "2013-06-21..2013-06-23",
+    "evidence": "https://www.bhznet.nl/Nieuws.asp?Id=17172",
+    "published": "2013-06-24"
+  },
+  "billingSpellings": {
+    "Furian": "Furyan",
+    "Dymystic": "Dimystic",
+    "Phunky Dlight": "Phunky Delight",
+    "Seizure": "Sei2ure"
+  },
+  "billingSpellingsWhy": "The timetable misspells four acts by a letter or two; the lineup bills them as spelled here.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "N-Vitral (Live)": "N-Virtual",
+      "AOF (Live)": "Art of Fighters"
+    },
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "defqon1.nl",
+        "url": "https://web.archive.org/web/20130616100129/http://defqon1.nl/timetable/",
+        "title": "DEFQON.1 FESTIVAL - TIME-TABLE",
+        "publisher": "defqon1.nl",
+        "archivedAt": "2013-06-16",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "2c9cf3bbedd183cca3ee7b26afcf7621fe58eef7090e219068a4b19ece5753e6"
+      },
+      "dates": "2013-06-21..2013-06-23",
+      "sheetSha256": "e664f5084832ca577a96933e4f0d5072ed52f3d52eb69fc150c7b0df5c3c909e"
+    },
+    "acts": [
+      {
+        "billing": "Outbreak (Live)",
+        "day": 2
+      },
+      {
+        "billing": "Heavy Elementary",
+        "day": 2
+      }
+    ]
+  },
+  "verified": {
+    "billings": 158,
+    "inSourceText": true,
+    "sets": 166
+  },
   "stageOrder": [
     "Blue",
     "Red",
@@ -18,79 +102,8 @@
     "Silver",
     "Purple",
     "White",
-    "Orange"
-  ],
-  "parts": [
-    {
-      "day": 1,
-      "heading": "The Gathering @ The Blue",
-      "row": "Blue",
-      "stage": "Blue",
-      "acts": [
-        "Frontliner",
-        "We R (Brennan Heart, Code Black & Toneshifterz)",
-        "Headhunterz",
-        "Zatox"
-      ],
-      "hosts": [
-        "Hosted By Villain & Ruffian"
-      ]
-    },
-    {
-      "day": 2,
-      "heading": "Nightparty",
-      "row": "Red",
-      "stage": "Red",
-      "acts": [
-        "Isaac",
-        "DV8 Rocks",
-        "Max Enforcer",
-        "The Viper"
-      ],
-      "hosts": [
-        "Hosted By Ruffian"
-      ]
-    },
-    {
-      "day": 3,
-      "heading": "The Closing",
-      "row": "Black",
-      "stage": "",
-      "acts": [
-        "Coone",
-        "Wildstylez",
-        "Gunz 4 Hire"
-      ],
-      "hosts": [
-        "Hosted By Villain"
-      ]
-    }
-  ],
-  "segments": [
-    {
-      "day": 2,
-      "stage": "Red",
-      "segment": "End show"
-    }
-  ],
-  "considered": [
-    {
-      "captureTimestamp": "20130616100129",
-      "archivedUrl": "https://web.archive.org/web/20130616100129/http://defqon1.nl/timetable/",
-      "sha256": "2c9cf3bbedd183cca3ee7b26afcf7621fe58eef7090e219068a4b19ece5753e6",
-      "bytes": 32560,
-      "via": "firecrawl",
-      "title": "DEFQON.1 FESTIVAL - TIME-TABLE",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Friday 21 June 2013",
-        "Saturday 22 June 2013",
-        "Sunday 23 June 2013"
-      ],
-      "billings": 158
-    }
+    "Orange",
+    "No set time found"
   ],
   "dropped": []
 }

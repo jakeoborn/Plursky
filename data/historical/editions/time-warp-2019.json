@@ -4,8 +4,8 @@
  "name": "Time Warp Germany 2019",
  "year": 2019,
  "timezone": "Europe/Berlin",
- "rolloverHour": 6,
- "completeness": "lineup_only",
+ "rolloverHour": 16,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,71 +13,51 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "time-warp-2019:floor-1",
+   "name": "Floor 1"
+  },
+  {
+   "id": "time-warp-2019:floor-2",
+   "name": "Floor 2"
+  },
+  {
+   "id": "time-warp-2019:floor-3",
+   "name": "Floor 3"
+  },
+  {
+   "id": "time-warp-2019:floor-4",
+   "name": "Floor 4"
+  },
+  {
+   "id": "time-warp-2019:floor-5",
+   "name": "Floor 5"
+  },
+  {
+   "id": "time-warp-2019:floor-6",
+   "name": "Floor 6"
+  },
+  {
+   "id": "time-warp-2019:floor-7",
+   "name": "Floor 7"
+  }
+ ],
  "artists": [
   {
-   "id": "time-warp-2019:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
+   "id": "time-warp-2019:fabe",
+   "name": "Fabe",
+   "key": "fabe",
    "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "fabe"
    ]
   },
   {
-   "id": "time-warp-2019:adriatique",
-   "name": "Adriatique",
-   "key": "adriatique",
+   "id": "time-warp-2019:recondite-live",
+   "name": "Recondite (Live)",
+   "key": "recondite-live",
    "performers": [
-    "adriatique"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:ame-live",
-   "name": "Âme (Live)",
-   "key": "ame-live",
-   "performers": [
-    "ame-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:amelie-lens",
-   "name": "Amelie Lens",
-   "key": "amelie-lens",
-   "performers": [
-    "amelie-lens"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:baba-stiltz",
-   "name": "Baba Stiltz",
-   "key": "baba-stiltz",
-   "performers": [
-    "baba-stiltz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "recondite-live"
    ]
   },
   {
@@ -86,24 +66,14 @@
    "key": "ben-klock",
    "performers": [
     "ben-klock"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2019:boris-brejcha",
-   "name": "Boris Brejcha",
-   "key": "boris-brejcha",
+   "id": "time-warp-2019:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
    "performers": [
-    "boris-brejcha"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "adam-beyer"
    ]
   },
   {
@@ -112,24 +82,14 @@
    "key": "carl-cox",
    "performers": [
     "carl-cox"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2019:charlotte-de-witte",
-   "name": "Charlotte de Witte",
-   "key": "charlotte-de-witte",
+   "id": "time-warp-2019:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
    "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "amelie-lens"
    ]
   },
   {
@@ -138,154 +98,14 @@
    "key": "chris-liebing",
    "performers": [
     "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2019:craig-richards",
-   "name": "Craig Richards",
-   "key": "craig-richards",
+   "id": "time-warp-2019:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
    "performers": [
-    "craig-richards"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:dixon",
-   "name": "Dixon",
-   "key": "dixon",
-   "performers": [
-    "dixon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:dorian-paic",
-   "name": "Dorian Paic",
-   "key": "dorian-paic",
-   "performers": [
-    "dorian-paic"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:dubfire",
-   "name": "Dubfire",
-   "key": "dubfire",
-   "performers": [
-    "dubfire"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:fabe",
-   "name": "Fabe",
-   "key": "fabe",
-   "performers": [
-    "fabe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:joy-orbison",
-   "name": "Joy Orbison",
-   "key": "joy-orbison",
-   "performers": [
-    "joy-orbison"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:karotte",
-   "name": "Karotte",
-   "key": "karotte",
-   "performers": [
-    "karotte"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
-   "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:laurent-garnier",
-   "name": "Laurent Garnier",
-   "key": "laurent-garnier",
-   "performers": [
-    "laurent-garnier"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "charlotte-de-witte"
    ]
   },
   {
@@ -294,37 +114,30 @@
    "key": "len-faki",
    "performers": [
     "len-faki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2019:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
+   "id": "time-warp-2019:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
    "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "richie-hawtin"
    ]
   },
   {
-   "id": "time-warp-2019:luciano",
-   "name": "Luciano",
-   "key": "luciano",
+   "id": "time-warp-2019:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
    "performers": [
-    "luciano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "boris-brejcha"
+   ]
+  },
+  {
+   "id": "time-warp-2019:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
+   "performers": [
+    "pan-pot"
    ]
   },
   {
@@ -333,76 +146,22 @@
    "key": "maceo-plex",
    "performers": [
     "maceo-plex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2019:magda",
-   "name": "Magda",
-   "key": "magda",
+   "id": "time-warp-2019:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
    "performers": [
-    "magda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sven-vath"
    ]
   },
   {
-   "id": "time-warp-2019:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
+   "id": "time-warp-2019:solomun",
+   "name": "Solomun",
+   "key": "solomun",
    "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:margaret-dygas",
-   "name": "Margaret Dygas",
-   "key": "margaret-dygas",
-   "performers": [
-    "margaret-dygas"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:monika-kruse",
-   "name": "Monika Kruse",
-   "key": "monika-kruse",
-   "performers": [
-    "monika-kruse"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:nick-curly",
-   "name": "Nick Curly",
-   "key": "nick-curly",
-   "performers": [
-    "nick-curly"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "solomun"
    ]
   },
   {
@@ -412,50 +171,158 @@
    "performers": [
     "nina-kraviz",
     "helena-hauff"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2019:pan-pot",
-   "name": "Pan-Pot",
-   "key": "pan-pot",
+   "id": "time-warp-2019:tini",
+   "name": "tINI",
+   "key": "tini",
    "performers": [
-    "pan-pot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tini"
    ]
   },
   {
-   "id": "time-warp-2019:peggy-gou",
-   "name": "Peggy Gou",
-   "key": "peggy-gou",
+   "id": "time-warp-2019:luciano",
+   "name": "Luciano",
+   "key": "luciano",
    "performers": [
-    "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "luciano"
    ]
   },
   {
-   "id": "time-warp-2019:recondite-live",
-   "name": "Recondite (Live)",
-   "key": "recondite-live",
+   "id": "time-warp-2019:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
    "performers": [
-    "recondite-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "the-martinez-brothers"
+   ]
+  },
+  {
+   "id": "time-warp-2019:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "time-warp-2019:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "time-warp-2019:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "time-warp-2019:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "time-warp-2019:seebase",
+   "name": "Seebase",
+   "key": "seebase",
+   "performers": [
+    "seebase"
+   ]
+  },
+  {
+   "id": "time-warp-2019:magda",
+   "name": "Magda",
+   "key": "magda",
+   "performers": [
+    "magda"
+   ]
+  },
+  {
+   "id": "time-warp-2019:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ]
+  },
+  {
+   "id": "time-warp-2019:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ]
+  },
+  {
+   "id": "time-warp-2019:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ]
+  },
+  {
+   "id": "time-warp-2019:steffen-baumann",
+   "name": "Steffen Baumann",
+   "key": "steffen-baumann",
+   "performers": [
+    "steffen-baumann"
+   ]
+  },
+  {
+   "id": "time-warp-2019:nick-curly",
+   "name": "Nick Curly",
+   "key": "nick-curly",
+   "performers": [
+    "nick-curly"
+   ]
+  },
+  {
+   "id": "time-warp-2019:monika-kruse",
+   "name": "Monika Kruse",
+   "key": "monika-kruse",
+   "performers": [
+    "monika-kruse"
+   ]
+  },
+  {
+   "id": "time-warp-2019:karotte",
+   "name": "Karotte",
+   "key": "karotte",
+   "performers": [
+    "karotte"
+   ]
+  },
+  {
+   "id": "time-warp-2019:laurent-garnier",
+   "name": "Laurent Garnier",
+   "key": "laurent-garnier",
+   "performers": [
+    "laurent-garnier"
+   ]
+  },
+  {
+   "id": "time-warp-2019:dorian-paic",
+   "name": "Dorian Paic",
+   "key": "dorian-paic",
+   "performers": [
+    "dorian-paic"
+   ]
+  },
+  {
+   "id": "time-warp-2019:margaret-dygas",
+   "name": "Margaret Dygas",
+   "key": "margaret-dygas",
+   "performers": [
+    "margaret-dygas"
    ]
   },
   {
@@ -465,50 +332,6 @@
    "performers": [
     "ricardo-villalobos",
     "craig-richards"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:ricardo-villalobos",
-   "name": "Ricardo Villalobos",
-   "key": "ricardo-villalobos",
-   "performers": [
-    "ricardo-villalobos"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
-   "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:seebase",
-   "name": "Seebase",
-   "key": "seebase",
-   "performers": [
-    "seebase"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -517,11 +340,54 @@
    "key": "seth-troxler",
    "performers": [
     "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "time-warp-2019:baba-stiltz",
+   "name": "Baba Stiltz",
+   "key": "baba-stiltz",
+   "performers": [
+    "baba-stiltz"
+   ]
+  },
+  {
+   "id": "time-warp-2019:joy-orbison",
+   "name": "Joy Orbison",
+   "key": "joy-orbison",
+   "performers": [
+    "joy-orbison"
+   ]
+  },
+  {
+   "id": "time-warp-2019:ame-live",
+   "name": "Âme (Live)",
+   "key": "ame-live",
+   "performers": [
+    "ame-live"
+   ]
+  },
+  {
+   "id": "time-warp-2019:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ]
+  },
+  {
+   "id": "time-warp-2019:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ]
+  },
+  {
+   "id": "time-warp-2019:tale-of-us",
+   "name": "Tale Of Us",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
    ]
   },
   {
@@ -532,110 +398,410 @@
     "solomun",
     "tale-of-us",
     "dixon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:solomun",
-   "name": "Solomun",
-   "key": "solomun",
-   "performers": [
-    "solomun"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:steffen-baumann",
-   "name": "Steffen Baumann",
-   "key": "steffen-baumann",
-   "performers": [
-    "steffen-baumann"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:sven-vath",
-   "name": "Sven Väth",
-   "key": "sven-vath",
-   "performers": [
-    "sven-vath"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:tale-of-us",
-   "name": "Tale Of Us",
-   "key": "tale-of-us",
-   "performers": [
-    "tale-of-us"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:the-martinez-brothers",
-   "name": "The Martinez Brothers",
-   "key": "the-martinez-brothers",
-   "performers": [
-    "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2019:tini",
-   "name": "tINI",
-   "key": "tini",
-   "performers": [
-    "tini"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "time-warp-2019:d1:floor-1:1930:fabe",
+   "artistId": "time-warp-2019:fabe",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:2000:recondite-live",
+   "artistId": "time-warp-2019:recondite-live",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:2100:ben-klock",
+   "artistId": "time-warp-2019:ben-klock",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:2300:adam-beyer",
+   "artistId": "time-warp-2019:adam-beyer",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:0100:carl-cox",
+   "artistId": "time-warp-2019:carl-cox",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:0400:amelie-lens",
+   "artistId": "time-warp-2019:amelie-lens",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:0600:chris-liebing",
+   "artistId": "time-warp-2019:chris-liebing",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:0800:charlotte-de-witte",
+   "artistId": "time-warp-2019:charlotte-de-witte",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "08:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-1:1000:len-faki",
+   "artistId": "time-warp-2019:len-faki",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-1",
+   "start": "10:00",
+   "end": "12:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:1930:richie-hawtin",
+   "artistId": "time-warp-2019:richie-hawtin",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:2100:boris-brejcha",
+   "artistId": "time-warp-2019:boris-brejcha",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:2300:pan-pot",
+   "artistId": "time-warp-2019:pan-pot",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:0100:maceo-plex",
+   "artistId": "time-warp-2019:maceo-plex",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:0300:sven-vath",
+   "artistId": "time-warp-2019:sven-vath",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "03:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:0600:solomun",
+   "artistId": "time-warp-2019:solomun",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:0800:nina-kraviz-b2b-helena-hauff",
+   "artistId": "time-warp-2019:nina-kraviz-b2b-helena-hauff",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "08:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-2:1000:richie-hawtin",
+   "artistId": "time-warp-2019:richie-hawtin",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-2",
+   "start": "10:00",
+   "end": "14:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-3:2200:tini",
+   "artistId": "time-warp-2019:tini",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-3",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-3:0000:luciano",
+   "artistId": "time-warp-2019:luciano",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-3",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-3:0200:the-martinez-brothers",
+   "artistId": "time-warp-2019:the-martinez-brothers",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-3",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-3:0400:jamie-jones",
+   "artistId": "time-warp-2019:jamie-jones",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-3",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-3:0600:loco-dice",
+   "artistId": "time-warp-2019:loco-dice",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-3",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-3:0800:joseph-capriati",
+   "artistId": "time-warp-2019:joseph-capriati",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-3",
+   "start": "08:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-3:1000:marco-carola",
+   "artistId": "time-warp-2019:marco-carola",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-3",
+   "start": "10:00",
+   "end": "14:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-4:2300:seebase",
+   "artistId": "time-warp-2019:seebase",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-4:0000:magda",
+   "artistId": "time-warp-2019:magda",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-4",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-4:0200:adriatique",
+   "artistId": "time-warp-2019:adriatique",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-4",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-4:0400:kolsch",
+   "artistId": "time-warp-2019:kolsch",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-4",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-4:0600:dubfire",
+   "artistId": "time-warp-2019:dubfire",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-4",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-5:2200:steffen-baumann",
+   "artistId": "time-warp-2019:steffen-baumann",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-5",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-5:2300:nick-curly",
+   "artistId": "time-warp-2019:nick-curly",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-5",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-5:0100:monika-kruse",
+   "artistId": "time-warp-2019:monika-kruse",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-5",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-5:0300:karotte",
+   "artistId": "time-warp-2019:karotte",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-5",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-5:0500:laurent-garnier",
+   "artistId": "time-warp-2019:laurent-garnier",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-5",
+   "start": "05:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-6:2200:dorian-paic",
+   "artistId": "time-warp-2019:dorian-paic",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-6",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-6:0000:margaret-dygas",
+   "artistId": "time-warp-2019:margaret-dygas",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-6",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-6:0200:ricardo-villalobos-b2b-craig-richards",
+   "artistId": "time-warp-2019:ricardo-villalobos-b2b-craig-richards",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-6",
+   "start": "02:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-6:0600:seth-troxler",
+   "artistId": "time-warp-2019:seth-troxler",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-6",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-7:2200:baba-stiltz",
+   "artistId": "time-warp-2019:baba-stiltz",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-7",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-7:0000:joy-orbison",
+   "artistId": "time-warp-2019:joy-orbison",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-7",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-7:0200:ame-live",
+   "artistId": "time-warp-2019:ame-live",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-7",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-7:0300:peggy-gou",
+   "artistId": "time-warp-2019:peggy-gou",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-7",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-7:0500:dixon",
+   "artistId": "time-warp-2019:dixon",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-7",
+   "start": "05:00",
+   "end": "07:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-7:0700:tale-of-us",
+   "artistId": "time-warp-2019:tale-of-us",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-7",
+   "start": "07:00",
+   "end": "09:00"
+  },
+  {
+   "id": "time-warp-2019:d1:floor-7:0900:solomun-b2b-tale-of-us-b2b-dixon",
+   "artistId": "time-warp-2019:solomun-b2b-tale-of-us-b2b-dixon",
+   "day": 1,
+   "stageId": "time-warp-2019:floor-7",
+   "start": "09:00",
+   "end": "11:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.time-warp.de/germany/lineup/index_eng.html",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "schedule_graphic",
+   "site": "fazemag.de",
+   "url": "https://www.fazemag.de/25-jahre-time-warp-hier-ist-der-timetable/",
+   "title": "25 Jahre Time Warp – hier ist der Timetable!",
+   "publisher": "FAZEmag",
+   "published": "2019-03-28",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
+   "scope": "full",
+   "sha256": "74fc1e7314e9547b0905c066365e544493bc182d30226c89c094929b007732df",
+   "bytes": 1616,
+   "image": {
+    "url": "https://i0.wp.com/www.fazemag.de/wp-content/uploads/2021/12/TW19_Timetable_A4.jpg?ssl=1",
+    "width": 1500,
+    "height": 1067
+   },
+   "reads": [
+    {
+     "at": "2026-12-29T21:39:36Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:29:38Z",
+     "zoom": 2
+    }
+   ],
+   "read2Sha256": "0e6d76135beb9c8903e6b741a698d0a8e97f429e0c0a9a624d4bf927a98e1d98"
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20190331170135/https://www.time-warp.de/germany/lineup/index_eng.html",
-    "captureTimestamp": "20190331170135",
-    "sha256": "5e518e3df12f1e416b080412386e78e919c8b1720aa5f8e9426d462b6c8597a6"
+    "page": "schedule",
+    "url": "https://www.fazemag.de/25-jahre-time-warp-hier-ist-der-timetable/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "74fc1e7314e9547b0905c066365e544493bc182d30226c89c094929b007732df"
    }
   ]
- },
- "notes": [
-  {
-   "asOf": "2026-11-27",
-   "text": "The lineup as the festival's own page printed it on 31 March 2019, six days before the festival. Late changes after that day are not shown.",
-   "source": "https://web.archive.org/web/20190331170135/https://www.time-warp.de/germany/lineup/index_eng.html"
-  }
- ]
+ }
 }

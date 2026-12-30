@@ -162,7 +162,7 @@ sCheck(/attendQualifyFixes\(/.test(watcher) && /attendEvidenceAnchors\(cfg\)/.te
 sCheck(/clearWatch\(id\)/.test(watcher), "the watcher clears its watch on teardown");
 sCheck(/function getSetTracking\(festivalId[^)]*\)[\s\S]{0,200}: null/.test(chrome), "an unset pref reads as never asked (null), not on");
 sCheck(/setTrackRecord\(fid, q\[0\]\)/.test(watcher) && !/setTrackRecord\([^)]*(lat|lng|coords)/.test(chrome), "only the qualified { ms, stageId } is recorded");
-sCheck(/<SetTrackingMount landing=\{state\.tab === "landing"\} \/>/.test(app) && /return !landing \|\| setTrackNeedsWatcher\(\) \? <SetTrackingWatcher \/> : null;/.test(chrome), "the watcher is on General Home only for a phone that said yes");
+sCheck(/<SetTrackingMount landing=\{general\} \/>/.test(app) && /const general = [^;]*"landing"[^;]*"find"/.test(app) && /return !landing \|\| setTrackNeedsWatcher\(\) \? <SetTrackingWatcher \/> : null;/.test(chrome), "the watcher is on General Home only for a phone that said yes");
 sCheck(/<BatterySaverCard \/>\s*<SetTrackingCard \/>/.test(spot), "Me → Settings shows the set-tracking card (the off switch)");
 sCheck(/data-set-tracking-off onClick=\{\(\) => setSetTracking\(false, cfg && cfg\.id\)\}/.test(chrome), "the card's Turn off button switches it off for this festival");
 sCheck(/data-set-tracking-accept onClick=\{\(\) => \{ setSetTracking\(true, cfg && cfg\.id\)/.test(chrome) && /data-set-tracking-consent/.test(chrome), "turning it on goes through the consent panel");

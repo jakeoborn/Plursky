@@ -1,22 +1,62 @@
 {
   "id": "groove-cruise-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2018/08/08/groove-cruise-miami-2019-lineup-1/",
-    "title": "Groove Cruise Miami 2019 Phase One Lineup Announced!",
-    "publisher": "EDM Identity",
-    "published": "2018-08-08",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "eae008228430056f923b60bd2851caa9fcf582a4cd09e70f71299dac4c0a8841",
-    "bytes": 2219
+    "kind": "schedule_graphic",
+    "site": "groovecruisechris.com",
+    "url": "https://www.groovecruisechris.com/groove-cruise-miami-2019-set-times-themes-by-day/",
+    "title": "Groove Cruise Miami 2019 set times, themes by day",
+    "publisher": "Groove Cruise Chris",
+    "published": "2019-01-10",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "24970763c36623b120b4b703dcb2f8c9ac0142fd054883b96d270978307c1259",
+    "bytes": 6821,
+    "images": [
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2019/01/Groove-Cruise-Miami-2019-set-times-Thursday.jpg",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2019/01/Groove-Cruise-Miami-2019-set-times-Friday.jpg",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2019/01/Groove-Cruise-Miami-2019-set-times-Saturday.jpg",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2019/01/Groove-Cruise-Miami-2019-set-times-Sunday.jpg",
+        "width": 1080,
+        "height": 1920
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:24:15Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:34:47Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "97a96bc4a90ce7988bb8ff66b74b44b200ae652ca72a0786260e7433e13ad4f2",
+    "heldOut": "Three morning sets run into the next day's music, so they are given here: Cocodrills, Saturday 8 to 10 AM, and Leftwing:Kody, Sunday 7 to 10 AM, both on the Rooftop Terrace, and Team Jetpack, Saturday 9 to 10 AM at Rick's. Surprise guest slots and one shared Sunday brunch set are not listed. ALX, Carabetta & Doons, Dancetronauts, DJ Ben Nigrelli, DJ Knowledge, DJ Lestat, Eva Kane and Nelvis Tolentino were billed, but no set time was found for them."
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Thursday",
+      "2": "Friday",
+      "3": "Saturday",
+      "4": "Sunday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +67,65 @@
     "evidence": "https://mixmag.net/feature/groove-cruise-miami-review",
     "published": "2019-04-11"
   },
-  "note": "Phase-one lineup (headliner Kaskade named in the text, the rest in the by-artist list), with no days; later additions such as Lost Frequencies and EDX are not in it. 'Prok & Fitchh' kept as printed. The sailing left from Port Everglades (Fort Lauderdale) that year. Curated label stages are not counted as acts. Saved text trimmed of the discount-code paragraph.",
+  "emptyDays": [
+    "2019-01-14"
+  ],
   "verified": {
-    "billings": 40,
-    "inSourceText": true
+    "billings": 105,
+    "inSourceText": true,
+    "sets": 163
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Main Pool",
+    "Celebrity Theater",
+    "Rooftop Terrace",
+    "Grand Foyer",
+    "Constellation",
+    "Fortune's Casino",
+    "Cruise Terminal",
+    "Side Bar / Aqua",
+    "Silent Disco",
+    "Durty Harry's",
+    "Rick's",
+    "Rendezvous",
+    "Cozumel"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Funky Badchad vs O-Diggs",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "DJ XI3 vs Amanda Gaez",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Druu vs Sloth",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Ken Lin vs Rizzo Vassalo",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

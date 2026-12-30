@@ -623,7 +623,7 @@ function _HistLibrary({ state, setState }) {
                 <h1 className="hist-fname hist-libname">Past festivals</h1>
                 <p className="hist-libintro">Every lineup and set time we could find{first ? `, ${first} to ${allYears[0]}` : ""}.</p>
               </div>
-              <PrintScene id="" eager />
+              <PrintScene id="edc-lv-2026" eager photo />
               {res.status === "ready" && (
                 <dl className="hist-stats" data-library-stats>
                   <div><dt className="np-mono">Festival years</dt><dd>{n(editions.length)}</dd></div>

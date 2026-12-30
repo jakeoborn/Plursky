@@ -57,7 +57,7 @@ ok(vis("", false, null, NOW) === true, "no user agent: shown");
 ok(GET_APP_HIDE_DAYS === 30, "hide window is 30 days");
 
 console.log("Wiring");
-ok(src.indexOf("data-landing-hero") > 0 && src.indexOf("data-landing-hero") < src.indexOf("<GetTheAppCard />") && src.indexOf("<GetTheAppCard />") < src.indexOf("<LandingSpotlight "), "GeneralLandingScreen renders the card right under the opening print");
+ok(/<HomeHero [\s\S]*<GetTheAppCard \/>[\s\S]*hh-foot/.test(readFileSync(new URL("../home-hub.jsx", import.meta.url), "utf8")), "Home shows the card once, after your festivals and above the foot");
 ok(/_appStoreUrl\(\)/.test(src.slice(src.indexOf("function GetTheAppCard"))), "the link uses _appStoreUrl()");
 ok(/const APP_STORE_ID = \d{9,12};/.test(spotify), "APP_STORE_ID is set, so the link is the listing, not a search");
 ok(/<meta name="apple-itunes-app" content="app-id=\d+">/.test(index), "index.html keeps the Smart App Banner the Safari case relies on");

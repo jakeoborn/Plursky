@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,32 +18,199 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
- "artists": [
+ "stages": [
   {
-   "id": "escape-halloween-2014:12th-planet",
-   "name": "12th Planet",
-   "key": "12th-planet",
-   "performers": [
-    "12th-planet"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
+   "id": "escape-halloween-2014:slaughterhouse",
+   "name": "Slaughterhouse"
   },
+  {
+   "id": "escape-halloween-2014:the-chopping-block",
+   "name": "The Chopping Block"
+  },
+  {
+   "id": "escape-halloween-2014:ghouls-graveyard",
+   "name": "Ghouls' Graveyard"
+  },
+  {
+   "id": "escape-halloween-2014:cannibals-tea-party",
+   "name": "Cannibals' Tea Party"
+  },
+  {
+   "id": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "name": "The Bayou Voodoo Mansion"
+  },
+  {
+   "id": "escape-halloween-2014:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
+ "artists": [
   {
    "id": "escape-halloween-2014:afrojack",
    "name": "Afrojack",
    "key": "afrojack",
    "performers": [
     "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:sander-van-doorn",
+   "name": "Sander Van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:moby-dj-set",
+   "name": "Moby (DJ Set)",
+   "key": "moby-dj-set",
+   "performers": [
+    "moby-dj-set"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:the-bloody-beetroots-dj-set",
+   "name": "The Bloody Beetroots (DJ Set)",
+   "key": "the-bloody-beetroots-dj-set",
+   "performers": [
+    "the-bloody-beetroots-dj-set"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:mercer",
+   "name": "Mercer",
+   "key": "mercer",
+   "performers": [
+    "mercer"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:darin-epsilon",
+   "name": "Darin Epsilon",
+   "key": "darin-epsilon",
+   "performers": [
+    "darin-epsilon"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:friction",
+   "name": "Friction",
+   "key": "friction",
+   "performers": [
+    "friction"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:wilkinson",
+   "name": "Wilkinson",
+   "key": "wilkinson",
+   "performers": [
+    "wilkinson"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:skism",
+   "name": "Skism",
+   "key": "skism",
+   "performers": [
+    "skism"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:tropkillaz",
+   "name": "Tropkillaz",
+   "key": "tropkillaz",
+   "performers": [
+    "tropkillaz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:fallen",
+   "name": "Fallen",
+   "key": "fallen",
+   "performers": [
+    "fallen"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:definitive",
+   "name": "Definitive",
+   "key": "definitive",
+   "performers": [
+    "definitive"
    ]
   },
   {
@@ -53,284 +220,6 @@
    "performers": [
     "aly-and-fila",
     "john-o-callaghan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:andrew-rayel",
-   "name": "Andrew Rayel",
-   "key": "andrew-rayel",
-   "performers": [
-    "andrew-rayel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:artic-moon",
-   "name": "Artic Moon",
-   "key": "artic-moon",
-   "performers": [
-    "artic-moon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:benny-benassi",
-   "name": "Benny Benassi",
-   "key": "benny-benassi",
-   "performers": [
-    "benny-benassi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:bryan-kearney",
-   "name": "Bryan Kearney",
-   "key": "bryan-kearney",
-   "performers": [
-    "bryan-kearney"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:darin-epsilon",
-   "name": "Darin Epsilon",
-   "key": "darin-epsilon",
-   "performers": [
-    "darin-epsilon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:dash-berlin",
-   "name": "Dash Berlin",
-   "key": "dash-berlin",
-   "performers": [
-    "dash-berlin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:datsik",
-   "name": "Datsik",
-   "key": "datsik",
-   "performers": [
-    "datsik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:davi",
-   "name": "Davi",
-   "key": "davi",
-   "performers": [
-    "davi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:deorro",
-   "name": "Deorro",
-   "key": "deorro",
-   "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:fallen",
-   "name": "Fallen",
-   "key": "fallen",
-   "performers": [
-    "fallen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:friction",
-   "name": "Friction",
-   "key": "friction",
-   "performers": [
-    "friction"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:fury-mc-dino",
-   "name": "Fury + MC DINO",
-   "key": "fury-mc-dino",
-   "performers": [
-    "fury-mc-dino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:gaiser",
-   "name": "Gaiser",
-   "key": "gaiser",
-   "performers": [
-    "gaiser"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:jordan-suckley",
-   "name": "Jordan Suckley",
-   "key": "jordan-suckley",
-   "performers": [
-    "jordan-suckley"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:matador",
-   "name": "Matador",
-   "key": "matador",
-   "performers": [
-    "matador"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:mercer",
-   "name": "Mercer",
-   "key": "mercer",
-   "performers": [
-    "mercer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:mk",
-   "name": "MK",
-   "key": "mk",
-   "performers": [
-    "mk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:moby-dj-set",
-   "name": "Moby (DJ Set)",
-   "key": "moby-dj-set",
-   "performers": [
-    "moby-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:noisia",
-   "name": "Noisia",
-   "key": "noisia",
-   "performers": [
-    "noisia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:orjan-nilsen",
-   "name": "Orjan Nilsen",
-   "key": "orjan-nilsen",
-   "performers": [
-    "orjan-nilsen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -339,66 +228,30 @@
    "key": "paul-van-dyk",
    "performers": [
     "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "escape-halloween-2014:recondite-live",
-   "name": "Recondite Live",
-   "key": "recondite-live",
+   "id": "escape-halloween-2014:astrix",
+   "name": "Astrix",
+   "key": "astrix",
    "performers": [
-    "recondite-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "astrix"
    ]
   },
   {
-   "id": "escape-halloween-2014:richie-hawtin-presents-enter",
-   "name": "Richie Hawtin presents ENTER.",
-   "key": "richie-hawtin-presents-enter",
+   "id": "escape-halloween-2014:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
    "performers": [
-    "richie-hawtin-presents-enter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
+    "andrew-rayel"
    ]
   },
   {
-   "id": "escape-halloween-2014:sander-van-doorn",
-   "name": "Sander Van Doorn",
-   "key": "sander-van-doorn",
+   "id": "escape-halloween-2014:bryan-kearney",
+   "name": "Bryan Kearney",
+   "key": "bryan-kearney",
    "performers": [
-    "sander-van-doorn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:sigma",
-   "name": "Sigma",
-   "key": "sigma",
-   "performers": [
-    "sigma"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "bryan-kearney"
    ]
   },
   {
@@ -407,37 +260,46 @@
    "key": "simon-patterson",
    "performers": [
     "simon-patterson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "escape-halloween-2014:skism",
-   "name": "Skism",
-   "key": "skism",
+   "id": "escape-halloween-2014:jordan-suckley",
+   "name": "Jordan Suckley",
+   "key": "jordan-suckley",
    "performers": [
-    "skism"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jordan-suckley"
    ]
   },
   {
-   "id": "escape-halloween-2014:the-bloody-beetroots-dj-set",
-   "name": "The Bloody Beetroots (DJ Set)",
-   "key": "the-bloody-beetroots-dj-set",
+   "id": "escape-halloween-2014:arctic-moon",
+   "name": "Arctic Moon",
+   "key": "arctic-moon",
    "performers": [
-    "the-bloody-beetroots-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "arctic-moon"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:gaiser",
+   "name": "Gaiser",
+   "key": "gaiser",
+   "performers": [
+    "gaiser"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
    ]
   },
   {
@@ -446,375 +308,102 @@
    "key": "the-martinez-brothers",
    "performers": [
     "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "escape-halloween-2014:tiesto",
-   "name": "Tiesto",
-   "key": "tiesto",
+   "id": "escape-halloween-2014:mk",
+   "name": "MK",
+   "key": "mk",
    "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "mk"
    ]
   },
   {
-   "id": "escape-halloween-2014:tropkillaz",
-   "name": "Tropkillaz",
-   "key": "tropkillaz",
+   "id": "escape-halloween-2014:recondite",
+   "name": "Recondite",
+   "key": "recondite",
    "performers": [
-    "tropkillaz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "recondite"
    ]
   },
   {
-   "id": "escape-halloween-2014:wilkinson",
-   "name": "Wilkinson",
-   "key": "wilkinson",
+   "id": "escape-halloween-2014:matador",
+   "name": "Matador",
+   "key": "matador",
    "performers": [
-    "wilkinson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "matador"
    ]
   },
   {
-   "id": "escape-halloween-2014:yellow-claw",
-   "name": "Yellow Claw",
-   "key": "yellow-claw",
+   "id": "escape-halloween-2014:davi",
+   "name": "Davi",
+   "key": "davi",
    "performers": [
-    "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "davi"
    ]
   },
   {
-   "id": "escape-halloween-2014:zomboy",
-   "name": "Zomboy",
-   "key": "zomboy",
+   "id": "escape-halloween-2014:neoteric",
+   "name": "Neoteric",
+   "key": "neoteric",
    "performers": [
-    "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "neoteric"
    ]
   },
   {
-   "id": "escape-halloween-2014:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
+   "id": "escape-halloween-2014:wood-holly",
+   "name": "Wood Holly",
+   "key": "wood-holly",
    "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wood-holly"
    ]
   },
   {
-   "id": "escape-halloween-2014:amine-edge-and-dance",
-   "name": "Amine Edge & Dance",
-   "key": "amine-edge-and-dance",
+   "id": "escape-halloween-2014:2tonedisco",
+   "name": "2TONEDISCO",
+   "key": "2tonedisco",
    "performers": [
-    "amine-edge-and-dance"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "2tonedisco"
    ]
   },
   {
-   "id": "escape-halloween-2014:apollonia",
-   "name": "Apollonia",
-   "key": "apollonia",
+   "id": "escape-halloween-2014:219-boys",
+   "name": "219 Boys",
+   "key": "219-boys",
    "performers": [
-    "apollonia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "219-boys"
    ]
   },
   {
-   "id": "escape-halloween-2014:art-department",
-   "name": "Art Department",
-   "key": "art-department",
+   "id": "escape-halloween-2014:ysais",
+   "name": "Ysais",
+   "key": "ysais",
    "performers": [
-    "art-department"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ysais"
    ]
   },
   {
-   "id": "escape-halloween-2014:avicii",
-   "name": "Avicii",
-   "key": "avicii",
+   "id": "escape-halloween-2014:pushplay",
+   "name": "Pushplay",
+   "key": "pushplay",
    "performers": [
-    "avicii"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "pushplay"
    ]
   },
   {
-   "id": "escape-halloween-2014:blasterjaxx",
-   "name": "Blasterjaxx",
-   "key": "blasterjaxx",
+   "id": "escape-halloween-2014:super-tall-paul",
+   "name": "Super Tall Paul",
+   "key": "super-tall-paul",
    "performers": [
-    "blasterjaxx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "super-tall-paul"
    ]
   },
   {
-   "id": "escape-halloween-2014:bob-moses",
-   "name": "Bob Moses",
-   "key": "bob-moses",
+   "id": "escape-halloween-2014:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
    "performers": [
-    "bob-moses"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:breach",
-   "name": "Breach",
-   "key": "breach",
-   "performers": [
-    "breach"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:damian-lazarus",
-   "name": "Damian Lazarus",
-   "key": "damian-lazarus",
-   "performers": [
-    "damian-lazarus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:dj-tennis",
-   "name": "Dj Tennis",
-   "key": "dj-tennis",
-   "performers": [
-    "dj-tennis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:duke-dumont",
-   "name": "Duke Dumont",
-   "key": "duke-dumont",
-   "performers": [
-    "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:dusky",
-   "name": "Dusky",
-   "key": "dusky",
-   "performers": [
-    "dusky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:henrik-b",
-   "name": "Henrik B",
-   "key": "henrik-b",
-   "performers": [
-    "henrik-b"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:henry-fong",
-   "name": "Henry Fong",
-   "key": "henry-fong",
-   "performers": [
-    "henry-fong"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
-   "performers": [
-    "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:keys-n-krates",
-   "name": "Keys N Krates",
-   "key": "keys-n-krates",
-   "performers": [
-    "keys-n-krates"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:laidback-luke-presents-super-you-and-me",
-   "name": "Laidback Luke presents Super You&Me",
-   "key": "laidback-luke-presents-super-you-and-me",
-   "performers": [
-    "laidback-luke-presents-super-you-and-me"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
-   "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:michael-woods",
-   "name": "Michael Woods",
-   "key": "michael-woods",
-   "performers": [
-    "michael-woods"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:richy",
-   "name": "Richy",
-   "key": "richy",
-   "performers": [
-    "richy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:sandro-silva",
-   "name": "Sandro Silva",
-   "key": "sandro-silva",
-   "performers": [
-    "sandro-silva"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2014:schoolboy-q",
-   "name": "Schoolboy Q",
-   "key": "schoolboy-q",
-   "performers": [
-    "schoolboy-q"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "armin-van-buuren"
    ]
   },
   {
@@ -823,24 +412,14 @@
    "key": "steve-angello",
    "performers": [
     "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "escape-halloween-2014:tale-of-us",
-   "name": "Tale of Us",
-   "key": "tale-of-us",
+   "id": "escape-halloween-2014:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
    "performers": [
-    "tale-of-us"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "w-and-w"
    ]
   },
   {
@@ -849,24 +428,46 @@
    "key": "the-chainsmokers",
    "performers": [
     "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "escape-halloween-2014:the-magician",
-   "name": "The Magician",
-   "key": "the-magician",
+   "id": "escape-halloween-2014:umek",
+   "name": "Umek",
+   "key": "umek",
    "performers": [
-    "the-magician"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "umek"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:dusky",
+   "name": "Dusky",
+   "key": "dusky",
+   "performers": [
+    "dusky"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:henry-fong",
+   "name": "Henry Fong",
+   "key": "henry-fong",
+   "performers": [
+    "henry-fong"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:michael-woods",
+   "name": "Michael Woods",
+   "key": "michael-woods",
+   "performers": [
+    "michael-woods"
    ]
   },
   {
@@ -875,11 +476,118 @@
    "key": "tiga",
    "performers": [
     "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:henrik-b",
+   "name": "Henrik B",
+   "key": "henrik-b",
+   "performers": [
+    "henrik-b"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
+   "performers": [
+    "adventure-club"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:schoolboy-q",
+   "name": "Schoolboy Q",
+   "key": "schoolboy-q",
+   "performers": [
+    "schoolboy-q"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:the-magician",
+   "name": "The Magician",
+   "key": "the-magician",
+   "performers": [
+    "the-magician"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:breach",
+   "name": "Breach",
+   "key": "breach",
+   "performers": [
+    "breach"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:james-zabiela",
+   "name": "James Zabiela",
+   "key": "james-zabiela",
+   "performers": [
+    "james-zabiela"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:amine-edge-and-dance",
+   "name": "Amine Edge & Dance",
+   "key": "amine-edge-and-dance",
+   "performers": [
+    "amine-edge-and-dance"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
    ]
   },
   {
@@ -888,11 +596,22 @@
    "key": "tommy-trash",
    "performers": [
     "tommy-trash"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:sandro-silva",
+   "name": "Sandro Silva",
+   "key": "sandro-silva",
+   "performers": [
+    "sandro-silva"
    ]
   },
   {
@@ -901,38 +620,984 @@
    "key": "tujamo",
    "performers": [
     "tujamo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:dod",
+   "name": "DOD",
+   "key": "dod",
+   "performers": [
+    "dod"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:moska",
+   "name": "Moska",
+   "key": "moska",
+   "performers": [
+    "moska"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:luciano",
+   "name": "Luciano",
+   "key": "luciano",
+   "performers": [
+    "luciano"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:tale-of-us",
+   "name": "Tale of Us",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:apollonia",
+   "name": "Apollonia",
+   "key": "apollonia",
+   "performers": [
+    "apollonia"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:justin-james",
+   "name": "Justin James",
+   "key": "justin-james",
+   "performers": [
+    "justin-james"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:richy",
+   "name": "Richy",
+   "key": "richy",
+   "performers": [
+    "richy"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:justin-jay",
+   "name": "Justin Jay",
+   "key": "justin-jay",
+   "performers": [
+    "justin-jay"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:troy-kurtz",
+   "name": "Troy Kurtz",
+   "key": "troy-kurtz",
+   "performers": [
+    "troy-kurtz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:craig-williams",
+   "name": "Craig Williams",
+   "key": "craig-williams",
+   "performers": [
+    "craig-williams"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:louis-vivet",
+   "name": "Louis Vivet",
+   "key": "louis-vivet",
+   "performers": [
+    "louis-vivet"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:kaizen",
+   "name": "Kaizen",
+   "key": "kaizen",
+   "performers": [
+    "kaizen"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:fury-mc-dino",
+   "name": "Fury + MC DINO",
+   "key": "fury-mc-dino",
+   "performers": [
+    "fury-mc-dino"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:orjan-nilsen",
+   "name": "Orjan Nilsen",
+   "key": "orjan-nilsen",
+   "performers": [
+    "orjan-nilsen"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:sigma",
+   "name": "Sigma",
+   "key": "sigma",
+   "performers": [
+    "sigma"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:avicii",
+   "name": "Avicii",
+   "key": "avicii",
+   "performers": [
+    "avicii"
+   ]
+  },
+  {
+   "id": "escape-halloween-2014:dj-tennis",
+   "name": "Dj Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:0100:afrojack",
+   "artistId": "escape-halloween-2014:afrojack",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:0000:sander-van-doorn",
+   "artistId": "escape-halloween-2014:sander-van-doorn",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:2300:moby-dj-set",
+   "artistId": "escape-halloween-2014:moby-dj-set",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:2200:dash-berlin",
+   "artistId": "escape-halloween-2014:dash-berlin",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:2030:tiesto",
+   "artistId": "escape-halloween-2014:tiesto",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:1930:benny-benassi",
+   "artistId": "escape-halloween-2014:benny-benassi",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:1830:the-bloody-beetroots-dj-set",
+   "artistId": "escape-halloween-2014:the-bloody-beetroots-dj-set",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:1730:deorro",
+   "artistId": "escape-halloween-2014:deorro",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:1630:mercer",
+   "artistId": "escape-halloween-2014:mercer",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:slaughterhouse:1500:darin-epsilon",
+   "artistId": "escape-halloween-2014:darin-epsilon",
+   "day": 1,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:0100:datsik",
+   "artistId": "escape-halloween-2014:datsik",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:0000:zomboy",
+   "artistId": "escape-halloween-2014:zomboy",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:2300:yellow-claw",
+   "artistId": "escape-halloween-2014:yellow-claw",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:2200:noisia",
+   "artistId": "escape-halloween-2014:noisia",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:2100:12th-planet",
+   "artistId": "escape-halloween-2014:12th-planet",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:2000:friction",
+   "artistId": "escape-halloween-2014:friction",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:1900:wilkinson",
+   "artistId": "escape-halloween-2014:wilkinson",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:1800:skism",
+   "artistId": "escape-halloween-2014:skism",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:1700:tropkillaz",
+   "artistId": "escape-halloween-2014:tropkillaz",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:1530:fallen",
+   "artistId": "escape-halloween-2014:fallen",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-chopping-block:1500:definitive",
+   "artistId": "escape-halloween-2014:definitive",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:0030:aly-and-fila-b2b-john-o-callaghan",
+   "artistId": "escape-halloween-2014:aly-and-fila-b2b-john-o-callaghan",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:2330:paul-van-dyk",
+   "artistId": "escape-halloween-2014:paul-van-dyk",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:2230:astrix",
+   "artistId": "escape-halloween-2014:astrix",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:2100:andrew-rayel",
+   "artistId": "escape-halloween-2014:andrew-rayel",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:2000:bryan-kearney",
+   "artistId": "escape-halloween-2014:bryan-kearney",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:1900:simon-patterson",
+   "artistId": "escape-halloween-2014:simon-patterson",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:1800:jordan-suckley",
+   "artistId": "escape-halloween-2014:jordan-suckley",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:ghouls-graveyard:1600:arctic-moon",
+   "artistId": "escape-halloween-2014:arctic-moon",
+   "day": 1,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:0000:richie-hawtin",
+   "artistId": "escape-halloween-2014:richie-hawtin",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:2300:gaiser",
+   "artistId": "escape-halloween-2014:gaiser",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:2130:hot-since-82",
+   "artistId": "escape-halloween-2014:hot-since-82",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:2000:the-martinez-brothers",
+   "artistId": "escape-halloween-2014:the-martinez-brothers",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:1830:mk",
+   "artistId": "escape-halloween-2014:mk",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:1730:recondite",
+   "artistId": "escape-halloween-2014:recondite",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:1630:matador",
+   "artistId": "escape-halloween-2014:matador",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:cannibals-tea-party:1500:davi",
+   "artistId": "escape-halloween-2014:davi",
+   "day": 1,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-bayou-voodoo-mansion:2230:neoteric",
+   "artistId": "escape-halloween-2014:neoteric",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-bayou-voodoo-mansion:2100:wood-holly",
+   "artistId": "escape-halloween-2014:wood-holly",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-bayou-voodoo-mansion:1930:2tonedisco",
+   "artistId": "escape-halloween-2014:2tonedisco",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-bayou-voodoo-mansion:1800:219-boys",
+   "artistId": "escape-halloween-2014:219-boys",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-bayou-voodoo-mansion:1700:ysais",
+   "artistId": "escape-halloween-2014:ysais",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-bayou-voodoo-mansion:1600:pushplay",
+   "artistId": "escape-halloween-2014:pushplay",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:the-bayou-voodoo-mansion:1500:super-tall-paul",
+   "artistId": "escape-halloween-2014:super-tall-paul",
+   "day": 1,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:0030:armin-van-buuren",
+   "artistId": "escape-halloween-2014:armin-van-buuren",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:2330:steve-angello",
+   "artistId": "escape-halloween-2014:steve-angello",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:2230:w-and-w",
+   "artistId": "escape-halloween-2014:w-and-w",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:2130:the-chainsmokers",
+   "artistId": "escape-halloween-2014:the-chainsmokers",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:2030:umek",
+   "artistId": "escape-halloween-2014:umek",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:1930:john-digweed",
+   "artistId": "escape-halloween-2014:john-digweed",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:1830:dusky",
+   "artistId": "escape-halloween-2014:dusky",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:1730:henry-fong",
+   "artistId": "escape-halloween-2014:henry-fong",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:1630:michael-woods",
+   "artistId": "escape-halloween-2014:michael-woods",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:1530:tiga",
+   "artistId": "escape-halloween-2014:tiga",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:slaughterhouse:1500:henrik-b",
+   "artistId": "escape-halloween-2014:henrik-b",
+   "day": 2,
+   "stageId": "escape-halloween-2014:slaughterhouse",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:0100:oliver-heldens",
+   "artistId": "escape-halloween-2014:oliver-heldens",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:0000:adventure-club",
+   "artistId": "escape-halloween-2014:adventure-club",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:2305:schoolboy-q",
+   "artistId": "escape-halloween-2014:schoolboy-q",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "23:05",
+   "end": "23:55"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:2205:keys-n-krates",
+   "artistId": "escape-halloween-2014:keys-n-krates",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "22:05",
+   "end": "22:55"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:2030:duke-dumont",
+   "artistId": "escape-halloween-2014:duke-dumont",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:1930:the-magician",
+   "artistId": "escape-halloween-2014:the-magician",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:1830:breach",
+   "artistId": "escape-halloween-2014:breach",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:1730:bob-moses",
+   "artistId": "escape-halloween-2014:bob-moses",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:1630:james-zabiela",
+   "artistId": "escape-halloween-2014:james-zabiela",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-chopping-block:1530:amine-edge-and-dance",
+   "artistId": "escape-halloween-2014:amine-edge-and-dance",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-chopping-block",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:0100:steve-aoki",
+   "artistId": "escape-halloween-2014:steve-aoki",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:2330:blasterjaxx",
+   "artistId": "escape-halloween-2014:blasterjaxx",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:2200:laidback-luke",
+   "artistId": "escape-halloween-2014:laidback-luke",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:2030:tommy-trash",
+   "artistId": "escape-halloween-2014:tommy-trash",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:1900:sunnery-james-and-ryan-marciano",
+   "artistId": "escape-halloween-2014:sunnery-james-and-ryan-marciano",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:1800:sandro-silva",
+   "artistId": "escape-halloween-2014:sandro-silva",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:1700:tujamo",
+   "artistId": "escape-halloween-2014:tujamo",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:1600:dod",
+   "artistId": "escape-halloween-2014:dod",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:ghouls-graveyard:1500:moska",
+   "artistId": "escape-halloween-2014:moska",
+   "day": 2,
+   "stageId": "escape-halloween-2014:ghouls-graveyard",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:0030:luciano",
+   "artistId": "escape-halloween-2014:luciano",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:2300:loco-dice",
+   "artistId": "escape-halloween-2014:loco-dice",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:2130:richie-hawtin",
+   "artistId": "escape-halloween-2014:richie-hawtin",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:2000:tale-of-us",
+   "artistId": "escape-halloween-2014:tale-of-us",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:1900:art-department",
+   "artistId": "escape-halloween-2014:art-department",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:1800:damian-lazarus",
+   "artistId": "escape-halloween-2014:damian-lazarus",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:1700:apollonia",
+   "artistId": "escape-halloween-2014:apollonia",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:1600:justin-james",
+   "artistId": "escape-halloween-2014:justin-james",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:cannibals-tea-party:1500:richy",
+   "artistId": "escape-halloween-2014:richy",
+   "day": 2,
+   "stageId": "escape-halloween-2014:cannibals-tea-party",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-bayou-voodoo-mansion:2200:justin-jay",
+   "artistId": "escape-halloween-2014:justin-jay",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-bayou-voodoo-mansion:2030:troy-kurtz",
+   "artistId": "escape-halloween-2014:troy-kurtz",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-bayou-voodoo-mansion:1900:craig-williams",
+   "artistId": "escape-halloween-2014:craig-williams",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-bayou-voodoo-mansion:1730:louis-vivet",
+   "artistId": "escape-halloween-2014:louis-vivet",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-bayou-voodoo-mansion:1600:kaizen",
+   "artistId": "escape-halloween-2014:kaizen",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2014:d2:the-bayou-voodoo-mansion:1500:super-tall-paul",
+   "artistId": "escape-halloween-2014:super-tall-paul",
+   "day": 2,
+   "stageId": "escape-halloween-2014:the-bayou-voodoo-mansion",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "escape-halloween-2014:d1:no-set-time-found:billed:fury-mc-dino",
+   "artistId": "escape-halloween-2014:fury-mc-dino",
+   "day": 1,
+   "stageId": "escape-halloween-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "escape-halloween-2014:d1:no-set-time-found:billed:orjan-nilsen",
+   "artistId": "escape-halloween-2014:orjan-nilsen",
+   "day": 1,
+   "stageId": "escape-halloween-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "escape-halloween-2014:d1:no-set-time-found:billed:sigma",
+   "artistId": "escape-halloween-2014:sigma",
+   "day": 1,
+   "stageId": "escape-halloween-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "escape-halloween-2014:d2:no-set-time-found:billed:avicii",
+   "artistId": "escape-halloween-2014:avicii",
+   "day": 2,
+   "stageId": "escape-halloween-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "escape-halloween-2014:d2:no-set-time-found:billed:dj-tennis",
+   "artistId": "escape-halloween-2014:dj-tennis",
+   "day": 2,
+   "stageId": "escape-halloween-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "pressenterprise.com",
-   "url": "https://www.pressenterprise.com/2014/09/02/san-bernardino-insomniac-announces-lineup-for-escape-all-hallows-eve/",
-   "title": "SAN BERNARDINO: Insomniac announces lineup for Escape All Hallows’ Eve",
-   "publisher": "Press Enterprise",
-   "published": "2014-09-02",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "schedule_graphic",
+   "site": "orangecountyedm.com",
+   "url": "https://orangecountyedm.com/2014/10/28/escape-all-hallows-eve-2014-set-times/",
+   "title": "Escape: All Hallows' Eve 2014 Set Times",
+   "publisher": "Orange County EDM",
+   "published": "2014-10-29",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
    "scope": "full",
-   "sha256": "2cebc6decb10b05b39117d37567dd025eea6344e893e6c2fc6020b31ac4f5d87",
-   "bytes": 2737
+   "sha256": "b81dc80974933e57ae01a7652cd95c38e1565ea8811134939799df31bc63ae63",
+   "bytes": 4038,
+   "image": {
+    "url": "https://orangecountyedm-com.b-cdn.net/wp-content/uploads/2014/10/2014_escape_set_times_r05_8.5x11.jpg",
+    "width": 2550,
+    "height": 3300
+   },
+   "reads": [
+    {
+     "at": "2026-12-29T21:29:33Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:38:06Z",
+     "zoom": 2
+    }
+   ],
+   "read2Sha256": "276ba0a0cba5183f09cf7a676f079a8bbfc65e8bff311e3a626f304e70b7de8b",
+   "heldOut": "Two opening slots with no act named yet are not listed."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.pressenterprise.com/2014/09/02/san-bernardino-insomniac-announces-lineup-for-escape-all-hallows-eve/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "2cebc6decb10b05b39117d37567dd025eea6344e893e6c2fc6020b31ac4f5d87"
+    "page": "schedule",
+    "url": "https://orangecountyedm.com/2014/10/28/escape-all-hallows-eve-2014-set-times/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "b81dc80974933e57ae01a7652cd95c38e1565ea8811134939799df31bc63ae63"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "pressenterprise.com",
+    "url": "https://www.pressenterprise.com/2014/09/02/san-bernardino-insomniac-announces-lineup-for-escape-all-hallows-eve/",
+    "title": "SAN BERNARDINO: Insomniac announces lineup for Escape All Hallows’ Eve",
+    "publisher": "Press Enterprise",
+    "published": "2014-09-02",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "2cebc6decb10b05b39117d37567dd025eea6344e893e6c2fc6020b31ac4f5d87",
+    "bytes": 2737
+   },
+   "acts": 5
+  }
  }
 }

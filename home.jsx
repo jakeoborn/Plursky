@@ -1769,6 +1769,8 @@ function HomeScreen({ state, setState }) {
           ? <NpStrip status={duoNightLabel()} startsAt={startsAt} tba={tba} sunrise={duoSunrise()} live={liveCount} />
           : <NpPoster />}
       </div>
+      {/* While it is on, this page is Home, so it carries the row of your festivals. */}
+      {isLive && <HomeRailLive setState={setState} />}
 
       {isPostFestival && (
         <div style={boardGap}>
@@ -2997,10 +2999,8 @@ function NpTool({ label, pressed, on, onClick, children }) {
   );
 }
 // Save/Unsave for the festival on screen, in the print head (W07, 12-10):
-// the home screen's empty state says "open a festival and tap Save", and the
-// only Save control lived under Me > Festival. Same store and event as
-// FestivalSaveRow (landing.jsx), so the two always agree. Saving never
-// navigates.
+// the same store and event as Home's Going mark, so the two always agree.
+// Saving never navigates.
 function NpSaveTool() {
   const id = FESTIVAL_CONFIG?.id;
   const can = !!id && typeof isFestivalSaved === "function" && typeof toggleSavedFestival === "function";
@@ -3092,8 +3092,8 @@ function NpName({ name }) {
     return /^[IVX]{2,}$/.test(w) ? <React.Fragment key={i}>{lead}<span className="np-roman">{w}</span></React.Fragment> : lead + w;
   });
 }
-// The festival's name, when and where, its place as a block print, then the ink
-// band: the days to go before it, "That's a wrap" after.
+// The festival's name, when and where, a real photo of it, then the days to go
+// ("That's a wrap" after) in the sky over its block print.
 function NpPoster({ ended = false }) {
   const cfg = FESTIVAL_CONFIG;
   const city = (String(cfg.location || "").split(" · ").pop() || "").trim() || null;
@@ -3105,9 +3105,10 @@ function NpPoster({ ended = false }) {
         <h1 className="np-word" data-fit-words data-fit-min="32"><NpName name={cfg.name} /></h1>
       </NpTitle>
       <p className="pk-when">{npNoBreak(cfg.dates)}{place ? <> · <span>{place}</span></> : null}</p>
-      <PrintScene id={cfg.id} eager />
-      <div className="np-cut pk-band" data-np-cut>
+      <PrintScene id={cfg.id} eager photo />
+      <div className={`np-cut pk-band pk-place${festivalPrint(cfg.id).src ? "" : " pk-bare"}`} data-np-cut>
         {ended ? <b className="pk-wrap">That's a wrap.</b> : m ? <PrintCount m={m} /> : null}
+        <PrintScene id={cfg.id} art />
       </div>
     </section>
   );
@@ -3146,7 +3147,8 @@ function NpStrip({ status, startsAt, tba, sunrise, live }) {
       </NpTitle>
       <p className="pk-now" data-fit-words data-fit-min="32">{hour === "sunrise" && live ? "Sunrise set." : npHourWords(NOW.time)}</p>
       <p className="pk-when">{line}</p>
-      <PrintScene id={FESTIVAL_CONFIG.id} eager />
+      <PrintScene id={FESTIVAL_CONFIG.id} eager photo />
+      {festivalPrint(FESTIVAL_CONFIG.id).src && <div className="pk-place"><PrintScene id={FESTIVAL_CONFIG.id} art /></div>}
       <div className="np-cut pk-band" data-np-cut>
         <div className="pk-row"><b>{status.replace(/\b([A-Z])([A-Z]{2})\b/g, (m, a, b) => a + b.toLowerCase())}</b>{sunrise && <span className="duo-sun">Sunrise {sunrise} AM</span>}</div>
         <NpNightBars />

@@ -339,6 +339,7 @@ const out = build();
     'edc-las-vegas-2024:d2:cosmic-meadow:0400:worship-sub-focus-b2b-dimension-b2b-culture-shock-b2b-1991',
     'edc-las-vegas-2024:d2:basspod:1900:fallen-with-mc-dino',
     'edc-orlando-2024:d2:circuit-grounds:1300:fury-with-mc-dino',
+    'nocturnal-wonderland-2015:d1:queen-s-grounds:1600:fury-mc-dino',
     'electric-forest-2014:d2:tripolee:1330:fury-mc-dino',
     'das-energi-2025:d2:synergy-station:2200:fury-mc-dino',
     'das-energi-2024:d2:synergy-station:2000:fury-mc-dino',

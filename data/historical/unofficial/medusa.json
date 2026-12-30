@@ -54,7 +54,7 @@
     "year": 2016,
     "timezone": "Europe/Madrid",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-08-12",
@@ -69,7 +69,10 @@
         "Sunday"
       ]
     ],
-    "undated": true
+    "billingSpellings": {
+      "Martin Garix": "Martin Garrix"
+    },
+    "billingSpellingsWhy": "The timetable misspells Martin Garrix by a letter; the lineup bills the act as spelled here."
   },
   "medusa-2017": {
     "festivalId": "medusa",
@@ -123,7 +126,7 @@
     "year": 2019,
     "timezone": "Europe/Madrid",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-08-09",
@@ -137,8 +140,7 @@
         "2019-08-11",
         "Sunday"
       ]
-    ],
-    "undated": true
+    ]
   },
   "medusa-2022": {
     "festivalId": "medusa",

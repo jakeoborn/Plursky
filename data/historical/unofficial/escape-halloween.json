@@ -45,7 +45,7 @@
     "year": 2014,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-10-31",
@@ -55,7 +55,10 @@
         "2014-11-01",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "escape-halloween-2013": {
     "festivalId": "escape-halloween",
@@ -63,8 +66,7 @@
     "year": 2013,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-10-26",

@@ -63,16 +63,12 @@ try {
         const actions = [...document.querySelectorAll('[data-me-action]')].map(b => ({ key: b.dataset.meAction, top: Math.round(b.getBoundingClientRect().top), text: b.innerText.replace(/\s+/g, ' ').trim() }));
         const plus = [...document.querySelectorAll('button')].find(b => /^Plursky Plus/.test(b.getAttribute('aria-label') || '') || /Plursky\+/.test(b.innerText));
         const tab = document.querySelector('nav, [role=tablist]');
-        const save = [...document.querySelectorAll('button')].find(b => /Save this festival|^Saved/.test(b.innerText));
-        const saveTitle = save ? [...save.querySelectorAll('span')].find(s => /^(Save this festival|Saved)$/.test(s.textContent.trim())) : null;
-        const lh = saveTitle ? parseFloat(getComputedStyle(saveTitle).lineHeight) || 20 : 0;
         return {
           dash: [...document.querySelectorAll('.duo-name')].some(n => vis(n) && n.textContent.trim() === '—'),
           addName: !!document.querySelector('[data-me-add-name]'),
           actions,
           plusBottom: plus ? plus.getBoundingClientRect().bottom : null,
           limit: innerHeight - (tab ? tab.getBoundingClientRect().height : 0),
-          saveTitleLines: saveTitle ? Math.round(saveTitle.getBoundingClientRect().height / lh) : null,
           overflowX: document.documentElement.scrollWidth > innerWidth + 1,
           saved: (window.savedInLineup ? window.savedInLineup(JSON.parse(localStorage.getItem('edc-lv-2026_saved_v1') || '[]')) : []).length,
         };
@@ -83,7 +79,6 @@ try {
       check(r.actions.every(a => !/(^|\s)0$/.test(a.text)), `${tag}: an action shows a zero count: ${JSON.stringify(r.actions.map(a => a.text))}`);
       if (populated) check(r.actions.find(a => a.key === 'saved')?.text === `Plan ${r.saved}` && r.saved > 0, `${tag}: Plan does not show the plan's ${r.saved} sets: ${JSON.stringify(r.actions)}`);
       check(r.plusBottom != null && r.plusBottom <= r.limit, `${tag}: the Plursky+ entry is not fully on screen at the top (bottom ${r.plusBottom}, limit ${r.limit})`);
-      check(r.saveTitleLines === 1, `${tag}: "Save this festival" runs over ${r.saveTitleLines} lines`);
       check(!r.overflowX, `${tag}: Me scrolls sideways`);
     } catch (err) { check(false, `${tag} threw: ${String(err.message || err).split('\n')[0]}`); }
     await ctx.close();

@@ -10,11 +10,14 @@ nothing. Never start Plursky from Xcode for this; open it from the Home Screen.
     /tmp/desk-walk/bin/python scripts/field/desk-walk.py     # rm -r /tmp/desk-walk after
     python3 scripts/field/desk-walk.py --simulator <udid>    # same walk, simulator
     python3 scripts/field/desk-walk.py --print               # the route, no phone
+    ... desk-walk.py --place-minutes 3    # moves A, B, C by the clock, no Return needed
 
 Needs a cable, a phone that trusts this Mac, and Developer Mode on. While it
 runs, every app on the phone sees the pretend location, Find My included. The
-real one is put back when this ends or is stopped with Ctrl+C. After a crash or
-a pulled cable, plug in and run this with --clear, or restart the phone.
+real one is put back when this ends or is stopped with Ctrl+C. If the cable
+drops, this keeps trying to reach the phone again: up to 30 minutes before the
+walk, 3 minutes during it. If it gives up or crashes, plug in and run this with
+--clear, or restart the phone.
 """
 import argparse
 import asyncio
@@ -42,6 +45,11 @@ END_MIN = WALK[-1][0]
 SEND_EVERY_S = 2       # a phone standing still still reports fresh fixes
 JITTER_M = 3
 LOST_AFTER_S = 60
+CONNECT_S = 45         # one try at reaching the phone
+RETRY_S = 5
+# The walk can lose this much: a visit still has its other minutes to count.
+MAX_LOST_WALK_S = 180
+MAX_LOST_BEFORE_S = 30 * 60
 
 
 def position(minute):
@@ -89,6 +97,10 @@ class Simulator:
         await self._location("clear")
 
 
+class NoPhone(Exception):
+    pass
+
+
 @contextlib.asynccontextmanager
 async def phone():
     from pymobiledevice3.remote.rsd_tunnel import PreferredRsdTunnel
@@ -101,9 +113,9 @@ async def phone():
             dvt = await stack.enter_async_context(DvtProvider(rsd))
             loc = await stack.enter_async_context(LocationSimulation(dvt))
         except Exception as e:
-            sys.exit(f"Couldn't reach the phone ({type(e).__name__}). Plug it in, unlock it, tap Trust, and turn on "
-                     "Developer Mode in Settings, Privacy & Security.\nIf Developer Mode isn't listed there, run "
-                     "`pymobiledevice3 amfi reveal-developer-mode` with the phone plugged in.")
+            raise NoPhone(f"Couldn't reach the phone ({type(e).__name__}). Plug it in, unlock it, tap Trust, and turn on "
+                          "Developer Mode in Settings, Privacy & Security.\nIf Developer Mode isn't listed there, run "
+                          "`pymobiledevice3 amfi reveal-developer-mode` with the phone plugged in.") from e
         print(f"Connected to an iPhone on iOS {rsd.product_version}.")
         yield loc
 
@@ -150,29 +162,87 @@ def first_set_at(text, now):
 class Walker:
     """Keeps sending the current place; `where` is swapped as the walk goes on."""
 
-    def __init__(self, target):
-        self.target = target
+    def __init__(self, connect):
+        self.connect = connect
         self.where = lambda: PLACES["A"]
+        self.on_walk = False
         self.sent = 0
         self.worst_gap = 0.0
         self.last = None
+        self.cleared = False
+
+    async def _session(self):
+        """One connection, opened and closed by the same task."""
+        loop = asyncio.get_running_loop()
+        async with self.connect() as target:
+            self.cleared, ok = False, True
+            try:
+                while True:
+                    ok = False
+                    await asyncio.wait_for(target.set(*jitter(self.where())), LOST_AFTER_S)
+                    ok = True
+                    now = loop.time()
+                    if self.last is not None:
+                        self.worst_gap = max(self.worst_gap, now - self.last)
+                    self.last = now
+                    self.sent += 1
+                    await asyncio.sleep(SEND_EVERY_S)
+            except asyncio.CancelledError:
+                ok = True      # stopped by us, not by the phone
+                raise
+            finally:
+                if ok:
+                    with contextlib.suppress(Exception):
+                        await asyncio.wait_for(target.clear(), 10)
+                        self.cleared = True
 
     async def run(self):
+        """Sends until cancelled. Returns why, once the phone has been gone too long."""
         loop = asyncio.get_running_loop()
+        lost_at = None
+
+        def too_long():
+            return lost_at is not None and loop.time() - lost_at > (MAX_LOST_WALK_S if self.on_walk else MAX_LOST_BEFORE_S)
+
         while True:
-            await asyncio.wait_for(self.target.set(*jitter(self.where())), LOST_AFTER_S)
-            now = loop.time()
-            if self.last is not None:
-                self.worst_gap = max(self.worst_gap, now - self.last)
-            self.last = now
-            self.sent += 1
-            await asyncio.sleep(SEND_EVERY_S)
+            before = self.sent
+            task, tried = asyncio.create_task(self._session()), loop.time()
+            try:
+                while not task.done():
+                    await asyncio.wait({task}, timeout=1)
+                    # Checked before a comeback is accepted: a phone back too late is still too late.
+                    if too_long():
+                        break
+                    if self.sent > before and lost_at is not None:
+                        print(f"  {datetime.now():%H:%M:%S}  Reached the phone again after {loop.time() - lost_at:.0f} s.", flush=True)
+                        lost_at = None
+                    if self.sent == before and loop.time() - tried > CONNECT_S:
+                        break
+            finally:
+                task.cancel()
+                await asyncio.wait({task}, timeout=20)
+            error = task.exception() if task.done() and not task.cancelled() else None
+            if self.sent == 0:
+                return str(error) if isinstance(error, NoPhone) else f"Couldn't reach the phone ({type(error).__name__ if error else 'no answer'})."
+            if lost_at is None:
+                lost_at = self.last
+                print(f"\n  {datetime.now():%H:%M:%S}  Lost the phone ({type(error).__name__ if error else 'no answer'}). "
+                      "Check the cable; trying again.", flush=True)
+            if too_long():
+                return ("The phone was gone too long" + (", so this walk doesn't count" if self.on_walk else "") +
+                        ". Check the cable, run this with --clear, and start again.")
+            await asyncio.sleep(RETRY_S)
 
 
-async def steps(walker):
+async def steps(walker, place_minutes=None):
     print("On the phone, open the practice walk (plursky.com/tester/ has the button).")
     for name in ("A", "B", "C"):
         walker.where = lambda name=name: PLACES[name]
+        if place_minutes:
+            until = datetime.now() + timedelta(minutes=place_minutes)
+            print(f"  Stage {name} until {until:%H:%M:%S}: tap \"I'm here\" next to it.", flush=True)
+            await asyncio.sleep(place_minutes * 60)
+            continue
         await ask(f"Wait 5 seconds, tap \"I'm here\" for Stage {name}. When it says Placed, press Return. ")
     walker.where = lambda: PLACES["A"]
     while True:
@@ -189,6 +259,7 @@ async def steps(walker):
         print("The first set starts about 5 minutes after Start, or at 08:00 for an early-morning walk. "
               "Check the time on the phone.")
     walker.worst_gap = 0.0
+    walker.on_walk = True
     walker.where = lambda: position((datetime.now() - start).total_seconds() / 60)
     end = start + timedelta(minutes=END_MIN)
     print(f"Lock the phone and leave it until {end:%H:%M}. Keep the cable in and this window open.")
@@ -198,10 +269,30 @@ async def steps(walker):
     await ask("Done. Unlock, open Plursky, tap Copy results, then press Return to give the phone its real location back. ")
 
 
+async def walk(walker, place_minutes=None):
+    sending = asyncio.create_task(walker.run())
+    walking = asyncio.create_task(steps(walker, place_minutes))
+    try:
+        await asyncio.wait({sending, walking}, return_when=asyncio.FIRST_COMPLETED)
+        if sending.done():
+            print(f"\n{sending.result()}")
+            return 1
+        walking.result()
+        return 0
+    finally:
+        walking.cancel()
+        sending.cancel()
+        await asyncio.wait({sending})
+        if walker.sent:
+            print("The phone is back on its real location." if walker.cleared else
+                  "Couldn't put the real location back. Plug in and run this with --clear, or restart the phone.")
+
+
 async def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--simulator", metavar="UDID")
     ap.add_argument("--print", action="store_true", dest="show")
+    ap.add_argument("--place-minutes", type=float, metavar="N", help="stay N minutes at each stage instead of waiting for Return")
     ap.add_argument("--clear", action="store_true", help="give the phone its real location back, and stop")
     args = ap.parse_args()
     if args.show:
@@ -211,31 +302,20 @@ async def main():
 
     awake = subprocess.Popen(["caffeinate", "-i"]) if sys.platform == "darwin" else None
     try:
-        async with (simulator(args.simulator) if args.simulator else phone()) as target:
-            if args.clear:
-                await target.clear()
-                print("The phone is back on its real location.")
-                return 0
-            walker = Walker(target)
-            sending = asyncio.create_task(walker.run())
-            walking = asyncio.create_task(steps(walker))
+        connect = (lambda: simulator(args.simulator)) if args.simulator else phone
+        if args.clear:
             try:
-                await asyncio.wait({sending, walking}, return_when=asyncio.FIRST_COMPLETED)
-                if sending.done():
-                    print(f"\nLost the phone ({type(sending.exception()).__name__}), so this walk doesn't count. "
-                          "Check the cable, run this with --clear, and start again.")
-                    walking.cancel()
-                    return 1
-                walking.result()
-            finally:
-                sending.cancel()
-                await asyncio.wait({sending})
-                with contextlib.suppress(Exception):
-                    await asyncio.wait_for(target.clear(), 10)
+                async with connect() as target:
+                    await target.clear()
+            except NoPhone as e:
+                print(e)
+                return 1
+            print("The phone is back on its real location.")
+            return 0
+        return await walk(Walker(connect), args.place_minutes)
     finally:
         if awake:
             awake.terminate()
-    return 0
 
 
 if __name__ == "__main__":

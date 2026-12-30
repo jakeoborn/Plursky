@@ -149,7 +149,7 @@ try {
     check(m.view && m.view.w <= 900, `1440 artist: the artist page sits in the column (${m.view && m.view.w})`);
     check(m.docOverflow <= 1, `1440 artist: nothing scrolls sideways`);
     await shot(page, 'wide-dark-artist');
-    // The pinned clock is after EDC, so the rail's tabs are Today / Lineup /
+    // The pinned clock is after EDC, so the rail's tabs are Home / Lineup /
     // Memories / Me; Memories is the one that is not the screen underneath.
     await page.locator('.ps-tabbar button.ps-tab', { hasText: 'Memories' }).first().click();
     await sleep(700);
@@ -157,8 +157,8 @@ try {
     check(/tab=memories/.test(m.search) && !/artist=/.test(m.search), `1440 artist: the rail's Memories leaves the artist page (${m.search})`);
     await page.locator('.ps-rail-all').click();
     await sleep(900);
-    const landed = await page.evaluate(() => !document.querySelector('.ps-tabbar') && location.search === '');
-    check(landed, 'All festivals in the rail goes to the festival list');
+    const landed = await page.evaluate(() => !!document.querySelector('.ps-tabbar') && !!document.querySelector('[data-home-find]') && /tab=find/.test(location.search));
+    check(landed, 'Find a festival in the rail opens the festival list, rail still there');
     m = await measure(page);
     check(m.view && m.view.w <= 900 && m.docOverflow <= 1, `1440 festival list: a centred column with no sideways scroll (${m.view && m.view.w})`);
     await shot(page, 'wide-dark-festivals');

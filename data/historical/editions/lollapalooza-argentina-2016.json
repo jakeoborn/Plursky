@@ -5,7 +5,7 @@
  "year": 2016,
  "timezone": "America/Argentina/Buenos_Aires",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,162 +18,35 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lollapalooza-argentina-2016:main-stage-1",
+   "name": "Main Stage 1"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:main-stage-2",
+   "name": "Main Stage 2"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:alternative",
+   "name": "Alternative"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:perry-s",
+   "name": "Perry's"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "lollapalooza-argentina-2016:eminem",
-   "name": "Eminem",
-   "key": "eminem",
+   "id": "lollapalooza-argentina-2016:sig-ragga",
+   "name": "Sig Ragga",
+   "key": "sig-ragga",
    "performers": [
-    "eminem"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:jack-u",
-   "name": "Jack Ü",
-   "key": "jack-u",
-   "performers": [
-    "jack-u"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:tame-impala",
-   "name": "Tame Impala",
-   "key": "tame-impala",
-   "performers": [
-    "tame-impala"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:zedd",
-   "name": "Zedd",
-   "key": "zedd",
-   "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:of-monsters-and-men",
-   "name": "Of Monsters and Men",
-   "key": "of-monsters-and-men",
-   "performers": [
-    "of-monsters-and-men"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:twenty-one-pilots",
-   "name": "Twenty One Pilots",
-   "key": "twenty-one-pilots",
-   "performers": [
-    "twenty-one-pilots"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:illya-kuryaki-and-the-valderramas",
-   "name": "Illya Kuryaki & The Valderramas",
-   "key": "illya-kuryaki-and-the-valderramas",
-   "performers": [
-    "illya-kuryaki-and-the-valderramas"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:halsey",
-   "name": "Halsey",
-   "key": "halsey",
-   "performers": [
-    "halsey"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:jungle",
-   "name": "Jungle",
-   "key": "jungle",
-   "performers": [
-    "jungle"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:albert-hammond-jr",
-   "name": "Albert Hammond Jr",
-   "key": "albert-hammond-jr",
-   "performers": [
-    "albert-hammond-jr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:walk-the-moon",
-   "name": "WALK THE MOON",
-   "key": "walk-the-moon",
-   "performers": [
-    "walk-the-moon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sig-ragga"
    ]
   },
   {
@@ -182,167 +55,30 @@
    "key": "eagles-of-death-metal",
    "performers": [
     "eagles-of-death-metal"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:sig-ragga",
-   "name": "Sig Ragga",
-   "key": "sig-ragga",
+   "id": "lollapalooza-argentina-2016:jungle",
+   "name": "Jungle",
+   "key": "jungle",
    "performers": [
-    "sig-ragga"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jungle"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:duke-dumont",
-   "name": "Duke Dumont",
-   "key": "duke-dumont",
+   "id": "lollapalooza-argentina-2016:of-monsters-and-men",
+   "name": "Of Monsters and Men",
+   "key": "of-monsters-and-men",
    "performers": [
-    "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "of-monsters-and-men"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:the-joy-formidable",
-   "name": "The Joy Formidable",
-   "key": "the-joy-formidable",
+   "id": "lollapalooza-argentina-2016:eminem",
+   "name": "Eminem",
+   "key": "eminem",
    "performers": [
-    "the-joy-formidable"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:meteoros",
-   "name": "Meteoros",
-   "key": "meteoros",
-   "performers": [
-    "meteoros"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:seeed",
-   "name": "SEEED",
-   "key": "seeed",
-   "performers": [
-    "seeed"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:gramatik",
-   "name": "Gramatik",
-   "key": "gramatik",
-   "performers": [
-    "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:jack-novak",
-   "name": "Jack Novak",
-   "key": "jack-novak",
-   "performers": [
-    "jack-novak"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:el-kuelgue",
-   "name": "El Kuelgue",
-   "key": "el-kuelgue",
-   "performers": [
-    "el-kuelgue"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:zuker",
-   "name": "Zuker",
-   "key": "zuker",
-   "performers": [
-    "zuker"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:solimano-live",
-   "name": "Solimano Live",
-   "key": "solimano-live",
-   "performers": [
-    "solimano-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:eric-mandarina",
-   "name": "Eric Mandarina",
-   "key": "eric-mandarina",
-   "performers": [
-    "eric-mandarina"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:frane-y-la-faktor-band",
-   "name": "Frane y la Faktor Band",
-   "key": "frane-y-la-faktor-band",
-   "performers": [
-    "frane-y-la-faktor-band"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "eminem"
    ]
   },
   {
@@ -351,219 +87,158 @@
    "key": "stone-giant",
    "performers": [
     "stone-giant"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:florence-the-machine",
-   "name": "Florence + The Machine",
-   "key": "florence-the-machine",
+   "id": "lollapalooza-argentina-2016:meteoros",
+   "name": "Meteoros",
+   "key": "meteoros",
    "performers": [
-    "florence-the-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "meteoros"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:mumford-and-sons",
-   "name": "Mumford & Sons",
-   "key": "mumford-and-sons",
+   "id": "lollapalooza-argentina-2016:walk-the-moon",
+   "name": "WALK THE MOON",
+   "key": "walk-the-moon",
    "performers": [
-    "mumford-and-sons"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "walk-the-moon"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:noel-gallagher-s-high-flying-birds",
-   "name": "Noel Gallagher’s High Flying Birds",
-   "key": "noel-gallagher-s-high-flying-birds",
+   "id": "lollapalooza-argentina-2016:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
    "performers": [
-    "noel-gallagher-s-high-flying-birds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "twenty-one-pilots"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:brandon-flowers",
-   "name": "Brandon Flowers",
-   "key": "brandon-flowers",
+   "id": "lollapalooza-argentina-2016:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
    "performers": [
-    "brandon-flowers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tame-impala"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
+   "id": "lollapalooza-argentina-2016:jack-u",
+   "name": "Jack Ü",
+   "key": "jack-u",
    "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jack-u"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:die-antwoord",
-   "name": "Die Antwoord",
-   "key": "die-antwoord",
+   "id": "lollapalooza-argentina-2016:eric-mandarina",
+   "name": "Eric Mandarina",
+   "key": "eric-mandarina",
    "performers": [
-    "die-antwoord"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "eric-mandarina"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:babasonicos",
-   "name": "Babasónicos",
-   "key": "babasonicos",
+   "id": "lollapalooza-argentina-2016:el-kuelgue",
+   "name": "El Kuelgue",
+   "key": "el-kuelgue",
    "performers": [
-    "babasonicos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "el-kuelgue"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:alabama-shakes",
-   "name": "Alabama Shakes",
-   "key": "alabama-shakes",
+   "id": "lollapalooza-argentina-2016:seeed",
+   "name": "SEEED",
+   "key": "seeed",
    "performers": [
-    "alabama-shakes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "seeed"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:marina-and-the-diamonds",
-   "name": "Marina & the Diamonds",
-   "key": "marina-and-the-diamonds",
+   "id": "lollapalooza-argentina-2016:the-joy-formidable",
+   "name": "The Joy Formidable",
+   "key": "the-joy-formidable",
    "performers": [
-    "marina-and-the-diamonds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-joy-formidable"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:odesza",
-   "name": "ODESZA",
-   "key": "odesza",
+   "id": "lollapalooza-argentina-2016:albert-hammond-jr",
+   "name": "Albert Hammond Jr",
+   "key": "albert-hammond-jr",
    "performers": [
-    "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "albert-hammond-jr"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:bad-religion",
-   "name": "Bad Religion",
-   "key": "bad-religion",
+   "id": "lollapalooza-argentina-2016:halsey",
+   "name": "Halsey",
+   "key": "halsey",
    "performers": [
-    "bad-religion"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "halsey"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:ghost",
-   "name": "GHOST",
-   "key": "ghost",
+   "id": "lollapalooza-argentina-2016:illya-kuryaki-and-the-valderramas",
+   "name": "Illya Kuryaki & The Valderramas",
+   "key": "illya-kuryaki-and-the-valderramas",
    "performers": [
-    "ghost"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "illya-kuryaki-and-the-valderramas"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:rl-grime",
-   "name": "RL Grime",
-   "key": "rl-grime",
+   "id": "lollapalooza-argentina-2016:frane-y-la-faktor-band",
+   "name": "Frane y la Faktor Band",
+   "key": "frane-y-la-faktor-band",
    "performers": [
-    "rl-grime"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "frane-y-la-faktor-band"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:zeds-dead",
-   "name": "Zeds Dead",
-   "key": "zeds-dead",
+   "id": "lollapalooza-argentina-2016:solimano-live",
+   "name": "Solimano Live",
+   "key": "solimano-live",
    "performers": [
-    "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "solimano-live"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
+   "id": "lollapalooza-argentina-2016:zuker",
+   "name": "Zuker",
+   "key": "zuker",
    "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "zuker"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:carajo",
-   "name": "Carajo",
-   "key": "carajo",
+   "id": "lollapalooza-argentina-2016:jack-novak",
+   "name": "Jack Novak",
+   "key": "jack-novak",
    "performers": [
-    "carajo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jack-novak"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:gramatik",
+   "name": "Gramatik",
+   "key": "gramatik",
+   "performers": [
+    "gramatik"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
    ]
   },
   {
@@ -572,102 +247,38 @@
    "key": "eruca-sativa",
    "performers": [
     "eruca-sativa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:boom-boom-kid",
-   "name": "Boom Boom Kid",
-   "key": "boom-boom-kid",
+   "id": "lollapalooza-argentina-2016:carajo",
+   "name": "Carajo",
+   "key": "carajo",
    "performers": [
-    "boom-boom-kid"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "carajo"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:vintage-trouble",
-   "name": "Vintage Trouble",
-   "key": "vintage-trouble",
+   "id": "lollapalooza-argentina-2016:alabama-shakes",
+   "name": "Alabama Shakes",
+   "key": "alabama-shakes",
    "performers": [
-    "vintage-trouble"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "alabama-shakes"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:matthew-koma",
-   "name": "Matthew Koma",
-   "key": "matthew-koma",
+   "id": "lollapalooza-argentina-2016:noel-gallagher-s-high-flying-birds",
+   "name": "Noel Gallagher’s High Flying Birds",
+   "key": "noel-gallagher-s-high-flying-birds",
    "performers": [
-    "matthew-koma"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "noel-gallagher-s-high-flying-birds"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2016:leo-garcia",
-   "name": "Leo Garcia",
-   "key": "leo-garcia",
+   "id": "lollapalooza-argentina-2016:florence-the-machine",
+   "name": "Florence + The Machine",
+   "key": "florence-the-machine",
    "performers": [
-    "leo-garcia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:los-espiritus",
-   "name": "Los Espíritus",
-   "key": "los-espiritus",
-   "performers": [
-    "los-espiritus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:festa-bros",
-   "name": "Festa Bros",
-   "key": "festa-bros",
-   "performers": [
-    "festa-bros"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2016:villa-diamante",
-   "name": "Villa Diamante",
-   "key": "villa-diamante",
-   "performers": [
-    "villa-diamante"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "florence-the-machine"
    ]
   },
   {
@@ -676,25 +287,635 @@
    "key": "juan-ingaramo",
    "performers": [
     "juan-ingaramo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:vintage-trouble",
+   "name": "Vintage Trouble",
+   "key": "vintage-trouble",
+   "performers": [
+    "vintage-trouble"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:ghost",
+   "name": "GHOST",
+   "key": "ghost",
+   "performers": [
+    "ghost"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:brandon-flowers",
+   "name": "Brandon Flowers",
+   "key": "brandon-flowers",
+   "performers": [
+    "brandon-flowers"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:mumford-and-sons",
+   "name": "Mumford & Sons",
+   "key": "mumford-and-sons",
+   "performers": [
+    "mumford-and-sons"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:los-espiritus",
+   "name": "Los Espíritus",
+   "key": "los-espiritus",
+   "performers": [
+    "los-espiritus"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:boom-boom-kid",
+   "name": "Boom Boom Kid",
+   "key": "boom-boom-kid",
+   "performers": [
+    "boom-boom-kid"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:bad-religion",
+   "name": "Bad Religion",
+   "key": "bad-religion",
+   "performers": [
+    "bad-religion"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:marina-and-the-diamonds",
+   "name": "Marina and the Diamonds",
+   "key": "marina-and-the-diamonds",
+   "performers": [
+    "marina-and-the-diamonds"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:babasonicos",
+   "name": "Babasónicos",
+   "key": "babasonicos",
+   "performers": [
+    "babasonicos"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:villa-diamante",
+   "name": "Villa Diamante",
+   "key": "villa-diamante",
+   "performers": [
+    "villa-diamante"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:festa-bros",
+   "name": "Festa Bros",
+   "key": "festa-bros",
+   "performers": [
+    "festa-bros"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:leo-garcia",
+   "name": "Leo Garcia",
+   "key": "leo-garcia",
+   "performers": [
+    "leo-garcia"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:matthew-koma",
+   "name": "Matthew Koma",
+   "key": "matthew-koma",
+   "performers": [
+    "matthew-koma"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:die-antwoord",
+   "name": "Die Antwoord",
+   "key": "die-antwoord",
+   "performers": [
+    "die-antwoord"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2016:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-1:1315:sig-ragga",
+   "artistId": "lollapalooza-argentina-2016:sig-ragga",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-1:1515:eagles-of-death-metal",
+   "artistId": "lollapalooza-argentina-2016:eagles-of-death-metal",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-1:1715:jungle",
+   "artistId": "lollapalooza-argentina-2016:jungle",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-1:1915:of-monsters-and-men",
+   "artistId": "lollapalooza-argentina-2016:of-monsters-and-men",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-1:2200:eminem",
+   "artistId": "lollapalooza-argentina-2016:eminem",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-2:1230:stone-giant",
+   "artistId": "lollapalooza-argentina-2016:stone-giant",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-2:1415:meteoros",
+   "artistId": "lollapalooza-argentina-2016:meteoros",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-2:1615:walk-the-moon",
+   "artistId": "lollapalooza-argentina-2016:walk-the-moon",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-2:1815:twenty-one-pilots",
+   "artistId": "lollapalooza-argentina-2016:twenty-one-pilots",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-2:2030:tame-impala",
+   "artistId": "lollapalooza-argentina-2016:tame-impala",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:main-stage-2:2330:jack-u",
+   "artistId": "lollapalooza-argentina-2016:jack-u",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:alternative:1230:eric-mandarina",
+   "artistId": "lollapalooza-argentina-2016:eric-mandarina",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:alternative:1315:el-kuelgue",
+   "artistId": "lollapalooza-argentina-2016:el-kuelgue",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:alternative:1445:seeed",
+   "artistId": "lollapalooza-argentina-2016:seeed",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:alternative:1615:the-joy-formidable",
+   "artistId": "lollapalooza-argentina-2016:the-joy-formidable",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:alternative:1745:albert-hammond-jr",
+   "artistId": "lollapalooza-argentina-2016:albert-hammond-jr",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:alternative:1915:halsey",
+   "artistId": "lollapalooza-argentina-2016:halsey",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:alternative:2100:illya-kuryaki-and-the-valderramas",
+   "artistId": "lollapalooza-argentina-2016:illya-kuryaki-and-the-valderramas",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:perry-s:1315:frane-y-la-faktor-band",
+   "artistId": "lollapalooza-argentina-2016:frane-y-la-faktor-band",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:perry-s:1400:solimano-live",
+   "artistId": "lollapalooza-argentina-2016:solimano-live",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:perry-s:1500:zuker",
+   "artistId": "lollapalooza-argentina-2016:zuker",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:perry-s:1615:jack-novak",
+   "artistId": "lollapalooza-argentina-2016:jack-novak",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:perry-s:1730:gramatik",
+   "artistId": "lollapalooza-argentina-2016:gramatik",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:perry-s:2015:duke-dumont",
+   "artistId": "lollapalooza-argentina-2016:duke-dumont",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:perry-s:2200:zedd",
+   "artistId": "lollapalooza-argentina-2016:zedd",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-1:1315:eruca-sativa",
+   "artistId": "lollapalooza-argentina-2016:eruca-sativa",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-1:1515:carajo",
+   "artistId": "lollapalooza-argentina-2016:carajo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-1:1700:alabama-shakes",
+   "artistId": "lollapalooza-argentina-2016:alabama-shakes",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-1:1915:noel-gallagher-s-high-flying-birds",
+   "artistId": "lollapalooza-argentina-2016:noel-gallagher-s-high-flying-birds",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-1:2200:florence-the-machine",
+   "artistId": "lollapalooza-argentina-2016:florence-the-machine",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-1",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-2:1230:juan-ingaramo",
+   "artistId": "lollapalooza-argentina-2016:juan-ingaramo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-2:1400:vintage-trouble",
+   "artistId": "lollapalooza-argentina-2016:vintage-trouble",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-2:1600:ghost",
+   "artistId": "lollapalooza-argentina-2016:ghost",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-2:1800:brandon-flowers",
+   "artistId": "lollapalooza-argentina-2016:brandon-flowers",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-2:2030:mumford-and-sons",
+   "artistId": "lollapalooza-argentina-2016:mumford-and-sons",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:main-stage-2:2330:kaskade",
+   "artistId": "lollapalooza-argentina-2016:kaskade",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:main-stage-2",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:alternative:1315:los-espiritus",
+   "artistId": "lollapalooza-argentina-2016:los-espiritus",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:alternative:1445:boom-boom-kid",
+   "artistId": "lollapalooza-argentina-2016:boom-boom-kid",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:alternative:1615:odesza",
+   "artistId": "lollapalooza-argentina-2016:odesza",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:alternative:1745:bad-religion",
+   "artistId": "lollapalooza-argentina-2016:bad-religion",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:alternative:1915:marina-and-the-diamonds",
+   "artistId": "lollapalooza-argentina-2016:marina-and-the-diamonds",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:alternative:2100:babasonicos",
+   "artistId": "lollapalooza-argentina-2016:babasonicos",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:alternative",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:perry-s:1315:villa-diamante",
+   "artistId": "lollapalooza-argentina-2016:villa-diamante",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:perry-s:1400:festa-bros",
+   "artistId": "lollapalooza-argentina-2016:festa-bros",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:perry-s:1500:leo-garcia",
+   "artistId": "lollapalooza-argentina-2016:leo-garcia",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:perry-s:1615:matthew-koma",
+   "artistId": "lollapalooza-argentina-2016:matthew-koma",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:perry-s:1730:a-trak",
+   "artistId": "lollapalooza-argentina-2016:a-trak",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:perry-s:2015:rl-grime",
+   "artistId": "lollapalooza-argentina-2016:rl-grime",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:perry-s:2200:die-antwoord",
+   "artistId": "lollapalooza-argentina-2016:die-antwoord",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:perry-s",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d1:no-set-time-found:billed:flosstradamus",
+   "artistId": "lollapalooza-argentina-2016:flosstradamus",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-argentina-2016:d2:no-set-time-found:billed:zeds-dead",
+   "artistId": "lollapalooza-argentina-2016:zeds-dead",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.lollapaloozaar.com/lineup-2016-diario/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "schedule_graphic",
+   "site": "indiehoy.com",
+   "url": "https://indiehoy.com/noticias/lollapalooza-argentina-2016-estos-los-horarios/",
+   "title": "Lollapalooza Argentina 2016: Estos son los horarios",
+   "publisher": "Indie Hoy",
+   "published": "2016-03-04",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
+   "scope": "full",
+   "sha256": "07816846972120ce9528dc3ba68816508539a5247268bc44c849a83302708908",
+   "bytes": 1956,
+   "image": {
+    "url": "https://indiehoy.com/wp-content/uploads/2016/03/horarios.jpg",
+    "width": 840,
+    "height": 840
+   },
+   "reads": [
+    {
+     "at": "2026-12-29T21:22:08Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:32:53Z",
+     "zoom": 2.2
+    }
+   ],
+   "read2Sha256": "0ef06f1d3ff09d1493936e7f22f596c54ab678c89cd9f4ddd568016b4361d49f",
+   "heldOut": "Flosstradamus on Friday and Zeds Dead on Saturday have unclear times and are not listed with one."
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20160318163434/http://www.lollapaloozaar.com/lineup-2016-diario/",
-    "captureTimestamp": "20160318163434",
-    "sha256": "bb6491b4c248b07d8a33c70dbcaf373c19866a000b3f3f3fa471838918945013"
+    "page": "schedule",
+    "url": "https://indiehoy.com/noticias/lollapalooza-argentina-2016-estos-los-horarios/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "07816846972120ce9528dc3ba68816508539a5247268bc44c849a83302708908"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "lollapaloozaar.com",
+    "url": "https://web.archive.org/web/20160318163434/http://www.lollapaloozaar.com/lineup-2016-diario/",
+    "title": "Lineup 2016 por día | Lollapalooza Argentina 2016",
+    "publisher": "lollapaloozaar.com",
+    "archivedAt": "2016-03-18",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "bb6491b4c248b07d8a33c70dbcaf373c19866a000b3f3f3fa471838918945013"
+   },
+   "acts": 2
+  }
  }
 }

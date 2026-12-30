@@ -4,28 +4,34 @@
     "name": "Time Warp Germany 2010",
     "year": 2010,
     "timezone": "Europe/Berlin",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-03-27",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "time-warp-2011": {
     "festivalId": "time-warp",
     "name": "Time Warp Germany 2011",
     "year": 2011,
     "timezone": "Europe/Berlin",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-04-02",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "time-warp-2026": {
     "festivalId": "time-warp",
@@ -128,6 +134,62 @@
     "dates": [
       [
         "2023-04-01",
+        "Saturday"
+      ]
+    ]
+  },
+  "time-warp-2015": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2015",
+    "year": 2015,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2015-04-05",
+        "Sunday"
+      ]
+    ]
+  },
+  "time-warp-2016": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2016",
+    "year": 2016,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2016-04-02",
+        "Saturday"
+      ]
+    ]
+  },
+  "time-warp-2017": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2017",
+    "year": 2017,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2017-04-01",
+        "Saturday"
+      ]
+    ]
+  },
+  "time-warp-2019": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2019",
+    "year": 2019,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2019-04-06",
         "Saturday"
       ]
     ]

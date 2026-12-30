@@ -1,22 +1,56 @@
 {
   "id": "bumbershoot-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "ultra5280.com",
-    "url": "https://www.ultra5280.com/music/2019/6/22/bumbershoot-day-lineups-announced",
-    "title": "Bumbershoot Day Lineups Announced",
-    "publisher": "Ultra5280",
-    "published": "2019-06-22",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "brooklynvegan.com",
+    "url": "https://www.brooklynvegan.com/bumbershoot-2019-announces-set-times/",
+    "title": "Bumbershoot 2019 announces set times",
+    "publisher": "BrooklynVegan",
+    "published": "2019-08-09",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "e5967d2f7775191ac4a5b9ff0f1903df853e847bf8194b19a30084a465ed0a2f",
-    "bytes": 2538
+    "sha256": "cd6f62f19c12b7255d0b9d29bc141ec5dbdbe104659794a4706b1a1621e0e467",
+    "bytes": 2708,
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0521/6023/3669/files/bumbershoot-2019-friday.jpg?v=1787821336",
+        "width": 960,
+        "height": 960
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0521/6023/3669/files/bumbershoot-2019-saturday.jpg?v=1787821336",
+        "width": 960,
+        "height": 960
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0521/6023/3669/files/bumbershoot-2019-sunday.jpg?v=1787821336",
+        "width": 960,
+        "height": 960
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:28:20Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:36:34Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "e799e1b422c4efb183142417fc902249713cde5910df69ee6cab7ffe067b3509",
+    "heldOut": "Lizzo and Alina Baraz cancelled, and Hippie Sabotage moved to another stage on Friday; their first times are not listed."
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +61,107 @@
     "evidence": "https://www.seattletimes.com/entertainment/music/review-bumbershoots-youth-movement-takes-center-stage-during-pivotal-rollercoaster-year/",
     "published": "2019-09-02"
   },
-  "note": "A Denver music blog's post of the music lineup as announced on 22 June 2019; its day headings were images, so no days are given. Later changes are not shown: Lizzo, added for Friday in July, cancelled on the day, and Alina Baraz dropped out. The unnamed act (*****), comedy and the five silent-disco billings are left out.",
-  "verified": {
-    "billings": 62,
-    "inSourceText": true
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "ultra5280.com",
+        "url": "https://www.ultra5280.com/music/2019/6/22/bumbershoot-day-lineups-announced",
+        "title": "Bumbershoot Day Lineups Announced",
+        "publisher": "Ultra5280",
+        "published": "2019-06-22",
+        "fetchedAt": "2026-12-29",
+        "fetchedVia": "curl",
+        "scope": "full",
+        "sha256": "886757e2e6d163e947d43bd7813ba4890535bf479ecef16401b349d131e755ca",
+        "bytes": 4165
+      },
+      "dates": "2019-08-30..2019-09-01",
+      "sheetSha256": "a6d759b44d5fd040ac481dd06329d54ae0dd1711777b0562472c8ff2e230d36c"
+    },
+    "acts": [
+      {
+        "billing": "Hippie Sabotage",
+        "day": 1
+      },
+      {
+        "billing": "Alina Baraz",
+        "day": 1
+      },
+      {
+        "billing": "Madison Beer",
+        "day": 1
+      }
+    ]
   },
-  "stageOrder": [],
-  "dropped": []
+  "verified": {
+    "billings": 64,
+    "inSourceText": true,
+    "sets": 64
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Fisher Green Stage",
+    "Mural Amphitheatre",
+    "MoPOP Stage",
+    "Silent Disco",
+    "No set time found"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "DJ Onyxx vs Night Audit",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "hherb vs Vitaman B",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Web vs Coltan Johnson",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Lowsh vs Faraday",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Hex Cougar",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "No set time found",
+      "start": "",
+      "end": null,
+      "billing": "Alina Baraz",
+      "category": "did-not-play",
+      "reason": "Alina Baraz dropped out before the festival."
+    }
+  ]
 }

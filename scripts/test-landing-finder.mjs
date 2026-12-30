@@ -1,13 +1,13 @@
-// test-landing-finder.mjs: General Home's "where and when" finder.
+// test-landing-finder.mjs: Find a festival, by month and by region.
 //
 // Jake 2026-12-08: picking a festival meant scrolling ~80 rows. The finder
-// (landing.jsx LandingFinder) groups festivals still to come by region and by
-// start month. This gate holds it to the registry:
+// (home-hub.jsx FindFestivalScreen, ?tab=find) groups festivals still to come
+// by region and by start month. This gate holds it to the registry:
 //   · every festival maps to a named region (none drop to "Elsewhere"),
 //   · the region chips and the month chips each add up to "Everywhere",
-//   · tapping a region (chip or map pin) lists exactly that many festivals,
-//     each of them in that region, and "Show all" brings the full list back,
-//   · the world map draws, and nothing pans sideways at 320 / 393 / 1280.
+//   · tapping a region lists exactly that many festivals, each of them in that
+//     region, and "Everywhere" brings the full list back,
+//   · marking one "going" sticks, and nothing pans sideways at 320 / 393 / 1280.
 // Mutation: a festival with no region field and an unreadable location must
 // surface as "Elsewhere" in its own chip, never vanish.
 import { chromium } from "playwright";
@@ -41,32 +41,27 @@ try {
     if (init) await ctx.addInitScript(init);
     const page = await ctx.newPage();
     const errors = []; page.on("pageerror", e => errors.push(e.message));
-    await page.goto(BASE, { waitUntil: "domcontentloaded" });
+    await page.goto(`${BASE}?tab=find`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector("[data-landing-finder]", { timeout: 60000 });
     await page.clock.runFor(500);
     return { ctx, page, errors };
   };
-  const num = s => +(String(s).match(/·\s*(\d+)/) || [])[1];
 
   for (const [w, h] of [[320, 700], [393, 852], [1280, 900]]) {
     const tag = `${w}px`;
     const { ctx, page, errors } = await open(w, h);
     const s = await page.evaluate(() => ({
       unread: FESTIVALS_REGISTRY.filter(f => _festivalRegion(f) === "other").map(f => f.config.id),
-      regions: [...document.querySelectorAll("[data-landing-region]")].map(b => ({ id: b.getAttribute("data-landing-region"), t: b.textContent })),
-      months: [...document.querySelectorAll("[data-landing-month]")].map(b => b.textContent),
-      every: [...document.querySelectorAll('[data-landing-finder] [role="group"][aria-label="Region"] button')][0]?.textContent || "",
-      pins: document.querySelectorAll("[data-landing-pin]").length,
-      dots: (document.querySelector("[data-landing-world] path")?.getAttribute("d") || "").length,
+      regions: [...document.querySelectorAll("[data-landing-region]")].map(b => ({ id: b.getAttribute("data-landing-region"), n: +b.dataset.n })),
+      months: [...document.querySelectorAll("[data-landing-month]")].map(b => +b.dataset.n),
+      every: [...document.querySelectorAll('[data-landing-finder] [role="group"][aria-label="Region"] button')][0]?.dataset.n,
       hscroll: document.documentElement.scrollWidth > innerWidth,
     }));
-    const every = num(s.every);
+    const every = +s.every;
     check(s.unread.length === 0, `${tag}: every festival has a named region (unread: ${s.unread.join(", ") || "none"})`);
     check(every > 0, `${tag}: "Everywhere" counts the festivals to come (${s.every})`);
-    check(s.regions.reduce((n, r) => n + num(r.t), 0) === every, `${tag}: region chips add up to Everywhere (${s.regions.map(r => r.t).join(" | ")})`);
-    check(s.months.reduce((n, m) => n + num(m), 0) === every, `${tag}: month chips add up to Everywhere (${s.months.join(" | ")})`);
-    check(s.pins === s.regions.length, `${tag}: one map pin per region chip (${s.pins} pins, ${s.regions.length} chips)`);
-    check(s.dots > 5000, `${tag}: the dotted world draws (${s.dots} chars of path)`);
+    check(s.regions.reduce((n, r) => n + r.n, 0) === every, `${tag}: region chips add up to Everywhere (${s.regions.map(r => `${r.id} ${r.n}`).join(" | ")})`);
+    check(s.months.reduce((n, m) => n + m, 0) === every, `${tag}: month chips add up to Everywhere (${s.months.join(" | ")})`);
     check(!s.hscroll, `${tag}: no sideways pan`);
 
     // Each region, through its chip: exactly that many rows, all in that region.
@@ -77,23 +72,26 @@ try {
         const rows = [...document.querySelectorAll("[data-landing-row]")].map(x => x.getAttribute("data-landing-row"));
         const upcoming = rows.filter(rid => { const f = FESTIVALS_REGISTRY.find(e => e.config.id === rid); const ph = _festivalPhase(f, Date.now()); return ph === "live" || ph === "upcoming"; });
         const off = rows.filter(rid => _festivalRegion(FESTIVALS_REGISTRY.find(e => e.config.id === rid)) !== id);
-        return { upcoming: upcoming.length, off, summary: document.querySelector("[data-landing-filter-summary]")?.textContent || "" };
+        return { upcoming: upcoming.length, off, on: document.querySelector(`[data-landing-region="${id}"]`).getAttribute("aria-pressed") };
       }, r.id);
-      check(got.upcoming === num(r.t), `${tag}: ${r.id}: lists ${num(r.t)} festivals to come (${got.upcoming})`);
+      check(got.upcoming === r.n, `${tag}: ${r.id}: lists ${r.n} festivals to come (${got.upcoming})`);
       check(got.off.length === 0, `${tag}: ${r.id}: lists nothing from another region (${got.off.join(", ") || "none"})`);
-      check(/Show all/.test(got.summary), `${tag}: ${r.id}: says what is filtered and offers Show all ("${got.summary}")`);
+      check(got.on === "true", `${tag}: ${r.id}: its chip reads as on`);
     }
-    // The map pin does the same as its chip, and Show all restores everything.
-    const first = s.regions[0];
-    await page.click('button:has-text("Show all")');
-    await page.click(`[data-landing-pin="${first.id}"]`);
+    // Everywhere brings back every festival that has not ended.
+    await page.click('[data-landing-finder] [aria-label="Region"] button');
     await page.clock.runFor(200);
-    const viaPin = await page.$$eval("[data-landing-row]", rs => rs.length);
-    await page.click('button:has-text("Show all")');
-    await page.clock.runFor(200);
-    const restored = await page.evaluate(() => ({ rows: document.querySelectorAll("[data-landing-row]").length, all: FESTIVALS_REGISTRY.length }));
-    check(viaPin > 0 && viaPin < restored.rows, `${tag}: the ${first.id} map pin filters like its chip (${viaPin} of ${restored.rows})`);
-    check(restored.rows === restored.all, `${tag}: Show all lists every festival again (${restored.rows} of ${restored.all})`);
+    const restored = await page.evaluate(() => ({ rows: document.querySelectorAll("[data-landing-row]").length, all: FESTIVALS_REGISTRY.filter(f => _festivalPhase(f, Date.now()) !== "ended").length }));
+    check(restored.rows === restored.all && restored.rows > 40, `${tag}: Everywhere lists every festival to come (${restored.rows} of ${restored.all})`);
+    // The corner marks it; the mark survives a reload.
+    const mark = page.locator("[data-landing-row] [data-home-mark]").nth(1), id = (await mark.getAttribute("data-home-mark")).slice(3);
+    await mark.click(); await page.reload({ waitUntil: "domcontentloaded" }); await page.waitForSelector("[data-landing-finder]", { timeout: 60000 });
+    check(await page.getAttribute(`[data-home-mark="id:${id}"]`, "aria-pressed") === "true", `${tag}: ${id} stays marked as going after a reload`);
+    // The other list: past festivals, marked with a year.
+    await page.click('[data-home-mode="been"]');
+    await page.click('[data-home-mark="been:ultra-miami"]');
+    const been = await page.evaluate(() => ({ years: JSON.parse(localStorage.getItem("plursky_been_festivals_v1") || "{}").years, ask: !!document.querySelector('[data-home-years="ultra-miami"] [aria-pressed="true"]') }));
+    check(been.ask && been.years?.["ultra-miami"]?.length === 1, `${tag}: I've been marks Ultra Miami's last year and asks which years (${JSON.stringify(been)})`);
     check(errors.length === 0, `${tag}: no page errors (${errors.slice(0, 2).join(" | ")})`);
     await ctx.close();
   }
@@ -112,11 +110,11 @@ try {
     await page.waitForSelector("[data-landing-finder]", { timeout: 60000 });
     await page.clock.runFor(500);
     const m = await page.evaluate(() => ({
-      other: document.querySelector('[data-landing-region="other"]')?.textContent || "",
+      other: document.querySelector('[data-landing-region="other"]')?.dataset.n || "",
       unread: FESTIVALS_REGISTRY.filter(f => _festivalRegion(f) === "other").map(f => f.config.id),
     }));
     check(m.unread.includes("sziget-2027"), `mutation: a festival with no region reads as Elsewhere (${m.unread.join(", ") || "none"})`);
-    check(/Elsewhere · 1/.test(m.other), `mutation: Elsewhere gets its own counted chip ("${m.other}")`);
+    check(m.other === "1", `mutation: Elsewhere gets its own counted chip ("${m.other}")`);
     await ctx.close();
   }
   await browser.close();
@@ -124,4 +122,4 @@ try {
   check(false, `finder: ${String(e.message || e).split("\n")[0]}`);
 } finally { server.kill(); }
 if (failed) { console.log(`  ✗ landing finder: ${checks - failed}/${checks} checks`); process.exit(1); }
-console.log(`  ✓ landing finder: ${checks} checks (regions and months add up, every region filters to itself, the map pin matches its chip, Show all restores; mutation caught)`);
+console.log(`  ✓ landing finder: ${checks} checks (regions and months add up, every region filters to itself, Everywhere restores, going and been marks stick; mutation caught)`);

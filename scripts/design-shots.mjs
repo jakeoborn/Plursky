@@ -71,15 +71,15 @@ try {
   const LAND = { plursky_landing_migrated_v1: '1' };
 
   // ── The landing ─────────────────────────────────────────────────────────
-  for (const [scheme, stops] of [['dark', [0, 1, 2, 3, 4]], ['light', [0, 1, 2, 3, 4, 5, 6, 7]]]) {
+  for (const [scheme, stops] of [['dark', [0, 1]], ['light', [0, 1]]]) {
     const { ctx, page } = await open(browser, BASE, { width: 393, height: 852, scheme, init: LAND });
-    if (!(await page.$('[data-landing-print]'))) { bad++; console.log(`  ✗ landing ${scheme}: did not mount`); }
-    for (const i of stops) { await scrollTo(page, '[data-landing-print]', i * 760); await shot(page, `landing-393-${scheme}-${i}`); }
+    if (!(await page.$('[data-home-hub]'))) { bad++; console.log(`  ✗ landing ${scheme}: did not mount`); }
+    for (const i of stops) { await scrollTo(page, '[data-home-hub]', i * 760); await shot(page, `landing-393-${scheme}-${i}`); }
     await ctx.close();
   }
   {
     const { ctx, page } = await open(browser, BASE, { width: 1440, height: 900, scheme: 'dark', init: LAND });
-    for (const i of [0, 1, 2]) { await scrollTo(page, '[data-landing-print]', i * 820); await shot(page, `landing-1440-dark-${i}`); }
+    for (const i of [0]) { await scrollTo(page, '[data-home-hub]', i * 820); await shot(page, `landing-1440-dark-${i}`); }
     await ctx.close();
   }
   {

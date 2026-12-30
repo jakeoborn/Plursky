@@ -248,9 +248,6 @@ export const EDITIONS = {
   // It draws each act as a block on an hour axis and prints no time, so the
   // edition is a lineup: day and area per act. Friday is The Gathering at the
   // Blue; Sunday's Closing is drawn across the areas, so its acts carry no area.
-  "defqon1-2013": { festivalId: "defqon1", name: "Defqon.1 2013", year: 2013,
-    timezone: "Europe/Amsterdam", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2013-06-21", "Friday"], ["2013-06-22", "Saturday"], ["2013-06-23", "Sunday"]] },
   // Defqon.1 2014: the festival's own timetable (defqon1.nl/nl/timetable/,
   // format "defqon-logos", defqon-logos-schedule.mjs), one page for the whole
   // weekend, one box per area and day, captured six weeks after it. Friday
@@ -686,26 +683,6 @@ export const EDITIONS = {
   // the night only until it has happened, so those lineups are as printed
   // shortly before it. 2020 was canceled (COVID); no archived lineup page
   // of 2010 or 2011 was found.
-  "time-warp-2015": { festivalId: "time-warp", name: "Time Warp Germany 2015", year: 2015,
-    timezone: "Europe/Berlin", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2015-04-05", "Sunday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 3 April 2015, two days before the festival. Late changes after that day are not shown.",
-      source: "https://web.archive.org/web/20150403145418/http://www.time-warp.de/germany/line-up/index_eng.html" }] },
-  "time-warp-2016": { festivalId: "time-warp", name: "Time Warp Germany 2016", year: 2016,
-    timezone: "Europe/Berlin", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2016-04-02", "Saturday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 16 March 2016, 17 days before the festival. Late changes after that day are not shown.",
-      source: "https://web.archive.org/web/20160316151418/http://www.time-warp.de/germany/line-up/index_eng.html" }] },
-  "time-warp-2017": { festivalId: "time-warp", name: "Time Warp Germany 2017", year: 2017,
-    timezone: "Europe/Berlin", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2017-04-01", "Saturday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 3 March 2017, four weeks before the festival. Late changes after that day are not shown.",
-      source: "https://web.archive.org/web/20170303114714/http://www.time-warp.de/germany/line-up?utm_source=e_mail&utm_medium=newsletter&utm_campaign=lineup1" }] },
-  "time-warp-2019": { festivalId: "time-warp", name: "Time Warp Germany 2019", year: 2019,
-    timezone: "Europe/Berlin", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2019-04-06", "Saturday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 31 March 2019, six days before the festival. Late changes after that day are not shown.",
-      source: "https://web.archive.org/web/20190331170135/https://www.time-warp.de/germany/lineup/index_eng.html" }] },
   // 2021: the autumn "Two Days / One Stage" edition, after the spring date
   // was postponed (COVID).
   "time-warp-2021": { festivalId: "time-warp", name: "Time Warp Germany 2021", year: 2021,
@@ -763,9 +740,6 @@ export const EDITIONS = {
   // extract-lollabr-lineup.mjs), each read from the last capture taken before
   // or during the festival. The site header (or the title) prints the run with
   // its year; each list is headed by its day.
-  "lollapalooza-argentina-2016": { festivalId: "lollapalooza-argentina", name: "Lollapalooza Argentina 2016", year: 2016,
-    timezone: "America/Argentina/Buenos_Aires", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2016-03-18", "Friday"], ["2016-03-19", "Saturday"]] },
   // Lollapalooza Chile 2017 and 2019 and Argentina 2019: the festivals' own
   // schedule grids (lollapaloozacl.com/horario/, /horarios/,
   // lollapaloozaar.com/horarios/), the same C3 page as ACL's and Lolla's
@@ -906,9 +880,6 @@ export const EDITIONS = {
   // Lineup only: these editions' set-times pages were never archived, so the
   // library carries their official lineup page (billing, and the day and
   // stage it printed) and no times (extract-insomniac-lineup.mjs).
-  "nocturnal-wonderland-2023": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2023", year: 2023,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2023-09-16", "Saturday"], ["2023-09-17", "Sunday"]] },
   // HARD Summer 2012: the festival's own home page (hardfest.com/hardsummer/,
   // format "hard-wp", hard-wp-schedule.mjs), captured after the festival. It
   // draws both days as a grid, one column per stage, each set a block with a
@@ -974,9 +945,6 @@ export const EDITIONS = {
   "escape-halloween-2015": { festivalId: "escape-halloween", name: "Escape Halloween 2015", year: 2015,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-10-30", "Friday"], ["2015-10-31", "Saturday"]] },
-  "nocturnal-wonderland-2015": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2015", year: 2015,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2015-09-04", "Friday"], ["2015-09-05", "Saturday"], ["2015-09-06", "Sunday"]] },
   "beyond-wonderland-socal-2016": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2016", year: 2016,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2016-03-18", "Friday"], ["2016-03-19", "Saturday"]] },

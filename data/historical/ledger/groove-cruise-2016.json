@@ -1,22 +1,95 @@
 {
   "id": "groove-cruise-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "groovecruisechris.com",
-    "url": "https://www.groovecruisechris.com/official-lineup-for-groove-cruise-miami-2016-announced/",
-    "title": "Official Lineup for Groove Cruise Miami 2016 Announced",
-    "publisher": "Groove Cruise Chris",
-    "published": "2015-12-08",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "edmtunes.com",
+    "url": "https://www.edmtunes.com/2016/01/18/groove-cruise-2016-set-times/",
+    "title": "Groove Cruise Releases 2016 Set Times",
+    "publisher": "EDMTunes",
+    "published": "2016-01-18",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "a28fc3a3d7e9e4b7c85e7487fd412c6167d2ecd5f0fd3f3228ca8af7aa93bff9",
-    "bytes": 1350
+    "sha256": "6ad317901c60a93b15c666b46cb987eb0aa1f936b32ebede3d22d74ae57d9cec",
+    "bytes": 3814,
+    "images": [
+      {
+        "url": "https://i1332.photobucket.com/albums/w608/PeterByun/GrooveCruise2016Friday_zps5nwlwo7l.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "url": "https://i1332.photobucket.com/albums/w608/PeterByun/GrooveCruise2016Saturday_zpsazgt22ag.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "url": "https://i1332.photobucket.com/albums/w608/PeterByun/GrooveCruise2016Sunday_zpsgw7qlqoz.jpg",
+        "width": 600,
+        "height": 600
+      },
+      {
+        "url": "https://i1332.photobucket.com/albums/w608/PeterByun/GrooveCruise2016Monday_zps5ba6wdga.jpg",
+        "width": 600,
+        "height": 600
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:57:17Z",
+        "zoom": 2.7
+      },
+      {
+        "at": "2026-12-29T21:59:23Z",
+        "zoom": 4
+      }
+    ],
+    "read2Sha256": "5eeadad3c5ca745bdd6d252dc27991b6de4e25aaa86c94d8fe0213e54de8bafb",
+    "heldOut": "Three Main Pool sunrise sets run into the next day's music, so they are given here: Boris, Saturday 7 to 10 AM, Cocodrills, Sunday 7 to 11 AM, and Stefano Noferini, Monday 7:30 to 10 AM. Mynga and Sydney Blu on Friday, Sebjak on Saturday and Shannon Williams on Sunday also played the Atrium at times that are unclear, so those sets are not listed. Bam Bam Buddha, Corporate Slackrs and Nova were billed, but no set time was found for them."
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday",
+      "4": "Monday"
+    },
+    "heldOutRows": [
+      {
+        "reading": 1,
+        "artist": "Mynga",
+        "day": "1",
+        "stage": "Atrium",
+        "start": "20:30",
+        "end": "21:30"
+      },
+      {
+        "reading": 1,
+        "artist": "Sydney Blu",
+        "day": "1",
+        "stage": "Atrium",
+        "start": "23:30",
+        "end": "00:30"
+      },
+      {
+        "reading": 1,
+        "artist": "Sebjak",
+        "day": "2",
+        "stage": "Atrium",
+        "start": "22:00",
+        "end": "23:30"
+      },
+      {
+        "reading": 1,
+        "artist": "Shannon Williams",
+        "day": "3",
+        "stage": "Atrium",
+        "start": "18:00",
+        "end": "20:00"
+      }
+    ]
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +100,22 @@
     "evidence": "https://dancingastronaut.com/2016/02/groove-cruise-miami-review/",
     "published": "2016-02-03"
   },
-  "note": "Fan blog post (not run by the organizers) printing the full alphabetical lineup announced in December 2015 as one run-on list in capitals, with no days; names given in ordinary case and split at the alphabetical boundaries. Saved text trimmed of ticket, discount-code and later-sailing paragraphs.",
+  "emptyDays": [
+    "2016-01-26"
+  ],
   "verified": {
-    "billings": 57,
-    "inSourceText": true
+    "billings": 64,
+    "inSourceText": true,
+    "sets": 103
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Main Pool",
+    "Theater",
+    "Great Outdoors",
+    "Atrium",
+    "Casino",
+    "Bingo Beach",
+    "Underground"
+  ],
   "dropped": []
 }

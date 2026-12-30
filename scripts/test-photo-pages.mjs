@@ -137,12 +137,13 @@ const jobs = {
   async story(width) {
     const tag = `first run @${width}`, { page, settle, done } = await open(`?f=${EDC}`, { width, at: '2026-05-10T18:00:00Z', more: { onboarded: '' } });
     const dlg = page.locator('[role=dialog][aria-label="Welcome to Plursky"]');
-    await dlg.getByRole('button', { name: 'Continue on the web' }).click(); await settle(1);
-    for (const n of [1, 3]) {
-      await dlg.getByRole('button', { name: /^Continue/ }).click(); await settle(1);
-      await page.waitForFunction(n => document.querySelectorAll('img[alt$="set card"]').length >= n, n, { timeout: 20000 });
-      const r = await page.evaluate(() => { const c = document.querySelector('.onb-card>div,.onb-fan>div').getBoundingClientRect(), b = document.querySelector('.onb-story').getBoundingClientRect(), go = [...document.querySelectorAll('.onb-story button')].pop().getBoundingClientRect(); return { share: c.width / b.width, top: c.top - b.top, go: b.bottom - go.bottom, pan: document.documentElement.scrollWidth - innerWidth }; });
-      ok(r.share > (n === 1 ? .7 : .45) && r.top >= 40 && r.go >= 0 && r.pan <= 0, `${tag}: page with ${n} card(s) ${JSON.stringify(r)}`);
+    ok(await dlg.locator('.hh-sun').evaluate(i => i.complete && i.naturalWidth > 0), `${tag}: the welcome picture draws`);
+    await dlg.locator('[data-onb-start]').click(); await dlg.locator('[data-home-mark]').first().waitFor({ timeout: 20000 });
+    for (const pg of ['been', 'going']) {
+      if (pg === 'going') { await dlg.locator('[data-onb-next]').click(); } await settle(1);
+      await page.waitForFunction(() => { const t = [...document.querySelectorAll('[role=dialog] .hh-tile img')].slice(0, 6); return t.length === 6 && t.every(i => i.complete && i.naturalWidth); }, null, { timeout: 20000 });
+      const r = await page.evaluate(() => { const go = document.querySelector('.hh-foot2 .hh-cta').getBoundingClientRect(), n = document.querySelectorAll('[role=dialog] .hh-tile').length; return { n, go: innerHeight - go.bottom, pan: document.documentElement.scrollWidth - innerWidth }; });
+      ok(r.n >= 12 && r.go >= 0 && r.pan <= 0, `${tag}: ${pg} page ${JSON.stringify(r)}`);
     }
     await done(tag);
   },

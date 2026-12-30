@@ -373,5 +373,48 @@
         "Saturday"
       ]
     ]
+  },
+  "defqon1-2013": {
+    "festivalId": "defqon1",
+    "name": "Defqon.1 2013",
+    "year": 2013,
+    "timezone": "Europe/Amsterdam",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2013-06-21",
+        "Friday"
+      ],
+      [
+        "2013-06-22",
+        "Saturday"
+      ],
+      [
+        "2013-06-23",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "N-Vitral (Live)": "N-Virtual",
+        "AOF (Live)": "Art of Fighters"
+      }
+    },
+    "sharedBills": {
+      "stages": [
+        "Blue",
+        "Red"
+      ],
+      "why": "The Friday opening, the Saturday night party and the Sunday closing are printed with one time for the whole bill, so it is when the bill starts, not when each act played."
+    },
+    "billingSpellings": {
+      "Furian": "Furyan",
+      "Dymystic": "Dimystic",
+      "Phunky Dlight": "Phunky Delight",
+      "Seizure": "Sei2ure"
+    },
+    "billingSpellingsWhy": "The timetable misspells four acts by a letter or two; the lineup bills them as spelled here."
   }
 }

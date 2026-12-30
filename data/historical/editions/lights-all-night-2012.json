@@ -5,7 +5,7 @@
  "year": 2012,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -29,55 +29,25 @@
    "name": "Main Stage"
   },
   {
-   "id": "lights-all-night-2012:the-hanger",
-   "name": "The Hanger"
+   "id": "lights-all-night-2012:hanger-stage",
+   "name": "Hanger Stage"
   },
   {
-   "id": "lights-all-night-2012:the-club-lan",
-   "name": "The Club @ LAN"
+   "id": "lights-all-night-2012:club-lan",
+   "name": "Club @ LAN"
+  },
+  {
+   "id": "lights-all-night-2012:fountain-stage",
+   "name": "Fountain Stage"
   }
  ],
  "artists": [
   {
-   "id": "lights-all-night-2012:tiesto",
-   "name": "Tiesto",
-   "key": "tiesto",
+   "id": "lights-all-night-2012:griz",
+   "name": "Griz",
+   "key": "griz",
    "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2012:avicii",
-   "name": "Avicii",
-   "key": "avicii",
-   "performers": [
-    "avicii"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2012:zedd",
-   "name": "Zedd",
-   "key": "zedd",
-   "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "griz"
    ]
   },
   {
@@ -86,96 +56,30 @@
    "key": "alvin-risk",
    "performers": [
     "alvin-risk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:griz",
-   "name": "Griz",
-   "key": "griz",
+   "id": "lights-all-night-2012:zedd",
+   "name": "Zedd",
+   "key": "zedd",
    "performers": [
-    "griz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "zedd"
    ]
   },
   {
-   "id": "lights-all-night-2012:flux-pavilion",
-   "name": "Flux Pavilion",
-   "key": "flux-pavilion",
+   "id": "lights-all-night-2012:avicii",
+   "name": "Avicii",
+   "key": "avicii",
    "performers": [
-    "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "avicii"
    ]
   },
   {
-   "id": "lights-all-night-2012:markus-schulz",
-   "name": "Markus Schulz",
-   "key": "markus-schulz",
+   "id": "lights-all-night-2012:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
    "performers": [
-    "markus-schulz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2012:feed-me",
-   "name": "Feed Me",
-   "key": "feed-me",
-   "performers": [
-    "feed-me"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2012:madeon",
-   "name": "Madeon",
-   "key": "madeon",
-   "performers": [
-    "madeon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2012:nobody-beats-the-drum",
-   "name": "Nobody Beats the Drum",
-   "key": "nobody-beats-the-drum",
-   "performers": [
-    "nobody-beats-the-drum"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "tiesto"
    ]
   },
   {
@@ -184,54 +88,70 @@
    "key": "rhythm-monks",
    "performers": [
     "rhythm-monks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:mord-fustang",
-   "name": "Mord Fustang",
-   "key": "mord-fustang",
+   "id": "lights-all-night-2012:nobody-beats-the-drum",
+   "name": "Nobody Beats the Drum",
+   "key": "nobody-beats-the-drum",
    "performers": [
-    "mord-fustang"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "nobody-beats-the-drum"
    ]
   },
   {
-   "id": "lights-all-night-2012:cookie-monsta",
-   "name": "Cookie Monsta",
-   "key": "cookie-monsta",
+   "id": "lights-all-night-2012:madeon",
+   "name": "Madeon",
+   "key": "madeon",
    "performers": [
-    "cookie-monsta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "madeon"
    ]
   },
   {
-   "id": "lights-all-night-2012:funtcase",
-   "name": "Funtcase",
-   "key": "funtcase",
+   "id": "lights-all-night-2012:feed-me",
+   "name": "Feed Me",
+   "key": "feed-me",
    "performers": [
-    "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "feed-me"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:paul-basic",
+   "name": "Paul Basic",
+   "key": "paul-basic",
+   "performers": [
+    "paul-basic"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:govinda",
+   "name": "Govinda",
+   "key": "govinda",
+   "performers": [
+    "govinda"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:walden",
+   "name": "Walden",
+   "key": "walden",
+   "performers": [
+    "walden"
    ]
   },
   {
@@ -240,82 +160,94 @@
    "key": "popeska",
    "performers": [
     "popeska"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:bassnectar",
-   "name": "Bassnectar",
-   "key": "bassnectar",
+   "id": "lights-all-night-2012:funtcase",
+   "name": "Funtcase",
+   "key": "funtcase",
    "performers": [
-    "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "funtcase"
    ]
   },
   {
-   "id": "lights-all-night-2012:clavin-harris",
-   "name": "Clavin Harris",
-   "key": "clavin-harris",
+   "id": "lights-all-night-2012:cookie-monsta",
+   "name": "Cookie Monsta",
+   "key": "cookie-monsta",
    "performers": [
-    "clavin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "cookie-monsta"
    ]
   },
   {
-   "id": "lights-all-night-2012:a-trak",
-   "name": "A-trak",
-   "key": "a-trak",
+   "id": "lights-all-night-2012:mord-fustang",
+   "name": "Mord Fustang",
+   "key": "mord-fustang",
    "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "mord-fustang"
    ]
   },
   {
-   "id": "lights-all-night-2012:tommy-trash",
-   "name": "Tommy Trash",
-   "key": "tommy-trash",
+   "id": "lights-all-night-2012:billy-the-kid",
+   "name": "Billy the Kid",
+   "key": "billy-the-kid",
    "performers": [
-    "tommy-trash"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "billy-the-kid"
    ]
   },
   {
-   "id": "lights-all-night-2012:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
+   "id": "lights-all-night-2012:space-jesus",
+   "name": "Space Jesus",
+   "key": "space-jesus",
    "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "space-jesus"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:raging-pandas",
+   "name": "Raging Pandas",
+   "key": "raging-pandas",
+   "performers": [
+    "raging-pandas"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:de-la-vaughan",
+   "name": "De la Vaughan",
+   "key": "de-la-vaughan",
+   "performers": [
+    "de-la-vaughan"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:skrause",
+   "name": "skrause",
+   "key": "skrause",
+   "performers": [
+    "skrause"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:gamma",
+   "name": "Gamma",
+   "key": "gamma",
+   "performers": [
+    "gamma"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:andrew-parsons",
+   "name": "Andrew Parsons",
+   "key": "andrew-parsons",
+   "performers": [
+    "andrew-parsons"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:exceed",
+   "name": "Exceed",
+   "key": "exceed",
+   "performers": [
+    "exceed"
    ]
   },
   {
@@ -324,82 +256,46 @@
    "key": "keys-n-krates",
    "performers": [
     "keys-n-krates"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:alesso",
-   "name": "Alesso",
-   "key": "alesso",
+   "id": "lights-all-night-2012:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
    "performers": [
-    "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "adventure-club"
    ]
   },
   {
-   "id": "lights-all-night-2012:zeds-dead",
-   "name": "Zeds Dead",
-   "key": "zeds-dead",
+   "id": "lights-all-night-2012:tommy-trash",
+   "name": "Tommy Trash",
+   "key": "tommy-trash",
    "performers": [
-    "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "tommy-trash"
    ]
   },
   {
-   "id": "lights-all-night-2012:gareth-emery",
-   "name": "Gareth Emery",
-   "key": "gareth-emery",
+   "id": "lights-all-night-2012:a-trak",
+   "name": "A-trak",
+   "key": "a-trak",
    "performers": [
-    "gareth-emery"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "a-trak"
    ]
   },
   {
-   "id": "lights-all-night-2012:bingo-players",
-   "name": "Bingo Players",
-   "key": "bingo-players",
+   "id": "lights-all-night-2012:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
    "performers": [
-    "bingo-players"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "calvin-harris"
    ]
   },
   {
-   "id": "lights-all-night-2012:nervo",
-   "name": "Nervo",
-   "key": "nervo",
+   "id": "lights-all-night-2012:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
    "performers": [
-    "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "bassnectar"
    ]
   },
   {
@@ -408,54 +304,54 @@
    "key": "la-riots",
    "performers": [
     "la-riots"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:supervision",
-   "name": "Supervision",
-   "key": "supervision",
+   "id": "lights-all-night-2012:nervo",
+   "name": "Nervo",
+   "key": "nervo",
    "performers": [
-    "supervision"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "nervo"
    ]
   },
   {
-   "id": "lights-all-night-2012:white-panda",
-   "name": "White Panda",
-   "key": "white-panda",
+   "id": "lights-all-night-2012:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
    "performers": [
-    "white-panda"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "bingo-players"
    ]
   },
   {
-   "id": "lights-all-night-2012:doorly",
-   "name": "Doorly",
-   "key": "doorly",
+   "id": "lights-all-night-2012:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
    "performers": [
-    "doorly"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "gareth-emery"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:afrolicious",
+   "name": "Afrolicious",
+   "key": "afrolicious",
+   "performers": [
+    "afrolicious"
    ]
   },
   {
@@ -464,68 +360,102 @@
    "key": "at-dawn-we-rage",
    "performers": [
     "at-dawn-we-rage"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:axwell",
-   "name": "Axwell",
-   "key": "axwell",
+   "id": "lights-all-night-2012:doorly",
+   "name": "Doorly",
+   "key": "doorly",
    "performers": [
-    "axwell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "doorly"
    ]
   },
   {
-   "id": "lights-all-night-2012:ghostland-observatory",
-   "name": "Ghostland Observatory",
-   "key": "ghostland-observatory",
+   "id": "lights-all-night-2012:white-panda",
+   "name": "White Panda",
+   "key": "white-panda",
    "performers": [
-    "ghostland-observatory"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "white-panda"
    ]
   },
   {
-   "id": "lights-all-night-2012:diplo",
-   "name": "Diplo",
-   "key": "diplo",
+   "id": "lights-all-night-2012:otto-knows",
+   "name": "Otto Knows",
+   "key": "otto-knows",
    "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "otto-knows"
    ]
   },
   {
-   "id": "lights-all-night-2012:sander-van-doorn",
-   "name": "Sander Van Doorn",
-   "key": "sander-van-doorn",
+   "id": "lights-all-night-2012:coyote-kisses",
+   "name": "Coyote Kisses",
+   "key": "coyote-kisses",
    "performers": [
-    "sander-van-doorn"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
+    "coyote-kisses"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:supervision",
+   "name": "Supervision",
+   "key": "supervision",
+   "performers": [
+    "supervision"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:mikey-rodge",
+   "name": "Mikey Rodge",
+   "key": "mikey-rodge",
+   "performers": [
+    "mikey-rodge"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:joe-vega",
+   "name": "Joe Vega",
+   "key": "joe-vega",
+   "performers": [
+    "joe-vega"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:psymbionic",
+   "name": "Psymbionic",
+   "key": "psymbionic",
+   "performers": [
+    "psymbionic"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:jayfresh",
+   "name": "JayFresh",
+   "key": "jayfresh",
+   "performers": [
+    "jayfresh"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:black-market-pharmacy",
+   "name": "Black Market Pharmacy",
+   "key": "black-market-pharmacy",
+   "performers": [
+    "black-market-pharmacy"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:gunslinger",
+   "name": "Gunslinger",
+   "key": "gunslinger",
+   "performers": [
+    "gunslinger"
    ]
   },
   {
@@ -534,54 +464,62 @@
    "key": "break-science",
    "performers": [
     "break-science"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:main-stage"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:nero",
-   "name": "Nero",
-   "key": "nero",
+   "id": "lights-all-night-2012:krewella",
+   "name": "Krewella",
+   "key": "krewella",
    "performers": [
-    "nero"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "krewella"
    ]
   },
   {
-   "id": "lights-all-night-2012:12th-planet",
-   "name": "12th Planet",
-   "key": "12th-planet",
+   "id": "lights-all-night-2012:sander-van-doorn",
+   "name": "Sander Van Doorn",
+   "key": "sander-van-doorn",
    "performers": [
-    "12th-planet"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "sander-van-doorn"
    ]
   },
   {
-   "id": "lights-all-night-2012:3lau",
-   "name": "3Lau",
-   "key": "3lau",
+   "id": "lights-all-night-2012:ghostland-observatory",
+   "name": "Ghostland Observatory",
+   "key": "ghostland-observatory",
    "performers": [
-    "3lau"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
+    "ghostland-observatory"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:axwell",
+   "name": "Axwell",
+   "key": "axwell",
+   "performers": [
+    "axwell"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:wick-it-the-instigator",
+   "name": "Wick-it The Instigator",
+   "key": "wick-it-the-instigator",
+   "performers": [
+    "wick-it-the-instigator"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:baauer",
+   "name": "Baauer",
+   "key": "baauer",
+   "performers": [
+    "baauer"
    ]
   },
   {
@@ -590,68 +528,54 @@
    "key": "figure",
    "performers": [
     "figure"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-hanger"
-    }
    ]
   },
   {
-   "id": "lights-all-night-2012:crizzly",
-   "name": "Crizzly",
-   "key": "crizzly",
+   "id": "lights-all-night-2012:3lau",
+   "name": "3Lau",
+   "key": "3lau",
    "performers": [
-    "crizzly"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "3lau"
    ]
   },
   {
-   "id": "lights-all-night-2012:minnensota",
-   "name": "Minnensota",
-   "key": "minnensota",
+   "id": "lights-all-night-2012:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
    "performers": [
-    "minnensota"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "12th-planet"
    ]
   },
   {
-   "id": "lights-all-night-2012:archnemesis",
-   "name": "Archnemesis",
-   "key": "archnemesis",
+   "id": "lights-all-night-2012:nero",
+   "name": "Nero",
+   "key": "nero",
    "performers": [
-    "archnemesis"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "nero"
    ]
   },
   {
-   "id": "lights-all-night-2012:abakus",
-   "name": "Abakus",
-   "key": "abakus",
+   "id": "lights-all-night-2012:afk",
+   "name": "AFK",
+   "key": "afk",
    "performers": [
-    "abakus"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+    "afk"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:d-v-s",
+   "name": "D.V.S.",
+   "key": "d-v-s",
+   "performers": [
+    "d-v-s"
    ]
   },
   {
@@ -660,38 +584,782 @@
    "key": "play-n-skillz",
    "performers": [
     "play-n-skillz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lights-all-night-2012:the-club-lan"
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:abakus",
+   "name": "Abakus",
+   "key": "abakus",
+   "performers": [
+    "abakus"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:archnemesis",
+   "name": "Archnemesis",
+   "key": "archnemesis",
+   "performers": [
+    "archnemesis"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:minnesota",
+   "name": "Minnesota",
+   "key": "minnesota",
+   "performers": [
+    "minnesota"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:omair-mirza",
+   "name": "Omair Mirza",
+   "key": "omair-mirza",
+   "performers": [
+    "omair-mirza"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:brede",
+   "name": "Brede",
+   "key": "brede",
+   "performers": [
+    "brede"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:wizard",
+   "name": "Wizard",
+   "key": "wizard",
+   "performers": [
+    "wizard"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:bobby-duque",
+   "name": "Bobby Duque",
+   "key": "bobby-duque",
+   "performers": [
+    "bobby-duque"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:redeye",
+   "name": "Redeye",
+   "key": "redeye",
+   "performers": [
+    "redeye"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:wishfm",
+   "name": "WishFM",
+   "key": "wishfm",
+   "performers": [
+    "wishfm"
+   ]
+  },
+  {
+   "id": "lights-all-night-2012:blixaboy",
+   "name": "Blixaboy",
+   "key": "blixaboy",
+   "performers": [
+    "blixaboy"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lights-all-night-2012:d1:main-stage:1600:griz",
+   "artistId": "lights-all-night-2012:griz",
+   "day": 1,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:main-stage:1715:alvin-risk",
+   "artistId": "lights-all-night-2012:alvin-risk",
+   "day": 1,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "lights-all-night-2012:d1:main-stage:1845:zedd",
+   "artistId": "lights-all-night-2012:zedd",
+   "day": 1,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:main-stage:2015:avicii",
+   "artistId": "lights-all-night-2012:avicii",
+   "day": 1,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:main-stage:2215:tiesto",
+   "artistId": "lights-all-night-2012:tiesto",
+   "day": 1,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "22:15",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:hanger-stage:1600:rhythm-monks",
+   "artistId": "lights-all-night-2012:rhythm-monks",
+   "day": 1,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "lights-all-night-2012:d1:hanger-stage:1700:nobody-beats-the-drum",
+   "artistId": "lights-all-night-2012:nobody-beats-the-drum",
+   "day": 1,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:hanger-stage:1815:madeon",
+   "artistId": "lights-all-night-2012:madeon",
+   "day": 1,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2012:d1:hanger-stage:1930:feed-me",
+   "artistId": "lights-all-night-2012:feed-me",
+   "day": 1,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:hanger-stage:2100:markus-schulz",
+   "artistId": "lights-all-night-2012:markus-schulz",
+   "day": 1,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2012:d1:hanger-stage:2230:flux-pavilion",
+   "artistId": "lights-all-night-2012:flux-pavilion",
+   "day": 1,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:club-lan:1600:paul-basic",
+   "artistId": "lights-all-night-2012:paul-basic",
+   "day": 1,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:club-lan:1700:govinda",
+   "artistId": "lights-all-night-2012:govinda",
+   "day": 1,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:club-lan:1800:walden",
+   "artistId": "lights-all-night-2012:walden",
+   "day": 1,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:club-lan:1900:popeska",
+   "artistId": "lights-all-night-2012:popeska",
+   "day": 1,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:club-lan:2000:funtcase",
+   "artistId": "lights-all-night-2012:funtcase",
+   "day": 1,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2012:d1:club-lan:2115:cookie-monsta",
+   "artistId": "lights-all-night-2012:cookie-monsta",
+   "day": 1,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2012:d1:club-lan:2230:mord-fustang",
+   "artistId": "lights-all-night-2012:mord-fustang",
+   "day": 1,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:1600:billy-the-kid",
+   "artistId": "lights-all-night-2012:billy-the-kid",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:1700:space-jesus",
+   "artistId": "lights-all-night-2012:space-jesus",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:1800:raging-pandas",
+   "artistId": "lights-all-night-2012:raging-pandas",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:1900:de-la-vaughan",
+   "artistId": "lights-all-night-2012:de-la-vaughan",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:2000:skrause",
+   "artistId": "lights-all-night-2012:skrause",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:2100:gamma",
+   "artistId": "lights-all-night-2012:gamma",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:2200:andrew-parsons",
+   "artistId": "lights-all-night-2012:andrew-parsons",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "22:00",
+   "end": "22:45"
+  },
+  {
+   "id": "lights-all-night-2012:d1:fountain-stage:2300:exceed",
+   "artistId": "lights-all-night-2012:exceed",
+   "day": 1,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:main-stage:1600:keys-n-krates",
+   "artistId": "lights-all-night-2012:keys-n-krates",
+   "day": 2,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "lights-all-night-2012:d2:main-stage:1700:adventure-club",
+   "artistId": "lights-all-night-2012:adventure-club",
+   "day": 2,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:main-stage:1815:tommy-trash",
+   "artistId": "lights-all-night-2012:tommy-trash",
+   "day": 2,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2012:d2:main-stage:1930:a-trak",
+   "artistId": "lights-all-night-2012:a-trak",
+   "day": 2,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2012:d2:main-stage:2100:calvin-harris",
+   "artistId": "lights-all-night-2012:calvin-harris",
+   "day": 2,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2012:d2:main-stage:2230:bassnectar",
+   "artistId": "lights-all-night-2012:bassnectar",
+   "day": 2,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:hanger-stage:1600:la-riots",
+   "artistId": "lights-all-night-2012:la-riots",
+   "day": 2,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:hanger-stage:1715:nervo",
+   "artistId": "lights-all-night-2012:nervo",
+   "day": 2,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lights-all-night-2012:d2:hanger-stage:1830:bingo-players",
+   "artistId": "lights-all-night-2012:bingo-players",
+   "day": 2,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2012:d2:hanger-stage:1945:gareth-emery",
+   "artistId": "lights-all-night-2012:gareth-emery",
+   "day": 2,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:hanger-stage:2115:zeds-dead",
+   "artistId": "lights-all-night-2012:zeds-dead",
+   "day": 2,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2012:d2:hanger-stage:2230:alesso",
+   "artistId": "lights-all-night-2012:alesso",
+   "day": 2,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:1600:afrolicious",
+   "artistId": "lights-all-night-2012:afrolicious",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:1700:at-dawn-we-rage",
+   "artistId": "lights-all-night-2012:at-dawn-we-rage",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:1800:doorly",
+   "artistId": "lights-all-night-2012:doorly",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:1900:white-panda",
+   "artistId": "lights-all-night-2012:white-panda",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:2000:otto-knows",
+   "artistId": "lights-all-night-2012:otto-knows",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:2100:coyote-kisses",
+   "artistId": "lights-all-night-2012:coyote-kisses",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:2200:supervision",
+   "artistId": "lights-all-night-2012:supervision",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:club-lan:2300:tritonal",
+   "artistId": "lights-all-night-2012:tritonal",
+   "day": 2,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d2:fountain-stage:1800:mikey-rodge",
+   "artistId": "lights-all-night-2012:mikey-rodge",
+   "day": 2,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2012:d2:fountain-stage:1900:joe-vega",
+   "artistId": "lights-all-night-2012:joe-vega",
+   "day": 2,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "lights-all-night-2012:d2:fountain-stage:2000:psymbionic",
+   "artistId": "lights-all-night-2012:psymbionic",
+   "day": 2,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2012:d2:fountain-stage:2100:jayfresh",
+   "artistId": "lights-all-night-2012:jayfresh",
+   "day": 2,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2012:d2:fountain-stage:2200:black-market-pharmacy",
+   "artistId": "lights-all-night-2012:black-market-pharmacy",
+   "day": 2,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "22:00",
+   "end": "22:45"
+  },
+  {
+   "id": "lights-all-night-2012:d2:fountain-stage:2300:gunslinger",
+   "artistId": "lights-all-night-2012:gunslinger",
+   "day": 2,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:main-stage:1600:break-science",
+   "artistId": "lights-all-night-2012:break-science",
+   "day": 3,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:main-stage:1705:krewella",
+   "artistId": "lights-all-night-2012:krewella",
+   "day": 3,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "17:05",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:main-stage:1800:sander-van-doorn",
+   "artistId": "lights-all-night-2012:sander-van-doorn",
+   "day": 3,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:main-stage:1930:ghostland-observatory",
+   "artistId": "lights-all-night-2012:ghostland-observatory",
+   "day": 3,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:main-stage:2115:diplo",
+   "artistId": "lights-all-night-2012:diplo",
+   "day": 3,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:main-stage:2300:axwell",
+   "artistId": "lights-all-night-2012:axwell",
+   "day": 3,
+   "stageId": "lights-all-night-2012:main-stage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2012:d3:hanger-stage:1600:wick-it-the-instigator",
+   "artistId": "lights-all-night-2012:wick-it-the-instigator",
+   "day": 3,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "lights-all-night-2012:d3:hanger-stage:1700:baauer",
+   "artistId": "lights-all-night-2012:baauer",
+   "day": 3,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:hanger-stage:1815:figure",
+   "artistId": "lights-all-night-2012:figure",
+   "day": 3,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:hanger-stage:2000:3lau",
+   "artistId": "lights-all-night-2012:3lau",
+   "day": 3,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2012:d3:hanger-stage:2145:12th-planet",
+   "artistId": "lights-all-night-2012:12th-planet",
+   "day": 3,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:hanger-stage:2315:nero",
+   "artistId": "lights-all-night-2012:nero",
+   "day": 3,
+   "stageId": "lights-all-night-2012:hanger-stage",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:1600:afk",
+   "artistId": "lights-all-night-2012:afk",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:1700:herobust",
+   "artistId": "lights-all-night-2012:herobust",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:1800:d-v-s",
+   "artistId": "lights-all-night-2012:d-v-s",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:1900:play-n-skillz",
+   "artistId": "lights-all-night-2012:play-n-skillz",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:2000:abakus",
+   "artistId": "lights-all-night-2012:abakus",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:2100:archnemesis",
+   "artistId": "lights-all-night-2012:archnemesis",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:2215:minnesota",
+   "artistId": "lights-all-night-2012:minnesota",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2012:d3:club-lan:2330:crizzly",
+   "artistId": "lights-all-night-2012:crizzly",
+   "day": 3,
+   "stageId": "lights-all-night-2012:club-lan",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2012:d3:fountain-stage:1800:omair-mirza",
+   "artistId": "lights-all-night-2012:omair-mirza",
+   "day": 3,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:fountain-stage:1900:brede",
+   "artistId": "lights-all-night-2012:brede",
+   "day": 3,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:fountain-stage:2000:wizard",
+   "artistId": "lights-all-night-2012:wizard",
+   "day": 3,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:fountain-stage:2100:bobby-duque",
+   "artistId": "lights-all-night-2012:bobby-duque",
+   "day": 3,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:fountain-stage:2200:redeye",
+   "artistId": "lights-all-night-2012:redeye",
+   "day": 3,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "22:00",
+   "end": "22:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:fountain-stage:2300:wishfm",
+   "artistId": "lights-all-night-2012:wishfm",
+   "day": 3,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "23:00",
+   "end": "23:45"
+  },
+  {
+   "id": "lights-all-night-2012:d3:fountain-stage:2345:blixaboy",
+   "artistId": "lights-all-night-2012:blixaboy",
+   "day": 3,
+   "stageId": "lights-all-night-2012:fountain-stage",
+   "start": "23:45",
+   "end": "00:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
+   "kind": "schedule_graphic",
    "site": "electronicmidwest.com",
-   "url": "https://electronicmidwest.com/news/dallas-nye-festival-lights-night-announces-2012-phase-lineup/",
-   "title": "Dallas NYE Festival, Lights All Night, announces 2012 phase one lineup",
+   "url": "https://electronicmidwest.com/news/lights-night-schedule-upsets-attendees-set-times-leaked/",
+   "title": "Lights All Night schedule upsets some attendees, set times leaked",
    "publisher": "Electronic Midwest",
-   "published": "2012-09-19",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "8b8a9eac1232bcf2d0d7d4f1eac3c7d08ff4365eccdc197fddf8eb43901f3bf1",
-   "bytes": 1639
+   "published": "2012-12-24",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
+   "scope": "full",
+   "sha256": "20b6a8baf33f1297aa3f3785fe8e01a6604f6b1c04817b28d162713ad2889acd",
+   "bytes": 2994,
+   "images": [
+    {
+     "url": "https://www.electronicmidwest.com/wp-content/uploads/2012/12/8LvHQ.jpg",
+     "width": 768,
+     "height": 960
+    },
+    {
+     "url": "https://www.electronicmidwest.com/wp-content/uploads/2012/12/deKkf.jpg",
+     "width": 772,
+     "height": 960
+    },
+    {
+     "url": "https://www.electronicmidwest.com/wp-content/uploads/2012/12/HHh14.jpg",
+     "width": 767,
+     "height": 960
+    }
+   ],
+   "reads": [
+    {
+     "at": "2026-12-29T21:21:35Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:32:53Z",
+     "zoom": 2.6
+    }
+   ],
+   "read2Sha256": "41a517bbdfce0d547b3a03c7687f75fc4fcf1a6861381def3db154af4ab0d2ec",
+   "heldOut": "Slots with no act named yet are not listed."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://electronicmidwest.com/news/dallas-nye-festival-lights-night-announces-2012-phase-lineup/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "8b8a9eac1232bcf2d0d7d4f1eac3c7d08ff4365eccdc197fddf8eb43901f3bf1"
+    "page": "schedule",
+    "url": "https://electronicmidwest.com/news/lights-night-schedule-upsets-attendees-set-times-leaked/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "20b6a8baf33f1297aa3f3785fe8e01a6604f6b1c04817b28d162713ad2889acd"
    }
   ]
  }
