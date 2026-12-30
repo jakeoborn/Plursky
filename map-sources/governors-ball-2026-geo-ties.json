@@ -195,6 +195,20 @@
   ],
   "source": "https://support.govball.com/hc/en-us/articles/11579732251284-Is-there-a-current-festival-map",
   "approximate": true,
+  "stages": {
+    "verizon": [
+      758,
+      941
+    ],
+    "snapchat": [
+      989,
+      1469
+    ],
+    "grove": [
+      1526,
+      269
+    ]
+  },
   "output": {
     "image": "geo-maps/governors-ball-2026.webp",
     "size": [
@@ -232,6 +246,20 @@
       "Avenue of the Pacific x Meridian Rd": 0.0
     },
     "checksM": {},
+    "stages": {
+      "verizon": [
+        40.744344,
+        -73.843278
+      ],
+      "snapchat": [
+        40.742696,
+        -73.842329
+      ],
+      "grove": [
+        40.74676,
+        -73.841353
+      ]
+    },
     "inputsSha256": "c2cae257b5a32bdc16f0fa960d715a935d0b6cc5b99359cec7bb4674eed30943",
     "approximate": true,
     "plateSha256": "6b60b1785f20430585b022122b476cf434628846d48dca9f825157ecc7ecab3a",

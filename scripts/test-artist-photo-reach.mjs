@@ -28,16 +28,17 @@ function check(ok, msg) { checks++; if (!ok) { failed++; console.log(`  ✗  ${m
 // open festival (see the PR's receipt). Ice Cube left the list on 2026-10-26:
 // Escape's official lineup dropped him and no other lineup prints him, so his
 // portrait left the ledger too (the Today hero gate wants every row reachable).
+// Seven more left on 2026-12-29, when every photo was looked at and theirs were
+// not good enough (data/artist-photos/rejected.json).
 const BATCH5 = [
-  "Steve Aoki", "Zedd", "Excision", "Dimitri Vegas & Like Mike", "Nina Kraviz", "Richie Hawtin",
-  "Alok", "Galantis", "Cascada", "Martin Garrix", "Hardwell", "Kaskade",
-  "Afrojack", "Alesso", "Alan Walker", "Alison Wonderland", "Deorro", "Boys Noize", "Slander",
+  "Steve Aoki", "Nina Kraviz", "Alok", "Cascada", "Hardwell", "Kaskade",
+  "Afrojack", "Alesso", "Alan Walker", "Deorro", "Boys Noize", "Slander",
   "Marshmello", "DJ Snake", "Lane 8",
 ];
 // [festival, act name as printed] for the artist-screen check. Open festivals
 // only: EDC Orlando (where most of the batch plays) is not open until its map
-// lands, so Martin Garrix is checked on EDC Las Vegas, where he is also billed.
-const SCREENS = [["edc-lv-2026", "Martin Garrix"], ["escape-halloween-2026", "Nina Kraviz"]];
+// lands, so the first is checked on EDC Las Vegas.
+const SCREENS = [["edc-lv-2026", "Kaskade"], ["escape-halloween-2026", "Nina Kraviz"]];
 
 const html = readFileSync(join(ROOT, "photo-credits.html"), "utf8");
 const sw = readFileSync(join(ROOT, "sw.js"), "utf8");

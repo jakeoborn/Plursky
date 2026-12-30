@@ -34,7 +34,9 @@
 //      file name that says logo/icon, or a description that IS one ("Logo for
 //      …", "… Logo", "App icon from …"). Dec 2026: the Nov 11 run had imported
 //      logos as the portraits of Adventure Club, Binary Finary and DJ Mandy
-//      (a TopRadio app icon); a Vision face scan of all 1,196 rows found them.
+//      (a TopRadio app icon); a Vision face scan of all 1,196 rows found them;
+//   7. the picture is good: the original is big enough for an artist page and
+//      nobody has turned the file down (scripts/lib/photo-quality.mjs).
 // Each row records the Wikidata item it came from, so any match can be
 // re-checked by hand, and the run report lists every skip and its reason.
 //
@@ -52,14 +54,14 @@
 //                   Spotify artist id (Wikidata P1902, CC0) in
 //                   data/artist-photos/spotify-ids.json for the web pages.
 //   --names <file>  find again the artists listed in a run report's rows
-//   --width N       thumbnail width (480)     --report <path.json>
+//   --width N       thumbnail width (960)     --report <path.json>
 import { readFileSync, writeFileSync, existsSync, mkdirSync, unlinkSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import '../data/artist-key.js';
 import { validatePhoto } from './lib/artist-photo-ledger.mjs';
+import { WIDTH, isRejected, bigEnough, toWebp } from './lib/photo-quality.mjs';
 
 const { artistKey } = globalThis.PlurskyArtistKey;
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -457,7 +459,7 @@ function loadArtists(args) {
 }
 
 export function parseArgs(argv) {
-  const a = { width: 480 };
+  const a = { width: WIDTH };
   for (let i = 0; i < argv.length; i++) {
     const v = argv[i];
     if (v === '--all') a.all = true;
@@ -566,7 +568,7 @@ async function main() {
   const info = new Map();
   for (let i = 0; i < matched.length; i += 50) {
     const titles = matched.slice(i, i + 50).map(m => 'File:' + m.file);
-    const j = await api(COMMONS, { action: 'query', titles: titles.join('|'), prop: 'imageinfo', iiprop: 'url|extmetadata|mime', iiurlwidth: String(args.width) });
+    const j = await api(COMMONS, { action: 'query', titles: titles.join('|'), prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(args.width) });
     const norm = new Map((j.query?.normalized || []).map(n => [n.to, n.from]));
     for (const p of Object.values(j.query?.pages || {})) info.set((norm.get(p.title) || p.title).replace(/^File:/, ''), p);
   }
@@ -578,6 +580,7 @@ async function main() {
     const ii = page && page.imageinfo && page.imageinfo[0];
     if (!ii || !ii.thumburl) { skip(m.a, 'no-file', { wikidata: m.qid }); continue; }
     if (!/^image\/(jpeg|png|webp|tiff)$/.test(ii.mime || '')) { skip(m.a, 'not-a-photo', { wikidata: m.qid, mime: ii.mime }); continue; }
+    if (isRejected(page.title) || !bigEnough(ii.width, ii.height)) { skip(m.a, 'not-good-enough', { wikidata: m.qid }); continue; }
     const fp = flags.get(m.file.replace(/_/g, ' ')) || flags.get(page.title.replace(/^File:/, ''));
     if (!fp) { skip(m.a, 'commons-flags-unread', { wikidata: m.qid }); continue; }
     const flag = commonsFlag(fp);
@@ -594,9 +597,8 @@ async function main() {
     if (!res) { skip(m.a, 'download-failed', { wikidata: m.qid }); continue; }
     const tmp = join(imgDir, '.' + m.a.key + '.src');
     writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
-    try { execFileSync('cwebp', ['-quiet', '-q', '78', '-metadata', 'none', tmp, '-o', join(ROOT, asset)]); }
+    try { toWebp(tmp, join(ROOT, asset), ii.thumbwidth, ii.thumbheight); }
     catch { skip(m.a, 'convert-failed', { wikidata: m.qid }); continue; }
-    finally { try { unlinkSync(tmp); } catch {} }
     const bytes = readFileSync(join(ROOT, asset));
     const row = {
       artist: m.a.name, author, source: 'commons', ...lic, sourceUrl,

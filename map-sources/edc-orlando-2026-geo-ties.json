@@ -54,6 +54,28 @@
       "ref": "OSM: centre of way 400475584 (Nominatim, 2026-10-29)"
     }
   ],
+  "stages": {
+    "kinetic": [
+      675,
+      612
+    ],
+    "circuit": [
+      145,
+      235
+    ],
+    "neon": [
+      839,
+      350
+    ],
+    "stereo": [
+      135,
+      615
+    ],
+    "bacardi": [
+      395,
+      736
+    ]
+  },
   "output": {
     "image": "geo-maps/edc-orlando-2026.webp",
     "size": [
@@ -78,6 +100,28 @@
     },
     "checksM": {
       "Camping World Stadium bowl centre": 10.7
+    },
+    "stages": {
+      "kinetic": [
+        28.536981,
+        -81.40004
+      ],
+      "circuit": [
+        28.539879,
+        -81.404654
+      ],
+      "neon": [
+        28.539233,
+        -81.398574
+      ],
+      "stereo": [
+        28.536714,
+        -81.404781
+      ],
+      "bacardi": [
+        28.535824,
+        -81.402511
+      ]
     },
     "inputsSha256": "b915614cbdc864718f2ac0e2569c4401a8e01e697f7da786f512f9fe1db495d7",
     "plateSha256": "51b377145fda9de0a5639442eddf6207a532fe5922d56e08ea7348043d985e24",

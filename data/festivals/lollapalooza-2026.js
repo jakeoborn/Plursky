@@ -9,8 +9,7 @@
 // SOURCE lineup + set times: official daily schedule graphics, lollapalooza.com/schedule
 //   (LOL26_BTSchedule-7.29a Thursday / LOL26_Schedule-7.31-F / LOL26_Schedule-08.01-C-WEB /
 //   SUN SCHED), accessed 2026-08-28.
-// SOURCE stage positions: OpenStreetMap — Butler Field, Lower/Upper Hutchinson Field and
-//   Buckingham Fountain are measured features; the five smaller stages are placed by hand.
+// SOURCE stage positions: the official 2026 patron map (see SPATIAL MODEL).
 //
 // SATURDAY AUGUST 1 OPENED LATE. The official Saturday graphic carries a "WEATHER DELAY —
 // DOORS DELAYED UNTIL 3PM" banner across the noon-to-3pm rows, and no set on any stage
@@ -21,64 +20,86 @@
 // bottom. Those are brand activations rather than stages on the grid and are omitted.
 //
 // SPATIAL MODEL — read this before moving any coordinate.
-// Each stage carries ONE authored position: its real-world lat/lng. The 0-100
-// grid x/y below is DERIVED from that lat/lng against `footprint`, and
-// gpsAnchors is the same lat/lng echoed back. So feeding any anchor through
-// map.jsx's gpsToMap() returns that stage's own x/y exactly — the map art and
-// the pin layer cannot drift apart, because they are the same transform.
-// (EDC LV and ACL were authored the other way round — art and pins registered
-// independently — and both had stages tens of metres out. Don't repeat it.)
-// Positions marked "prov" are placed from the published site layout and are
-// NOT satellite-verified; "osm" are measured OpenStreetMap features.
-// Round-trip residual for this festival: 0.109 grid units (~0.7 m),
-// which is entirely the cost of printing x/y to one decimal for readability.
+// Stage positions are read off the festival's own 2026 patron map: each stage's
+// drawn structure (pixels in map-sources/lollapalooza-2026-geo-ties.json) goes through the
+// map's measured fit to OpenStreetMap streets (rms 4.4 m) to a lat/lng. That is
+// gpsAnchors. Grid x/y, amenities and lolla-2026.svg are one north-up projection
+// of the same points (scripts/build-park-maps-2026.mjs). Never hand-edit them.
+// Until 2026-12-29 they were placed by hand from a written description and stood
+// up to 1,125 m from where the festival's map draws them.
 (function () {
   "use strict";
 
   const STAGES = [
     { id: "tmobile",  name: "T-Mobile Stage", short: "T-MOBILE", color: "#ec4899",
-      x: 53.8, y: 11.8, size: 1.7, desc: "North · Butler Field, headliners",
-      vibe: "North End Main", vibeNote: "Butler Field, skyline behind the stage. Lorde, Charli, Tate McRae — this is the postcard.", peak: "18:00–22:00" },
+      x: 55.7, y: 93.6, size: 1.7, desc: "South · Hutchinson Field, headliners",
+      vibe: "South End Main", vibeNote: "Hutchinson Field, the south end of the park. Lorde, Charli, Tate McRae — this is the postcard.", peak: "18:00–22:00" },
     { id: "budlight", name: "Bud Light Stage", short: "BUD LIGHT", color: "#38bdf8",
-      x: 56.8, y: 88.1, size: 1.7, desc: "South · Hutchinson Field, headliners",
-      vibe: "South End Main", vibeNote: "The other main. A mile from T-Mobile, which is the whole reason people plan their day badly.", peak: "18:00–22:00" },
+      x: 54.2, y: 6.1, size: 1.7, desc: "North · Butler Field, headliners",
+      vibe: "North End Main", vibeNote: "The other main. Three-quarters of a mile from T-Mobile, which is the whole reason people plan their day badly.", peak: "18:00–22:00" },
     { id: "perrys",   name: "Perry's Stage", short: "PERRY'S", color: "#a855f7",
-      x: 22.9, y: 79.7, size: 1.4, desc: "South-west · electronic",
+      x: 40, y: 79, size: 1.4, desc: "South-west · electronic",
       vibe: "The Dance Tent", vibeNote: "Twelve hours of DJs, zero daylight visible from inside the crowd. Lolla's own festival within the festival.", peak: "17:00–22:00" },
     { id: "titos",    name: "Tito's Stage", short: "TITO'S", color: "#f97316",
-      x: 55.5, y: 47.2, size: 1.1, desc: "Tito's Handmade Vodka Stage · by Buckingham Fountain",
-      vibe: "Fountain Side", vibeNote: "Right by Buckingham. Mid-size, well-shaded, and the easiest stage to stumble onto by accident.", peak: "16:00–21:00" },
+      x: 48.3, y: 20.2, size: 1.1, desc: "Tito's Handmade Vodka Stage · Jackson & Columbus",
+      vibe: "The Crossroads", vibeNote: "On the corner of Jackson and Columbus, between Butler Field and the fountain. Mid-size, and the easiest stage to stumble onto by accident.", peak: "16:00–21:00" },
     { id: "allianz",  name: "Allianz Stage", short: "ALLIANZ", color: "#22c55e",
-      x: 34.6, y: 59.3, size: 1.15, desc: "West side · indie + rising",
+      x: 59.9, y: 68.4, size: 1.15, desc: "South-east · indie + rising",
       vibe: "Breakout Stage", vibeNote: "Where Wet Leg and aespa land before they're headlining. Show up an act early.", peak: "17:00–21:00" },
     { id: "airbnb",   name: "Airbnb Stage", short: "AIRBNB", color: "#14b8a6",
-      x: 38.5, y: 34.3, size: 1.05, desc: "North-west · discovery",
+      x: 36.2, y: 27.9, size: 1.05, desc: "West side · discovery",
       vibe: "Deep Cuts", vibeNote: "Forty-five minute slots, no filler, and it still closes at 10 with someone worth staying for.", peak: "16:00–22:00" },
     { id: "bmi",      name: "BMI Stage", short: "BMI", color: "#fbbf24",
-      x: 32.1, y: 22.2, size: 0.8, desc: "North · songwriter showcase",
+      x: 61.8, y: 33.3, size: 0.8, desc: "East side · songwriter showcase",
       vibe: "Before Anyone Knows", vibeNote: "Forty-minute sets from people with one EP out. Half of Lolla's future headliners played here first.", peak: "13:00–19:00" },
     { id: "bonus",    name: "Bonus Tracks", short: "BONUS", color: "#64748b",
-      x: 29.5, y: 68.5, size: 0.7, desc: "South-west · talks + specials",
+      x: 56.6, y: 58.4, size: 0.7, desc: "South-east · talks + specials",
       vibe: "Not a Concert", vibeNote: "Podcast tapings, Q&As, The Second City. The stage you go to when your ears need twenty minutes off.", peak: "13:00–19:00" },
     { id: "kidza",    name: "Kidzapalooza", short: "KIDZA", color: "#2563eb",
-      x: 70.5, y: 73.1, size: 0.7, desc: "South-east · family stage",
+      x: 62.2, y: 53.6, size: 0.7, desc: "East side · family stage",
       vibe: "Small Humans", vibeNote: "Face paint, a mini mosh pit, and Mister G. Genuinely one of the best-run corners of the park.", peak: "12:00–17:00" },
   ];
 
+  // Icons on the official patron map, carried to the ground by its fit. `plate`
+  // names the icon in the ties file; x/y come from scripts/build-park-maps-2026.mjs.
   const AMENITIES = [
-    { id: "lolla1", type: "water", label: "Hydration Station", x: 48.7, y: 22.2 },
-    { id: "lolla2", type: "water", label: "Hydration Station", x: 42.3, y: 50 },
-    { id: "lolla3", type: "water", label: "Hydration Station", x: 48.7, y: 82.4 },
-    { id: "lolla4", type: "med", label: "Medical", x: 35.9, y: 17.6 },
-    { id: "lolla5", type: "med", label: "Medical", x: 38.5, y: 84.3 },
-    { id: "lolla6", type: "toilet", label: "Restrooms", x: 57.7, y: 26.9 },
-    { id: "lolla7", type: "toilet", label: "Restrooms", x: 32.1, y: 54.6 },
-    { id: "lolla8", type: "toilet", label: "Restrooms", x: 61.5, y: 77.8 },
-    { id: "lolla9", type: "food", label: "Chow Town North", x: 42.3, y: 19.4 },
-    { id: "lolla10", type: "food", label: "Chow Town South", x: 48.7, y: 73.1 },
-    { id: "lolla11", type: "info", label: "Info / Lost & Found", x: 29.5, y: 45.4 },
-    { id: "lolla12", type: "art", label: "Buckingham Fountain", x: 55.5, y: 47.2 },  // OSM
-    { id: "lolla13", type: "art", label: "Petrillo Music Shell", x: 41.4, y: 18.9 },  // OSM
+    { id: "lolla1", type: "water", label: "Hydration Station", x: 46, y: 20.2, plate: "water1" },
+    { id: "lolla2", type: "water", label: "Hydration Station", x: 41.6, y: 41.5, plate: "water2" },
+    { id: "lolla3", type: "water", label: "Hydration Station", x: 43.2, y: 46.3, plate: "water3" },
+    { id: "lolla4", type: "water", label: "Hydration Station", x: 56.5, y: 37.5, plate: "water4" },
+    { id: "lolla5", type: "water", label: "Hydration Station", x: 56.6, y: 49.5, plate: "water5" },
+    { id: "lolla6", type: "water", label: "Hydration Station", x: 43.2, y: 64.8, plate: "water6" },
+    { id: "lolla7", type: "water", label: "Hydration Station", x: 49, y: 76.2, plate: "water7" },
+    { id: "lolla8", type: "med", label: "Medical", x: 48.6, y: 11.1, plate: "med1" },
+    { id: "lolla9", type: "med", label: "Medical", x: 57.7, y: 22.1, plate: "med2" },
+    { id: "lolla10", type: "med", label: "Medical", x: 35.9, y: 24.5, plate: "med3" },
+    { id: "lolla11", type: "med", label: "Medical", x: 37.1, y: 61.1, plate: "med4" },
+    { id: "lolla12", type: "med", label: "Medical", x: 54.1, y: 64.7, plate: "med5" },
+    { id: "lolla13", type: "med", label: "Medical", x: 48.1, y: 92.2, plate: "med6" },
+    { id: "lolla14", type: "toilet", label: "Restrooms", x: 52.4, y: 21.5, plate: "toilet1" },
+    { id: "lolla15", type: "toilet", label: "Restrooms", x: 60.4, y: 19.7, plate: "toilet2" },
+    { id: "lolla16", type: "toilet", label: "Restrooms", x: 39.6, y: 22.9, plate: "toilet3" },
+    { id: "lolla17", type: "toilet", label: "Restrooms", x: 59.6, y: 25.9, plate: "toilet4" },
+    { id: "lolla18", type: "toilet", label: "Restrooms", x: 41.6, y: 37.6, plate: "toilet5" },
+    { id: "lolla19", type: "toilet", label: "Restrooms", x: 57.3, y: 34.7, plate: "toilet6" },
+    { id: "lolla20", type: "toilet", label: "Restrooms", x: 41.7, y: 49.5, plate: "toilet7" },
+    { id: "lolla21", type: "toilet", label: "Restrooms", x: 60.2, y: 60.5, plate: "toilet8" },
+    { id: "lolla22", type: "toilet", label: "Restrooms", x: 36.1, y: 68.8, plate: "toilet9" },
+    { id: "lolla23", type: "toilet", label: "Restrooms", x: 46.5, y: 69.4, plate: "toilet10" },
+    { id: "lolla24", type: "toilet", label: "Restrooms", x: 44.4, y: 85.6, plate: "toilet11" },
+    { id: "lolla25", type: "info", label: "Info", x: 45.9, y: 17.2, plate: "info1" },
+    { id: "lolla26", type: "info", label: "Info", x: 48.6, y: 42.2, plate: "info2" },
+    { id: "lolla27", type: "info", label: "Info", x: 43.3, y: 54.8, plate: "info3" },
+    { id: "lolla28", type: "food", label: "Chow Town", x: 45, y: 27.2, plate: "food1" },
+    { id: "lolla29", type: "food", label: "Chow Town", x: 45.3, y: 36.3, plate: "food2" },
+    { id: "lolla30", type: "food", label: "Chow Town", x: 45.5, y: 49.2, plate: "food3" },
+    { id: "lolla31", type: "food", label: "Chow Town", x: 45.7, y: 59.2, plate: "food4" },
+    { id: "lolla32", type: "art", label: "Buckingham Fountain", x: 54.9, y: 43.5, plate: "art1" },
+    { id: "lolla33", type: "locker", label: "Lockers", x: 38.2, y: 46.3, plate: "locker1" },
+    { id: "lolla34", type: "charge", label: "Charging", x: 54.2, y: 24.4, plate: "charge1" },
+    { id: "lolla35", type: "charge", label: "Charging", x: 42.5, y: 46.3, plate: "charge2" },
+    { id: "lolla36", type: "charge", label: "Charging", x: 44.1, y: 70.6, plate: "charge3" },
+    { id: "lolla37", type: "charge", label: "Charging", x: 56.2, y: 62.7, plate: "charge4" },
   ];
 
   // tier: 3 = headline slot (19:00+), 2 = prime (16:00–18:59), 1 = earlier.
@@ -376,28 +397,30 @@
     venue: {
       name: "Grant Park",
       address: "337 E Randolph St, Chicago, IL 60601",
-      festivalBounds: { north: 41.8809, south: 41.8701,
+      festivalBounds: { north: 41.8812, south: 41.8688,
                         west: -87.6233, east: -87.6155 },
     },
-    // Every anchor is the stage's own authored lat/lng, so the affine in
-    // map.jsx reproduces each stage's x/y exactly. Verified by scripts/verify.mjs.
+    // Where the official patron map draws each stage, through its measured fit to
+    // OpenStreetMap streets (output.stages of the ties file named in mapGeoref).
+    // Not hand-placed: re-run scripts/build-geo-plate.py, then
+    // scripts/build-park-maps-2026.mjs, whose --check compares all three.
     gpsAnchors: [
       // Ordered so the leading triple spans the largest triangle — map.jsx's
       // _solveMapAffine reads only the first three, and a thin triple is unstable.
-      { stageId: "tmobile",       lat: 41.87963, lng: -87.61910, src: "osm" },
-      { stageId: "perrys",        lat: 41.87229, lng: -87.62151, src: "osm" },
-      { stageId: "kidza",         lat: 41.87300, lng: -87.61780, src: "prov" },
-      { stageId: "budlight",      lat: 41.87139, lng: -87.61887, src: "osm" },
-      { stageId: "titos",         lat: 41.87580, lng: -87.61897, src: "osm" },
-      { stageId: "allianz",       lat: 41.87450, lng: -87.62060, src: "prov" },
-      { stageId: "airbnb",        lat: 41.87720, lng: -87.62030, src: "prov" },
-      { stageId: "bmi",           lat: 41.87850, lng: -87.62080, src: "prov" },
-      { stageId: "bonus",         lat: 41.87350, lng: -87.62100, src: "prov" },
+      { stageId: "budlight",      lat: 41.880531, lng: -87.619091, src: "osm" },
+      { stageId: "airbnb",        lat: 41.877778, lng: -87.622138, src: "osm" },
+      { stageId: "tmobile",       lat: 41.869506, lng: -87.61883, src: "osm" },
+      { stageId: "titos",         lat: 41.878747, lng: -87.620095, src: "osm" },
+      { stageId: "bmi",           lat: 41.877097, lng: -87.617798, src: "osm" },
+      { stageId: "perrys",        lat: 41.871353, lng: -87.621491, src: "osm" },
+      { stageId: "allianz",       lat: 41.872679, lng: -87.618134, src: "osm" },
+      { stageId: "kidza",         lat: 41.87455, lng: -87.617737, src: "osm" },
+      { stageId: "bonus",         lat: 41.873943, lng: -87.618687, src: "osm" },
     ],
     weatherEndpoint: "https://api.weather.gov/points/41.88,-87.62",
     mainStageId: "tmobile",
-    // Generated abstract overlay, authored in the same 0-100 frame as the
-    // stages above; the poster view and the stage pins use it.
+    // Generated ground plate (scripts/build-park-maps-2026.mjs), projected in the
+    // same 0-100 frame as the stages above; the poster view and the pins use it.
     // The real map lays the festival's OWN map (Jake, 2026-11-11: "let's just
     // use the map we do it for other festivals"), fitted to the streets by
     // map-sources/lollapalooza-2026-geo-ties.json from https://help.lollapalooza.com/article/959-festival-map

@@ -292,3 +292,23 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   const pc = ledger.filter(r => !pipeline(r)).length;
   console.log(`Artist photo precache: ${ledger.length} ledger portraits on disk, ${pc} hand-reviewed precached, ${ledger.length - pc} runtime-cached, no orphans`);
 }
+// Only good photos (Dec 29 2026): nothing a person turned down is shown, and a
+// photo added since is stored big enough to fill an artist page.
+{
+  const { isRejected, bigEnough, webpSize } = await import('./lib/photo-quality.mjs');
+  const { candidate } = await import('./search-commons-photos.mjs');
+  const repo = new URL('..', import.meta.url).pathname;
+  const ledger = JSON.parse(readFileSync(join(repo, 'data/artist-photos/ledger.json'), 'utf8'));
+  const turnedDown = Object.keys(JSON.parse(readFileSync(join(repo, 'data/artist-photos/rejected.json'), 'utf8')).files);
+  assert.ok(turnedDown.length > 1000 && isRejected('File:' + turnedDown[0].replace(/ /g, '_')), 'the turned-down list is read');
+  assert.deepEqual(ledger.filter(r => isRejected(r.sourceUrl)).map(r => r.artist), [], 'a photo that was turned down is back');
+  const small = ledger.filter(r => r.source === 'commons' && r.reviewedAt > '2026-12-30' && webpSize(readFileSync(join(repo, r.asset)))[0] < 640).map(r => r.artist);
+  assert.deepEqual(small, [], 'photos too small to fill an artist page');
+  assert.ok(!bigEnough(1200, 500) && bigEnough(960, 1200));
+  // The same good file passes by name, and fails once it is small or turned down.
+  const page = (title, width, height) => ({ title, imageinfo: [{ mime: 'image/jpeg', width, height, extmetadata: { LicenseShortName: { value: 'CC BY 2.0' }, Artist: { value: 'A Photographer' }, ImageDescription: { value: 'Test Act' } } }] });
+  assert.ok(candidate('Test Act', page('File:Test Act.jpg', 2000, 1500)), 'a large, clean file is a candidate');
+  assert.equal(candidate('Test Act', page('File:Test Act.jpg', 600, 500)), null, 'a small original is not');
+  assert.equal(candidate('Test Act', page('File:' + turnedDown[0], 2000, 1500)), null, 'a turned-down file is not');
+  console.log(`Artist photo quality: ${turnedDown.length} turned-down files stay out of ${ledger.length} photos`);
+}

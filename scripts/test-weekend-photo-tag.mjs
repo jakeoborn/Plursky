@@ -151,12 +151,14 @@ checks += res.n;
 //     SPEC-179 (2026-11-06) changed four rows on purpose: with several acts
 //     playing and no GPS nobody is tagged (was: the latest start won), and a
 //     precise fix at a stage tags through the one fix gate (stage_gps_time).
+//     2026-12-29: k6 at the drawn Kinetic Field was "off_stage" while the
+//     anchor sat 433 m from it; now that it stands on the stage it tags.
 const EDC_SAMPLE = [
   { act: "k1",   plus: 10, want: { reason: "several_playing", artistId: null, night: 1, ambiguous: true } },
   { act: "k26",  plus: 10, want: { reason: "several_playing", artistId: null, night: 3, ambiguous: true } },
   { act: "n9",   plus: 70, want: { reason: "several_playing", artistId: null, night: 2, ambiguous: true } },
   { act: "c19",  plus: 10, saved: true, want: { reason: "saved_set_time", artistId: "c19", night: 2, ambiguous: false } },
-  { act: "k6",   plus: 10, gps: "kinetic", want: { reason: "off_stage", artistId: null, night: 1, ambiguous: false } },
+  { act: "k6",   plus: 10, gps: "kinetic", want: { reason: "stage_gps_time", artistId: "k6", night: 1, ambiguous: false } },
   { act: "cg14", plus: 10, gps: "quantum", want: { reason: "stage_gps_time", artistId: "q14", night: 2, ambiguous: true } },
 ];
 {

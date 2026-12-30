@@ -532,6 +532,23 @@ function getPermanentArtistImage(name) {
   };
   return rec;
 }
+var SMALL_FACE_MAX = 60;
+var _smallFaces = null;
+function getListArtistImage(name, size = 0) {
+  var good = getPermanentArtistImage(name);
+  if (good || size > SMALL_FACE_MAX) return good;
+  _smallFaces = _smallFaces || new Set((window.PLURSKY_SMALL_PHOTOS || "").split(" ").filter(Boolean));
+  var K = window.PlurskyArtistKey;
+  var plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  var key = [name, plain].map(n => K.artistKey(n || "")).find(k => _smallFaces?.has(k));
+  if (!key) return null;
+  var web = typeof location === "undefined" || /^https?:$/.test(location.protocol);
+  return {
+    source: "commons",
+    small: true,
+    url: `${web ? "./" : "https://plursky.com/"}artist-photos/small/${key}.webp`
+  };
+}
 var _clamp01 = v => Math.min(1, Math.max(0, v));
 var _pct = v => Math.round(_clamp01(v) * 1000) / 10 + "%";
 function artistFaceStyle(rec) {
@@ -1053,11 +1070,12 @@ function ArtistSwatch({
   artist,
   size = 44
 }) {
-  var rec = getPermanentArtistImage(artist.name);
-  var photo = rec && rec.url;
+  var rec = getListArtistImage(artist.name, size);
+  var [failed, setFailed] = React.useState(null);
+  var photo = rec && rec.url !== failed ? rec.url : null;
   var initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return React.createElement("div", {
-    "data-photo-source": rec ? rec.source : "initials",
+    "data-photo-source": photo ? rec?.source : "initials",
     style: {
       width: size,
       height: size,
@@ -1077,6 +1095,7 @@ function ArtistSwatch({
   }, photo ? React.createElement("img", {
     src: photo,
     alt: artist.name,
+    onError: () => setFailed(photo),
     style: {
       position: "absolute",
       inset: 0,
@@ -1356,7 +1375,7 @@ function DuoFace({
   className = "",
   tone = (null)
 }) {
-  var rec = getPermanentArtistImage(name);
+  var rec = getListArtistImage(name, size);
   var resolved = rec && rec.url;
   var [failed, setFailed] = React.useState(null);
   var photo = resolved && resolved !== failed ? resolved : null;
