@@ -42,130 +42,6 @@ function VfxParticleField({ count = 14, scale = 1 }) {
   );
 }
 
-// ── Field Mode onboarding ─────────────────────────────────────────
-// Three pages that show the product with the festival's REAL lineup (no
-// invented stats or placeholder art), then the festival list. No permission
-// prompts here: name, Spotify and reminders are asked when the user opens
-// Personalize (Home's setup notice, Me), each with one sentence of why.
-// Acts with a reviewed portrait in the ledger come first, so the story shows
-// faces, not initials (Jake, Nov 13: "need photos ... not initials"); then the
-// top of the bill, then the running order. One act per name. `keep` filters the
-// pool first, and acts with no day sort after timed ones.
-function _onbHeadliners(n, keep = () => true) {
-  const lineup = (typeof activeLineup === "function" ? activeLineup() : ARTISTS) || [];
-  const face = a => (typeof getPermanentArtistImage === "function" && getPermanentArtistImage(a.name)) ? 1 : 0;
-  const seen = new Set();
-  return lineup.filter(keep)
-    .sort((a, b) => ((a.day == null) - (b.day == null)) || (face(b) - face(a)) || (b.tier || 0) - (a.tier || 0) || (a.day - b.day) || (toNightMin(a.start) - toNightMin(b.start)))
-    .filter(a => { const k = String(a.name || "").toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
-    .slice(0, n);
-}
-
-function OnbSchedulePreview() {
-  // A schedule row needs a day to sort and print. A billed act the official
-  // schedule never placed (CRSSD's day-null acts) is not an example of one.
-  const rows = _onbHeadliners(4, a => a.day != null)
-    .sort((a, b) => (a.day - b.day) || (toNightMin(a.start) - toNightMin(b.start)))
-    .slice(0, 3);
-  // The Lineup list row as it now looks: mono time, face, name over stage,
-  // the circled add (filled on the first: on your plan).
-  return (
-    <div className="duo-card" style={{ padding: "6px 12px" }}>
-      {rows.map((a, i) => {
-        const st = STAGES.find(s => s.id === a.stage);
-        const on = i === 0;
-        return (
-          <div key={a.id} className={`duo-lrow${on ? " plan" : ""}`} style={{ margin: "2px -4px", paddingLeft: 8 }}>
-            <div className={`duo-data${on ? "" : " duo-ink2"}`} style={{ width: 72, flexShrink: 0, whiteSpace: "nowrap", fontSize: 13 }}>{fmt12(a.start)}</div>
-            <DuoAvatar name={a.name} size={42} ring={on ? "on" : ""} />
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div className="duo-headline duo-name" style={{ fontWeight: 700 }}>{a.name}</div>
-              <div style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{FESTIVAL_CONFIG.dayDates?.[a.day]?.name || ""}{st ? ` · ${st.name}` : ""}</div>
-            </div>
-            <span className="duo-add" aria-hidden="true" {...(on ? { "aria-pressed": "true" } : {})} style={{ color: on ? "var(--on-acc)" : "var(--ink-2)" }}>
-              <span style={on ? { background: "var(--acc)", boxShadow: "0 6px 16px -8px var(--acc-55)" } : undefined}>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-                  {on ? <path d="M5 12.5 L10 17.5 L19 7"/> : <path d="M12 5 V19 M5 12 H19"/>}
-                </svg>
-              </span>
-            </span>
-          </div>
-        );
-      })}
-      <PhotoCreditLink style={{ padding: 0 }} />
-    </div>
-  );
-}
-
-// The real hero-card renderer, so onboarding shows the card a user keeps. With
-// none of their own photos yet, the act's ledger portrait stands in, on screen
-// only (_renderHeroPreview), so the story never shows an empty black card. Its
-// photographer is named on photo-credits.html.
-function OnbCardPreview({ artists, count = 1 }) {
-  const [cards, setCards] = React.useState({});
-  React.useEffect(() => {
-    let live = true; const made = [];
-    (async () => {
-      for (const [i, a] of artists.slice(0, count).entries()) {
-        let c = null;
-        try { c = typeof _renderHeroPreview === "function" ? await _renderHeroPreview(a) : typeof _renderHeroCard === "function" ? await _renderHeroCard(a) : null; } catch {}
-        if (!live || !c) continue;
-        const blob = await new Promise(r => c.toBlob(r, "image/png"));
-        if (!live || !blob) continue;
-        const u = URL.createObjectURL(blob);
-        made.push(u);
-        setCards(prev => ({ ...prev, [i]: { url: u } }));
-      }
-    })();
-    return () => { live = false; made.forEach(u => { try { URL.revokeObjectURL(u); } catch {} }); };
-  }, []);
-  return (
-    <div>
-      <div className={count === 1 ? "onb-card" : "onb-fan"}>
-      {artists.slice(0, count).map((a, i) => (
-        <div key={a.id}>
-          <div style={{ aspectRatio: "4 / 5", borderRadius: 14, overflow: "hidden", background: "var(--paper-2)" }}>
-            {cards[i] && <img src={cards[i].url} alt={`${a.name} set card`} style={{ width: "100%", height: "100%", display: "block" }} />}
-          </div>
-        </div>
-      ))}
-      </div>
-      <PhotoCreditLink />
-    </div>
-  );
-}
-
-// Editorial first page. The licensed crowd photograph supplies atmosphere;
-// the artwork tile is non-personal so no artist likeness implies endorsement.
-function OnbEditorialPlan({ heads }) {
-  const lineup = (typeof activeLineup === "function" ? activeLineup() : ARTISTS) || [];
-  const isCrssd = FESTIVAL_CONFIG.id === "crssd-fall-2026";
-  const featured = isCrssd && lineup.find(a => a.id === "crssd-chris-lake-b2b-disclosure" && a.day === 2 && a.start === "20:30");
-  const other = heads.find(a => a.day != null && a.start);
-  const act = featured || other;
-  const st = act && STAGES.find(s => s.id === act.stage);
-  const day = act && FESTIVAL_CONFIG.dayDates?.[act.day]?.name;
-  return (
-    <div className="onb-editorial">
-      <div className="onb-editorial-content">
-        <div className="onb-editorial-kicker">01 / THE PLAN</div>
-        <h1>Your night.<br/>Already<br/>taking shape.</h1>
-        <p className="onb-editorial-sub">Find the set. Save it. Know exactly where to be.</p>
-        {act && <div className="onb-editorial-hero">
-          <div className="onb-editorial-art" aria-hidden="true"><span>LIVE<br/>SETS</span></div>
-          <div className="onb-editorial-detail">
-            <span className="onb-editorial-label">{day?.toUpperCase()}{st ? ` · ${st.name.toUpperCase()}` : ""}</span>
-            <strong>{act.name}</strong>
-            <span className="onb-editorial-time">{fmt12(act.start)}{act.end ? `–${fmt12(act.end)}` : ""}<br/>{FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name}</span>
-            <span className="onb-editorial-save">+ SAVE SET</span>
-          </div>
-        </div>}
-        <OnbSchedulePreview />
-      </div>
-    </div>
-  );
-}
-
 // ── First-run scan (2026-11-11) ─────────────────────────────────────
 // Jake: "The landing page for a new user should direct them directly to scan
 // as 1st thing they do", photos and videos both. The first screen a new user
@@ -204,7 +80,7 @@ function OnbScanArt() {
 // native: true runs the scan here; false (web) points to the app.
 //   onFound(result)  something to import; Memories takes it from there
 //   onNext()         nothing to show: go on (festival list; the story on web)
-function OnbScanStep({ native, onFound, onNext }) {
+function OnbScanStep({ native, auto = false, onFound, onNext }) {
   const [st, setSt] = React.useState(null); // null | { phase: "scanning", checked?, years? } | { phase: "found", result, sum }
   const stopped = React.useRef(false);
   React.useEffect(() => () => { stopped.current = true; }, []);
@@ -227,7 +103,7 @@ function OnbScanStep({ native, onFound, onNext }) {
       });
       if (stopped.current) return;
       const sum = _pastScanSummary(res.found);
-      if (!sum.total) { onNext(); return; }
+      if (!sum.total) { window.plurskyToast?.("No festival photos found. Tap the ones you remember."); onNext(); return; }
       setSt({ phase: "found", result: { ...res, limited }, sum });
     } catch (err) {
       if (stopped.current) return;
@@ -235,6 +111,8 @@ function OnbScanStep({ native, onFound, onNext }) {
       onNext();
     }
   };
+  // Opened from "Find them in my photos": that tap was the start.
+  React.useEffect(() => { if (auto) run(); }, []);
   const skip = () => { stopped.current = true; onNext(); };
   const found = st?.phase === "found" ? st : null;
   const scanning = st?.phase === "scanning";
@@ -269,7 +147,7 @@ function OnbScanStep({ native, onFound, onNext }) {
               {`Found ${_onbFoundLine(found.sum)}. Plursky files each one under its festival and set.`}
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-              <FieldButton data-onb-scan-add onClick={() => onFound(found.result)}>Add them to Memories</FieldButton>
+              <FieldButton data-onb-scan-add onClick={() => onFound(found.result, found.sum.years)}>Add them to Memories</FieldButton>
               <FieldButton data-onb-scan-skip kind="secondary" onClick={skip}>Not now</FieldButton>
             </div>
           </>
@@ -309,156 +187,6 @@ function OnbScanStep({ native, onFound, onNext }) {
   );
 }
 
-function OnboardingModal({ onDone, setState, state }) {
-  // "scan" is the first screen (OnbScanStep), 0-2 are the story, 3 is the
-  // festival list. Clamped: a double tap must never run past the last page
-  // (the old wizard blanked that way).
-  const native = React.useMemo(() => onbScanAvailable(), []);
-  const [page, setPage] = React.useState("scan");
-  const [q, setQ] = React.useState("");
-  const heads = React.useMemo(() => _onbHeadliners(3), []);
-  // Picking a festival here IS entering it. Both halves of that were broken:
-  // a DIFFERENT festival reloaded without the landing sentinel, so the boot
-  // after the reload saw a bare URL and routed to the chooser; and the SAME
-  // festival called onDone() over a state whose tab was already "landing"
-  // (a first launch has no deep link), so dismissing the modal revealed the
-  // chooser too. Either way the user picked a festival and got asked again.
-  // A visitor who arrived on a deep link (a /past/ page's "Open in Plursky",
-  // a lineup or crew link) goes on to the screen the link named once they
-  // finish, not to Today: finishing used to drop ?tab=past on the floor.
-  // The past edition rides along even into another festival, since the Past
-  // library is the same whichever festival is open. A shared artist stays
-  // open only on the festival it was shared from: artist ids are per lineup.
-  const arrivedAt = React.useRef(state && !["home", "landing"].includes(state.tab) ? state.tab : null);
-  const arrivedEdition = React.useRef(state && state.tab === "past" ? state.pastEdition || null : null);
-  const arrivedArtist = React.useRef(state ? state.artist || null : null);
-  const finish = (festId, tab = arrivedAt.current || "home") => {
-    try { localStorage.setItem("onboarded", ONBOARD_VERSION); } catch {}
-    const asArrived = tab === (arrivedAt.current || "home");
-    if (festId && festId !== FESTIVAL_CONFIG.id) {
-      try { sessionStorage.setItem("plursky_landing_entered", festId); } catch {}
-      setActiveFestivalAndReload(festId, { tab, edition: asArrived ? arrivedEdition.current : null });
-      return;
-    }
-    setState(s => ({ ...s, tab, artist: asArrived ? arrivedArtist.current : null }));
-    onDone();
-  };
-  // The scan found past festivals: Memories imports them (it takes the
-  // result from the handoff on mount), staying on the festival already open.
-  const addFound = (result) => {
-    _pastScanHandoffSet(result);
-    finish(null, "memories");
-  };
-  const PAGES = [
-    { title: "Plan the night.", body: "Save the sets you want and see what’s on now, next and at every stage.", preview: <OnbSchedulePreview /> },
-    { title: "Know what you caught.", body: "Your photos and clips land on the artist, stage and time they happened.", preview: <OnbCardPreview artists={heads} count={1} /> },
-    { title: "Keep the weekend.", body: "Every set you catch becomes a card for your recap.", preview: <OnbCardPreview artists={heads} count={3} />,
-      plus: "keeps the full weekend in 1080p — no watermark, cloud backup, offline maps." },
-  ];
-  const scanFirst = page === "scan";
-  const story = typeof page === "number" && page < 3;
-  const cur = PAGES[story ? page : 2];
-  const term = q.trim();
-  const now = Date.now();
-  const upcoming = FESTIVALS_REGISTRY
-    .filter(f => (f.config.endMs || 0) >= now)
-    .sort((a, b) => (a.config.startMs || 0) - (b.config.startMs || 0));
-  const list = upcoming.filter(f => !term || billedNameMatches(`${f.config.name} ${f.config.location}`, term));
-  // The bottom button never offers a festival that has already ended (a
-  // fresh install opens on the bundled default, which can be past): it
-  // offers the soonest festival the list itself would let you enter.
-  const openNow = !FESTIVAL_CONFIG.endMs || FESTIVAL_CONFIG.endMs >= now;
-  const fallback = openNow ? null : upcoming.find(f => typeof landingCanEnter === "function"
-    ? landingCanEnter(f, now, !!window._isPlusSub?.()) : f.available) || null;
-  return (
-    <div role="dialog" aria-modal="true" aria-label="Welcome to Plursky" style={{
-      position: "absolute", inset: 0, zIndex: 100, background: "var(--paper)", color: "var(--ink)",
-      display: "flex", flexDirection: "column",
-      paddingTop: "var(--top-pad, 0px)", paddingBottom: "env(safe-area-inset-bottom, 0px)",
-      animation: "fadeIn .25s",
-    }} className={page === 0 ? "onb-editorial-modal media-scope" : story ? `onb-story onb-story-${page} media-scope` : ""}>
-      <div className={page === 0 ? "onb-editorial-top" : ""} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 52, padding: "0 8px 0 20px" }}>
-        <span className={story ? "duo-data-s duo-ink2" : "duo-label duo-ink3"}>{scanFirst ? "Welcome" : story ? (page === 0 ? "PLURSKY / FIELD MODE" : `${page + 1} / 3`) : "Almost there"}</span>
-        {story && <button onClick={() => setPage(3)} style={{ ...fieldIconBtn, width: "auto", padding: "0 12px", color: "var(--text-2)", fontSize: 15, fontWeight: 500 }}>Skip</button>}
-      </div>
-      {scanFirst ? (
-        <OnbScanStep native={native} onFound={addFound} onNext={() => setPage(native ? 3 : 0)} />
-      ) : story ? page === 0 ? (
-        <div className="onb-editorial-page">
-          <OnbEditorialPlan heads={heads} />
-          <div className="onb-editorial-bottom">
-            <div className="onb-editorial-rule" />
-            <p>Build your own route through the weekend.</p>
-            <button onClick={() => setPage(1)} className="onb-editorial-continue">Continue <span aria-hidden="true">→</span></button>
-            <div className="onb-editorial-dots" aria-label="Page 1 of 3"><i/><i/><i/></div>
-          </div>
-        </div>
-      ) : (
-        <>
-          <div key={page} style={{ flex: 1, minHeight: 0, overflowY: "auto", padding: "8px 20px 0", display: "flex", flexDirection: "column", justifyContent: "center", animation: "fadeIn .2s" }}>
-            {cur.preview}
-          </div>
-          <div style={{ padding: "24px 20px 16px" }}>
-            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-display)", letterSpacing: "-0.02em" }}>{cur.title}</h1>
-            <p className="duo-body duo-ink2" style={{ margin: cur.plus ? "10px 0 12px" : "10px 0 24px" }}>{cur.body}</p>
-            {/* One line, no price and no button: the free app is complete, this
-                only says what Plursky+ adds. */}
-            {cur.plus && (
-              <p style={{ margin: "0 0 24px", fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
-                <span style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Plursky+</span> {cur.plus}
-              </p>
-            )}
-            <FieldButton onClick={() => setPage(p => Math.min(p + 1, 3))}>{page < 2 ? "Continue" : "Choose your festival"}</FieldButton>
-          </div>
-        </>
-      ) : (
-        <>
-          <div style={{ padding: "0 20px 8px" }}>
-            <h1 className="duo-title" style={{ margin: "0 0 12px" }}>Where are you raving next?</h1>
-            <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search festivals" aria-label="Search festivals" className="duo-input" style={{ padding: "0 16px" }} />
-          </div>
-          <div style={{ flex: 1, minHeight: 0, overflowY: "auto", padding: "0 20px" }}>
-            {list.map(f => {
-              const isActive = f.config.id === FESTIVAL_CONFIG.id;
-              // Same entitlement policy as the landing and the switcher: a
-              // Plus subscriber reinstalling the app can still pick the
-              // early-access festival they paid for. It does NOT open the
-              // offer sheet for everyone else — a paywall inside first-run is
-              // a product call Jake has not made, and the free app is meant to
-              // feel complete. The row says what it needs instead.
-              const locked = typeof landingCanEnter === "function"
-                ? !landingCanEnter(f, Date.now(), !!window._isPlusSub?.())
-                : !f.available;
-              return (
-                <button key={f.config.id} disabled={locked} onClick={() => finish(f.config.id)} style={{
-                  width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 72, padding: "8px 0",
-                  background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
-                  color: "var(--ink)", textAlign: "left", fontFamily: "inherit",
-                  cursor: locked ? "default" : "pointer", opacity: locked ? 0.55 : 1,
-                }}>
-                  <FestivalThumb entry={f} />
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div className="duo-headline">{f.config.name}</div>
-                    <div style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{f.config.location} · {f.config.dates}</div>
-                    {(isActive || locked) && (
-                      <div style={{ marginTop: 2, font: "650 13px/1.385 var(--f-ui)", color: isActive ? "var(--acc-ink)" : "var(--ink-2)" }}>
-                        {isActive ? "Selected" : f.previewOnly ? (locked ? "Early access · Plursky+" : "Early access") : "Soon"}
-                      </div>
-                    )}
-                  </div>
-                </button>
-              );
-            })}
-            {!list.length && <p style={{ padding: "24px 0", fontSize: 15, lineHeight: "21px", color: "var(--text-2)" }}>No festival by that name yet.</p>}
-          </div>
-          <div style={{ padding: "12px 20px 16px" }}>
-            <FieldButton onClick={() => finish(fallback ? fallback.config.id : null)}>Continue with {fallback ? (fallback.config.shortName || fallback.config.name) : (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name)}</FieldButton>
-          </div>
-        </>
-      )}
-    </div>
-  );
-}
 
 // Quick name: "What should Plursky call you?", asked once, on the first
 // thing that needs who you are (a first crew join), never in onboarding and
@@ -886,7 +614,7 @@ const _PLK_NAV_KEY = "plursky_nav_v1";
 // tags) is carried through untouched.
 const _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
 // Tabs that may be named in an address: the boot parser's list.
-const _PLK_LINK_TABS = ["home","map","lineup","spotify","me","memories","past","artists","recap"];
+const _PLK_LINK_TABS = ["home","find","map","lineup","spotify","me","memories","past","artists","recap"];
 function _plkNavRead() {
   try { const a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch { return []; }
 }
@@ -1176,7 +904,7 @@ function App() {
     return {
       // Crew deep-link without an explicit tab routes to Me so CrewCard mounts
       // and shows the invitation.
-      tab:             bootTab || (deepLinked || enteredFromLanding ? "home" : "landing"),
+      tab:             bootTab || (deepLinked || enteredFromLanding ? "home" : homeBootTab()),
       saved:           saved ?? [],
       spotifyConnected: spotifyTokenValid(),
       artist:          validArtist,
@@ -1259,7 +987,7 @@ function App() {
       const stack = [...(prev._navStack || [])];
       const entry = stack.pop();
       if (!entry) return prev.artist ? { ...prev, artist: null }
-        : { ...prev, tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me", pastEdition: null };
+        : { ...prev, tab: prev.tab === "home" || prev.tab === "find" ? "landing" : ["lineup", "map", "me"].includes(prev.tab) ? "home" : "me", pastEdition: null };
       return { ...prev, ...entry, _navStack: stack };
     });
   }, []);
@@ -1354,7 +1082,7 @@ function App() {
     if (_baseTitleRef.current == null) _baseTitleRef.current = document.title || "Plursky";
     if (state.tab === "landing") { document.title = _baseTitleRef.current; return; }
     const fest = (typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name)) || "";
-    const labels = { home: "Today", lineup: "Lineup", map: "Map", spotify: "Music", me: "Me", memories: "Memories", past: "Past festivals", artists: "Artists", recap: "Recap" };
+    const labels = { home: "Home", find: "Find a festival", lineup: "Lineup", map: "Map", spotify: "Music", me: "Me", memories: "Memories", past: "Past festivals", artists: "Artists", recap: "Recap" };
     const a = state.artist ? ARTISTS.find(x => x.id === state.artist) : null;
     const lead = a ? a.name : (labels[state.tab] || "");
     document.title = [lead, fest, "Plursky"].filter(Boolean).join(" · ");
@@ -1420,7 +1148,7 @@ function App() {
   // per load of a festival-scoped screen: "switch" when the festival switcher
   // reloaded into it, "link" for a ?f= link, otherwise "app_open".
   React.useEffect(() => {
-    if (state.tab === "landing") return;
+    if (state.tab === "landing" || state.tab === "find") return;
     const id = window.FESTIVAL_CONFIG?.id || null;
     if (!id || window.__plkFestivalOpenedSent) return;
     window.__plkFestivalOpenedSent = true;
@@ -1441,7 +1169,8 @@ function App() {
   // General Home is checked BEFORE state.artist: it is the one surface that is
   // not scoped to a festival, so no festival-scoped screen may mount under it
   // as a fallback (the landing gate asserts exactly this).
-  if (state.tab === "landing") body = <GeneralLandingScreen state={state} setState={setState} />;
+  if (state.tab === "landing") body = <HomeHub state={state} setState={setState} />;
+  else if (state.tab === "find") body = <FindFestivalScreen state={state} setState={setState} />;
   else if (state.artist) body = <ArtistScreen state={state} setState={setState} />;
   else if (state.tab === "home")     body = <HomeScreen     state={state} setState={setState} />;
   else if (state.tab === "map")      body = <MapScreen      state={state} setState={setState} />;
@@ -1455,6 +1184,15 @@ function App() {
 
   // status bar tint — dark pane on map, light elsewhere
   const statusBarStyle = state.tab === "map" && !state.artist ? "light" : "dark";
+  // Every festival screen but Today (which has its own print) wears the
+  // festival's sky across the top: the clock line and the title.
+  // Home and Find are about every festival, so nothing scoped to the active one
+  // (its sky, live strip, now-playing bar) shows there.
+  const general = state.tab === "landing" || state.tab === "find";
+  const skyTop = !state.artist && state.tab !== "home" && !general;
+  const skyNow = useSky(FESTIVAL_CONFIG);
+  const sky = !skyTop ? null : state.tab === "past" ? "night" : skyNow;
+  useNativeClockColor(sky, `${state.tab}|${state.artist || ""}`);
 
   return (
     <IOSDevice dark={statusBarStyle === "light"}>
@@ -1462,10 +1200,10 @@ function App() {
           own live/offline status, so it skips the top inset and the strip. */}
       {/* On Today the frame carries the print scope, so the tab bar takes the sheet
           (cream / ink, an ink rule and indicator) instead of the board's chrome. */}
-      <div className={[(state.tab === "home" && !state.artist) || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" ")} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: (state.tab === "home" && !state.artist) || state.tab === "landing" ? 0 : "var(--top-pad, 54px)" }}>
+      <div className={[(state.tab === "home" && !state.artist) ? "np" : "", "ps-frame", "ps-has-rail", skyTop ? "pk-frame" : ""].filter(Boolean).join(" ")} data-sky={sky || undefined} data-top={state.tab === "map" ? "wide" : undefined} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: (state.tab === "home" && !state.artist) || general ? 0 : "var(--top-pad, 54px)" }}>
         {/* StatusStrip reads the ACTIVE festival's live/offline state, so it
             is festival-scoped chrome and stays off General Home. */}
-        {!(state.tab === "home" && !state.artist) && state.tab !== "landing" && <StatusStrip />}
+        {!(state.tab === "home" && !state.artist) && !general && <StatusStrip />}
         <div style={{ flex: 1, position: "relative" }}>
           {/* Each tab arrives with a short fade (index.html .ps-view), so a
               switch reads as one surface replacing another, not a flash. An
@@ -1483,24 +1221,33 @@ function App() {
               top bar on Today, the search field on Lineup, the sheet on Map. */}
           <ToastHost />
         </div>
-        {/* No bottom nav on General Home. The bar is festival-scoped chrome —
-            Today / Lineup / Map all mean "of the active festival" — and
-            showing it on a screen with no festival chosen would be the same
-            implicit selection this wave removes. */}
+        {/* The same four tabs on every screen. On Home they belong to the
+            festival Home is showing, so Lineup, Map and Me open that one. */}
         {/* On a phone an artist page has no bar; on a computer the side
             rail stays (railOnly hides it below 1024px). */}
-        {state.tab !== "landing" && (() => {
-          const postFest = (() => { try { return Date.now() > (FESTIVAL_CONFIG?.endMs || Infinity); } catch { return false; } })();
+        {(() => {
+          const shown = general ? homePickItem(state.homePick, _homeContext()) : null;
+          const postFest = shown ? shown.kind === "been" || (!!shown.entry && _festivalPhase(shown.entry, Date.now()) === "ended")
+            : (() => { try { return Date.now() > (FESTIVAL_CONFIG?.endMs || Infinity); } catch { return false; } })();
           // Post-festival the Memories tab is in the bar, so "memories" maps
           // to itself; pre-festival it folds into Me (where its card lives).
           // The Artists directory is entered from Me, so Me stays lit on it.
           const meFold = postFest ? ["spotify", "recap", "past", "artists"] : ["spotify", "memories", "recap", "past", "artists"];
+          const go = t => {
+            if (t === "landing" || t === "find") setState(s => ({ ...s, tab: t, artist: null, _navStack: [] }));
+            else if (t === "home") setState(s => ({ ...s, artist: null, _navStack: [], ...(general ? { tab: "landing" } : homeTabTarget()) }));
+            else if (shown && ["lineup", "map", "memories", "spotify"].includes(t)) homeOpen(shown, t, setState);
+            else if (t === "me" && homeOwnsMe(shown)) homeOpen(shown, t, setState);
+            else setState(s => ({ ...s, tab: t, artist: null, _navStack: [] }));
+          };
           return (
             <TabBar
-              active={meFold.includes(state.tab) ? "me" : state.tab}
+              active={general ? "home" : meFold.includes(state.tab) ? "me" : state.tab}
               current={state.artist ? null : state.tab}
               railOnly={!!state.artist}
-              onChange={t => setState({ ...state, tab: t, artist: null, _navStack: [] })}
+              postFest={postFest}
+              festival={shown ? shown.name : null}
+              onChange={go}
             />
           );
         })()}
@@ -1525,11 +1272,11 @@ function App() {
       {/* Festival-scoped like the status strip and tab bar: it reads the ACTIVE
           festival and starts its geolocation flow, so General Home, which is
           before any festival is chosen, never mounts it. */}
-      {state.tab !== "landing" && window.NowPlayingBar && React.createElement(window.NowPlayingBar)}
+      {!general && window.NowPlayingBar && React.createElement(window.NowPlayingBar)}
       <BatterySaverToast />
       {/* Opt-in set tracking (off until accepted in Me). General Home mounts it
           only for a phone that already said yes for the active festival. */}
-      <SetTrackingMount landing={state.tab === "landing"} />
+      <SetTrackingMount landing={general} />
     </IOSDevice>
   );
 }

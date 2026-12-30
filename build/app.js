@@ -41,190 +41,6 @@ function VfxParticleField({
     });
   }));
 }
-function _onbHeadliners(n, keep = () => true) {
-  var lineup = (typeof activeLineup === "function" ? activeLineup() : ARTISTS) || [];
-  var face = a => typeof getPermanentArtistImage === "function" && getPermanentArtistImage(a.name) ? 1 : 0;
-  var seen = new Set();
-  return lineup.filter(keep).sort((a, b) => (a.day == null) - (b.day == null) || face(b) - face(a) || (b.tier || 0) - (a.tier || 0) || a.day - b.day || toNightMin(a.start) - toNightMin(b.start)).filter(a => {
-    var k = String(a.name || "").toLowerCase();
-    if (seen.has(k)) return false;
-    seen.add(k);
-    return true;
-  }).slice(0, n);
-}
-function OnbSchedulePreview() {
-  var rows = _onbHeadliners(4, a => a.day != null).sort((a, b) => a.day - b.day || toNightMin(a.start) - toNightMin(b.start)).slice(0, 3);
-  return React.createElement("div", {
-    className: "duo-card",
-    style: {
-      padding: "6px 12px"
-    }
-  }, rows.map((a, i) => {
-    var st = STAGES.find(s => s.id === a.stage);
-    var on = i === 0;
-    return React.createElement("div", {
-      key: a.id,
-      className: `duo-lrow${on ? " plan" : ""}`,
-      style: {
-        margin: "2px -4px",
-        paddingLeft: 8
-      }
-    }, React.createElement("div", {
-      className: `duo-data${on ? "" : " duo-ink2"}`,
-      style: {
-        width: 72,
-        flexShrink: 0,
-        whiteSpace: "nowrap",
-        fontSize: 13
-      }
-    }, fmt12(a.start)), React.createElement(DuoAvatar, {
-      name: a.name,
-      size: 42,
-      ring: on ? "on" : ""
-    }), React.createElement("div", {
-      style: {
-        flex: 1,
-        minWidth: 0
-      }
-    }, React.createElement("div", {
-      className: "duo-headline duo-name",
-      style: {
-        fontWeight: 700
-      }
-    }, a.name), React.createElement("div", {
-      style: {
-        font: "400 13px/1.385 var(--f-ui)",
-        color: "var(--ink-2)"
-      }
-    }, FESTIVAL_CONFIG.dayDates?.[a.day]?.name || "", st ? ` · ${st.name}` : "")), React.createElement("span", {
-      className: "duo-add",
-      "aria-hidden": "true",
-      ...(on ? {
-        "aria-pressed": "true"
-      } : {}),
-      style: {
-        color: on ? "var(--on-acc)" : "var(--ink-2)"
-      }
-    }, React.createElement("span", {
-      style: on ? {
-        background: "var(--acc)",
-        boxShadow: "0 6px 16px -8px var(--acc-55)"
-      } : undefined
-    }, React.createElement("svg", {
-      width: "16",
-      height: "16",
-      viewBox: "0 0 24 24",
-      fill: "none",
-      stroke: "currentColor",
-      strokeWidth: "2.4",
-      strokeLinecap: "round",
-      strokeLinejoin: "round"
-    }, on ? React.createElement("path", {
-      d: "M5 12.5 L10 17.5 L19 7"
-    }) : React.createElement("path", {
-      d: "M12 5 V19 M5 12 H19"
-    })))));
-  }), React.createElement(PhotoCreditLink, {
-    style: {
-      padding: 0
-    }
-  }));
-}
-function OnbCardPreview({
-  artists,
-  count = 1
-}) {
-  var [cards, setCards] = React.useState({});
-  React.useEffect(() => {
-    var live = true;
-    var made = [];
-    (async () => {
-      var _loop = async function (i) {
-          var c = null;
-          try {
-            c = typeof _renderHeroPreview === "function" ? await _renderHeroPreview(a) : typeof _renderHeroCard === "function" ? await _renderHeroCard(a) : null;
-          } catch {}
-          if (!live || !c) return 0;
-          var blob = await new Promise(r => c.toBlob(r, "image/png"));
-          if (!live || !blob) return 0;
-          var u = URL.createObjectURL(blob);
-          made.push(u);
-          setCards(prev => ({
-            ...prev,
-            [i]: {
-              url: u
-            }
-          }));
-        },
-        _ret;
-      for (var [i, a] of artists.slice(0, count).entries()) {
-        _ret = await _loop(i);
-        if (_ret === 0) continue;
-      }
-    })();
-    return () => {
-      live = false;
-      made.forEach(u => {
-        try {
-          URL.revokeObjectURL(u);
-        } catch {}
-      });
-    };
-  }, []);
-  return React.createElement("div", null, React.createElement("div", {
-    className: count === 1 ? "onb-card" : "onb-fan"
-  }, artists.slice(0, count).map((a, i) => React.createElement("div", {
-    key: a.id
-  }, React.createElement("div", {
-    style: {
-      aspectRatio: "4 / 5",
-      borderRadius: 14,
-      overflow: "hidden",
-      background: "var(--paper-2)"
-    }
-  }, cards[i] && React.createElement("img", {
-    src: cards[i].url,
-    alt: `${a.name} set card`,
-    style: {
-      width: "100%",
-      height: "100%",
-      display: "block"
-    }
-  }))))), React.createElement(PhotoCreditLink, null));
-}
-function OnbEditorialPlan({
-  heads
-}) {
-  var lineup = (typeof activeLineup === "function" ? activeLineup() : ARTISTS) || [];
-  var isCrssd = FESTIVAL_CONFIG.id === "crssd-fall-2026";
-  var featured = isCrssd && lineup.find(a => a.id === "crssd-chris-lake-b2b-disclosure" && a.day === 2 && a.start === "20:30");
-  var other = heads.find(a => a.day != null && a.start);
-  var act = featured || other;
-  var st = act && STAGES.find(s => s.id === act.stage);
-  var day = act && FESTIVAL_CONFIG.dayDates?.[act.day]?.name;
-  return React.createElement("div", {
-    className: "onb-editorial"
-  }, React.createElement("div", {
-    className: "onb-editorial-content"
-  }, React.createElement("div", {
-    className: "onb-editorial-kicker"
-  }, "01 / THE PLAN"), React.createElement("h1", null, "Your night.", React.createElement("br", null), "Already", React.createElement("br", null), "taking shape."), React.createElement("p", {
-    className: "onb-editorial-sub"
-  }, "Find the set. Save it. Know exactly where to be."), act && React.createElement("div", {
-    className: "onb-editorial-hero"
-  }, React.createElement("div", {
-    className: "onb-editorial-art",
-    "aria-hidden": "true"
-  }, React.createElement("span", null, "LIVE", React.createElement("br", null), "SETS")), React.createElement("div", {
-    className: "onb-editorial-detail"
-  }, React.createElement("span", {
-    className: "onb-editorial-label"
-  }, day?.toUpperCase(), st ? ` · ${st.name.toUpperCase()}` : ""), React.createElement("strong", null, act.name), React.createElement("span", {
-    className: "onb-editorial-time"
-  }, fmt12(act.start), act.end ? `–${fmt12(act.end)}` : "", React.createElement("br", null), FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name), React.createElement("span", {
-    className: "onb-editorial-save"
-  }, "+ SAVE SET"))), React.createElement(OnbSchedulePreview, null)));
-}
 var PLURSKY_APP_STORE_URL = "https://apps.apple.com/us/app/plursky-live/id6768888507";
 function onbScanAvailable() {
   return !!(window.Capacitor?.isNativePlatform?.() && window.Capacitor?.Plugins?.PhotoScan?.scan);
@@ -250,6 +66,7 @@ function OnbScanArt() {
 }
 function OnbScanStep({
   native,
+  auto = false,
   onFound,
   onNext
 }) {
@@ -284,6 +101,7 @@ function OnbScanStep({
       if (stopped.current) return;
       var sum = _pastScanSummary(res.found);
       if (!sum.total) {
+        window.plurskyToast?.("No festival photos found. Tap the ones you remember.");
         onNext();
         return;
       }
@@ -301,6 +119,9 @@ function OnbScanStep({
       onNext();
     }
   };
+  React.useEffect(() => {
+    if (auto) run();
+  }, []);
   var skip = () => {
     stopped.current = true;
     onNext();
@@ -383,7 +204,7 @@ function OnbScanStep({
     }
   }, React.createElement(FieldButton, {
     "data-onb-scan-add": true,
-    onClick: () => onFound(found.result)
+    onClick: () => onFound(found.result, found.sum.years)
   }, "Add them to Memories"), React.createElement(FieldButton, {
     "data-onb-scan-skip": true,
     kind: "secondary",
@@ -443,256 +264,6 @@ function OnbScanStep({
     kind: "secondary",
     onClick: skip
   }, native ? "Skip for now" : "Continue on the web")))));
-}
-function OnboardingModal({
-  onDone,
-  setState,
-  state
-}) {
-  var native = React.useMemo(() => onbScanAvailable(), []);
-  var [page, setPage] = React.useState("scan");
-  var [q, setQ] = React.useState("");
-  var heads = React.useMemo(() => _onbHeadliners(3), []);
-  var arrivedAt = React.useRef(state && !["home", "landing"].includes(state.tab) ? state.tab : null);
-  var arrivedEdition = React.useRef(state && state.tab === "past" ? state.pastEdition || null : null);
-  var arrivedArtist = React.useRef(state ? state.artist || null : null);
-  var finish = (festId, tab = arrivedAt.current || "home") => {
-    try {
-      localStorage.setItem("onboarded", ONBOARD_VERSION);
-    } catch {}
-    var asArrived = tab === (arrivedAt.current || "home");
-    if (festId && festId !== FESTIVAL_CONFIG.id) {
-      try {
-        sessionStorage.setItem("plursky_landing_entered", festId);
-      } catch {}
-      setActiveFestivalAndReload(festId, {
-        tab,
-        edition: asArrived ? arrivedEdition.current : null
-      });
-      return;
-    }
-    setState(s => ({
-      ...s,
-      tab,
-      artist: asArrived ? arrivedArtist.current : null
-    }));
-    onDone();
-  };
-  var addFound = result => {
-    _pastScanHandoffSet(result);
-    finish(null, "memories");
-  };
-  var PAGES = [{
-    title: "Plan the night.",
-    body: "Save the sets you want and see what’s on now, next and at every stage.",
-    preview: React.createElement(OnbSchedulePreview, null)
-  }, {
-    title: "Know what you caught.",
-    body: "Your photos and clips land on the artist, stage and time they happened.",
-    preview: React.createElement(OnbCardPreview, {
-      artists: heads,
-      count: 1
-    })
-  }, {
-    title: "Keep the weekend.",
-    body: "Every set you catch becomes a card for your recap.",
-    preview: React.createElement(OnbCardPreview, {
-      artists: heads,
-      count: 3
-    }),
-    plus: "keeps the full weekend in 1080p — no watermark, cloud backup, offline maps."
-  }];
-  var scanFirst = page === "scan";
-  var story = typeof page === "number" && page < 3;
-  var cur = PAGES[story ? page : 2];
-  var term = q.trim();
-  var now = Date.now();
-  var upcoming = FESTIVALS_REGISTRY.filter(f => (f.config.endMs || 0) >= now).sort((a, b) => (a.config.startMs || 0) - (b.config.startMs || 0));
-  var list = upcoming.filter(f => !term || billedNameMatches(`${f.config.name} ${f.config.location}`, term));
-  var openNow = !FESTIVAL_CONFIG.endMs || FESTIVAL_CONFIG.endMs >= now;
-  var fallback = openNow ? null : upcoming.find(f => typeof landingCanEnter === "function" ? landingCanEnter(f, now, !!window._isPlusSub?.()) : f.available) || null;
-  return React.createElement("div", {
-    role: "dialog",
-    "aria-modal": "true",
-    "aria-label": "Welcome to Plursky",
-    style: {
-      position: "absolute",
-      inset: 0,
-      zIndex: 100,
-      background: "var(--paper)",
-      color: "var(--ink)",
-      display: "flex",
-      flexDirection: "column",
-      paddingTop: "var(--top-pad, 0px)",
-      paddingBottom: "env(safe-area-inset-bottom, 0px)",
-      animation: "fadeIn .25s"
-    },
-    className: page === 0 ? "onb-editorial-modal media-scope" : story ? `onb-story onb-story-${page} media-scope` : ""
-  }, React.createElement("div", {
-    className: page === 0 ? "onb-editorial-top" : "",
-    style: {
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      minHeight: 52,
-      padding: "0 8px 0 20px"
-    }
-  }, React.createElement("span", {
-    className: story ? "duo-data-s duo-ink2" : "duo-label duo-ink3"
-  }, scanFirst ? "Welcome" : story ? page === 0 ? "PLURSKY / FIELD MODE" : `${page + 1} / 3` : "Almost there"), story && React.createElement("button", {
-    onClick: () => setPage(3),
-    style: {
-      ...fieldIconBtn,
-      width: "auto",
-      padding: "0 12px",
-      color: "var(--text-2)",
-      fontSize: 15,
-      fontWeight: 500
-    }
-  }, "Skip")), scanFirst ? React.createElement(OnbScanStep, {
-    native: native,
-    onFound: addFound,
-    onNext: () => setPage(native ? 3 : 0)
-  }) : story ? page === 0 ? React.createElement("div", {
-    className: "onb-editorial-page"
-  }, React.createElement(OnbEditorialPlan, {
-    heads: heads
-  }), React.createElement("div", {
-    className: "onb-editorial-bottom"
-  }, React.createElement("div", {
-    className: "onb-editorial-rule"
-  }), React.createElement("p", null, "Build your own route through the weekend."), React.createElement("button", {
-    onClick: () => setPage(1),
-    className: "onb-editorial-continue"
-  }, "Continue ", React.createElement("span", {
-    "aria-hidden": "true"
-  }, "→")), React.createElement("div", {
-    className: "onb-editorial-dots",
-    "aria-label": "Page 1 of 3"
-  }, React.createElement("i", null), React.createElement("i", null), React.createElement("i", null)))) : React.createElement(React.Fragment, null, React.createElement("div", {
-    key: page,
-    style: {
-      flex: 1,
-      minHeight: 0,
-      overflowY: "auto",
-      padding: "8px 20px 0",
-      display: "flex",
-      flexDirection: "column",
-      justifyContent: "center",
-      animation: "fadeIn .2s"
-    }
-  }, cur.preview), React.createElement("div", {
-    style: {
-      padding: "24px 20px 16px"
-    }
-  }, React.createElement("h1", {
-    style: {
-      margin: 0,
-      font: "800 34px/1.15 var(--f-display)",
-      letterSpacing: "-0.02em"
-    }
-  }, cur.title), React.createElement("p", {
-    className: "duo-body duo-ink2",
-    style: {
-      margin: cur.plus ? "10px 0 12px" : "10px 0 24px"
-    }
-  }, cur.body), cur.plus && React.createElement("p", {
-    style: {
-      margin: "0 0 24px",
-      fontSize: 13,
-      lineHeight: "18px",
-      color: "var(--text-2)"
-    }
-  }, React.createElement("span", {
-    style: {
-      color: "var(--acc-ink)",
-      fontWeight: 650
-    }
-  }, "Plursky+"), " ", cur.plus), React.createElement(FieldButton, {
-    onClick: () => setPage(p => Math.min(p + 1, 3))
-  }, page < 2 ? "Continue" : "Choose your festival"))) : React.createElement(React.Fragment, null, React.createElement("div", {
-    style: {
-      padding: "0 20px 8px"
-    }
-  }, React.createElement("h1", {
-    className: "duo-title",
-    style: {
-      margin: "0 0 12px"
-    }
-  }, "Where are you raving next?"), React.createElement("input", {
-    value: q,
-    onChange: e => setQ(e.target.value),
-    placeholder: "Search festivals",
-    "aria-label": "Search festivals",
-    className: "duo-input",
-    style: {
-      padding: "0 16px"
-    }
-  })), React.createElement("div", {
-    style: {
-      flex: 1,
-      minHeight: 0,
-      overflowY: "auto",
-      padding: "0 20px"
-    }
-  }, list.map(f => {
-    var isActive = f.config.id === FESTIVAL_CONFIG.id;
-    var locked = typeof landingCanEnter === "function" ? !landingCanEnter(f, Date.now(), !!window._isPlusSub?.()) : !f.available;
-    return React.createElement("button", {
-      key: f.config.id,
-      disabled: locked,
-      onClick: () => finish(f.config.id),
-      style: {
-        width: "100%",
-        display: "flex",
-        alignItems: "center",
-        gap: 12,
-        minHeight: 72,
-        padding: "8px 0",
-        background: "transparent",
-        border: "none",
-        borderBottom: "1px solid var(--line)",
-        color: "var(--ink)",
-        textAlign: "left",
-        fontFamily: "inherit",
-        cursor: locked ? "default" : "pointer",
-        opacity: locked ? 0.55 : 1
-      }
-    }, React.createElement(FestivalThumb, {
-      entry: f
-    }), React.createElement("div", {
-      style: {
-        flex: 1,
-        minWidth: 0
-      }
-    }, React.createElement("div", {
-      className: "duo-headline"
-    }, f.config.name), React.createElement("div", {
-      style: {
-        font: "400 13px/1.385 var(--f-ui)",
-        color: "var(--ink-2)"
-      }
-    }, f.config.location, " · ", f.config.dates), (isActive || locked) && React.createElement("div", {
-      style: {
-        marginTop: 2,
-        font: "650 13px/1.385 var(--f-ui)",
-        color: isActive ? "var(--acc-ink)" : "var(--ink-2)"
-      }
-    }, isActive ? "Selected" : f.previewOnly ? locked ? "Early access · Plursky+" : "Early access" : "Soon")));
-  }), !list.length && React.createElement("p", {
-    style: {
-      padding: "24px 0",
-      fontSize: 15,
-      lineHeight: "21px",
-      color: "var(--text-2)"
-    }
-  }, "No festival by that name yet.")), React.createElement("div", {
-    style: {
-      padding: "12px 20px 16px"
-    }
-  }, React.createElement(FieldButton, {
-    onClick: () => finish(fallback ? fallback.config.id : null)
-  }, "Continue with ", fallback ? fallback.config.shortName || fallback.config.name : FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name))));
 }
 function QuickNameSheet({
   onDone,
@@ -1432,7 +1003,7 @@ function useSetSoonNotice(state, setState) {
 }
 var _PLK_NAV_KEY = "plursky_nav_v1";
 var _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
-var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists", "recap"];
+var _PLK_LINK_TABS = ["home", "find", "map", "lineup", "spotify", "me", "memories", "past", "artists", "recap"];
 function _plkNavRead() {
   try {
     var a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]");
@@ -1676,7 +1247,7 @@ function App() {
     var deepLinked = typeof landingShouldOpenGeneral === "function" ? !landingShouldOpenGeneral(validParams) : true;
     var bootTab = (validStage ? "lineup" : validTab) || (validCrew ? "me" : null);
     return {
-      tab: bootTab || (deepLinked || enteredFromLanding ? "home" : "landing"),
+      tab: bootTab || (deepLinked || enteredFromLanding ? "home" : homeBootTab()),
       saved: saved ?? [],
       spotifyConnected: spotifyTokenValid(),
       artist: validArtist,
@@ -1777,7 +1348,7 @@ function App() {
         artist: null
       } : {
         ...prev,
-        tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me",
+        tab: prev.tab === "home" || prev.tab === "find" ? "landing" : ["lineup", "map", "me"].includes(prev.tab) ? "home" : "me",
         pastEdition: null
       };
       return {
@@ -1873,7 +1444,8 @@ function App() {
     }
     var fest = typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name) || "";
     var labels = {
-      home: "Today",
+      home: "Home",
+      find: "Find a festival",
       lineup: "Lineup",
       map: "Map",
       spotify: "Music",
@@ -1936,7 +1508,7 @@ function App() {
     };
   }, [state.saved.join(",")]);
   React.useEffect(() => {
-    if (state.tab === "landing") return;
+    if (state.tab === "landing" || state.tab === "find") return;
     var id = window.FESTIVAL_CONFIG?.id || null;
     if (!id || window.__plkFestivalOpenedSent) return;
     window.__plkFestivalOpenedSent = true;
@@ -1957,7 +1529,10 @@ function App() {
     });
   }, [state.tab, state.artist]);
   var body;
-  if (state.tab === "landing") body = React.createElement(GeneralLandingScreen, {
+  if (state.tab === "landing") body = React.createElement(HomeHub, {
+    state: state,
+    setState: setState
+  });else if (state.tab === "find") body = React.createElement(FindFestivalScreen, {
     state: state,
     setState: setState
   });else if (state.artist) body = React.createElement(ArtistScreen, {
@@ -1992,18 +1567,25 @@ function App() {
     setState: setState
   });
   var statusBarStyle = state.tab === "map" && !state.artist ? "light" : "dark";
+  var general = state.tab === "landing" || state.tab === "find";
+  var skyTop = !state.artist && state.tab !== "home" && !general;
+  var skyNow = useSky(FESTIVAL_CONFIG);
+  var sky = !skyTop ? null : state.tab === "past" ? "night" : skyNow;
+  useNativeClockColor(sky, `${state.tab}|${state.artist || ""}`);
   return React.createElement(IOSDevice, {
     dark: statusBarStyle === "light"
   }, React.createElement("div", {
-    className: [state.tab === "home" && !state.artist || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" "),
+    className: [state.tab === "home" && !state.artist ? "np" : "", "ps-frame", "ps-has-rail", skyTop ? "pk-frame" : ""].filter(Boolean).join(" "),
+    "data-sky": sky || undefined,
+    "data-top": state.tab === "map" ? "wide" : undefined,
     style: {
       position: "absolute",
       inset: 0,
       display: "flex",
       flexDirection: "column",
-      paddingTop: state.tab === "home" && !state.artist || state.tab === "landing" ? 0 : "var(--top-pad, 54px)"
+      paddingTop: state.tab === "home" && !state.artist || general ? 0 : "var(--top-pad, 54px)"
     }
-  }, !(state.tab === "home" && !state.artist) && state.tab !== "landing" && React.createElement(StatusStrip, null), React.createElement("div", {
+  }, !(state.tab === "home" && !state.artist) && !general && React.createElement(StatusStrip, null), React.createElement("div", {
     style: {
       flex: 1,
       position: "relative"
@@ -2018,8 +1600,9 @@ function App() {
       display: "flex",
       flexDirection: "column"
     }
-  }, body), React.createElement(ToastHost, null)), state.tab !== "landing" && (() => {
-    var postFest = (() => {
+  }, body), React.createElement(ToastHost, null)), (() => {
+    var shown = general ? homePickItem(state.homePick, _homeContext()) : null;
+    var postFest = shown ? shown.kind === "been" || !!shown.entry && _festivalPhase(shown.entry, Date.now()) === "ended" : (() => {
       try {
         return Date.now() > (FESTIVAL_CONFIG?.endMs || Infinity);
       } catch {
@@ -2027,16 +1610,33 @@ function App() {
       }
     })();
     var meFold = postFest ? ["spotify", "recap", "past", "artists"] : ["spotify", "memories", "recap", "past", "artists"];
-    return React.createElement(TabBar, {
-      active: meFold.includes(state.tab) ? "me" : state.tab,
-      current: state.artist ? null : state.tab,
-      railOnly: !!state.artist,
-      onChange: t => setState({
-        ...state,
+    var go = t => {
+      if (t === "landing" || t === "find") setState(s => ({
+        ...s,
         tab: t,
         artist: null,
         _navStack: []
-      })
+      }));else if (t === "home") setState(s => ({
+        ...s,
+        artist: null,
+        _navStack: [],
+        ...(general ? {
+          tab: "landing"
+        } : homeTabTarget())
+      }));else if (shown && ["lineup", "map", "memories", "spotify"].includes(t)) homeOpen(shown, t, setState);else if (t === "me" && homeOwnsMe(shown)) homeOpen(shown, t, setState);else setState(s => ({
+        ...s,
+        tab: t,
+        artist: null,
+        _navStack: []
+      }));
+    };
+    return React.createElement(TabBar, {
+      active: general ? "home" : meFold.includes(state.tab) ? "me" : state.tab,
+      current: state.artist ? null : state.tab,
+      railOnly: !!state.artist,
+      postFest: postFest,
+      festival: shown ? shown.name : null,
+      onChange: go
     });
   })()), typeof ScheduleWatch === "function" && React.createElement(ScheduleWatch, {
     saved: state.saved
@@ -2057,8 +1657,8 @@ function App() {
   }), quickNameOpen && !showOnboarding && React.createElement(QuickNameSheet, {
     edit: quickNameEdit,
     onDone: quickNameDone
-  }), state.tab !== "landing" && window.NowPlayingBar && React.createElement(window.NowPlayingBar), React.createElement(BatterySaverToast, null), React.createElement(SetTrackingMount, {
-    landing: state.tab === "landing"
+  }), !general && window.NowPlayingBar && React.createElement(window.NowPlayingBar), React.createElement(BatterySaverToast, null), React.createElement(SetTrackingMount, {
+    landing: general
   }));
 }
 var styleTag = document.createElement("style");
@@ -2221,7 +1821,7 @@ function SetStartingCinematic() {
         var saved = JSON.parse(localStorage.getItem(`${FESTIVAL_CONFIG.id}_saved_v1`) || "[]");
         if (!saved.length || !NOW.time || NOW.night == null) return;
         var nowMin = toNightMin(NOW.time);
-        var _loop2 = function (_id) {
+        var _loop = function (_id) {
             var a = activeLineup().find(x => x.id === _id);
             if (!a || a.day !== NOW.night) return 0;
             var startMin = toNightMin(a.start);
@@ -2241,11 +1841,11 @@ function SetStartingCinematic() {
               };
             }
           },
-          _ret2;
+          _ret;
         for (var _id of saved) {
-          _ret2 = _loop2(_id);
-          if (_ret2 === 0) continue;
-          if (_ret2) return _ret2.v;
+          _ret = _loop(_id);
+          if (_ret === 0) continue;
+          if (_ret) return _ret.v;
         }
       } catch {}
     };

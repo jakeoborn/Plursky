@@ -106,7 +106,7 @@ function SpotifyScreen({ state, setState }) {
     <ScreenFrame bg="var(--paper)">
       {/* TopBar brings its own 20px side padding: a second 20 here set the
           title 20px in from everything under it. */}
-      <div style={{ padding: "8px 0" }}>
+      <div className="pk-top" style={{ padding: "8px 0" }}>
         <TopBar title="Music" sub="SOUNDTRACK" tight />
       </div>
 
@@ -412,7 +412,7 @@ function SoundtrackBand({ saved }) {
     <div className="vx-band" data-soundtrack-band={faces.length >= 3 ? faces.length : 0} aria-hidden="true">
       {faces.length >= 3
         ? faces.map(({ id, rec }) => <span key={id}><img src={rec.url} alt="" loading="lazy" decoding="async" style={artistFaceStyle(rec)} /></span>)
-        : <span><img src="./night-speakers.webp" alt="" loading="lazy" decoding="async" /></span>}
+        : <span className="pk" data-sky={festivalPrint(FESTIVAL_CONFIG.id).sky}><PrintScene id={FESTIVAL_CONFIG.id} photo /></span>}
     </div>
   );
 }
@@ -7418,7 +7418,7 @@ function MemoriesScreen({ state, setState }) {
           scroller both problems go away, and at normal type it looks the
           same until you scroll. */}
       <ScrollBody ref={scrollRef} style={{ padding: "0 20px calc(94px + env(safe-area-inset-bottom, 0px))" }}>
-        <div style={{ margin: "0 -20px" }}>
+        <div className="pk-top" style={{ margin: "0 -20px" }}>
           <TopBar
             title="Memories"
             // No "0 MOMENTS": an empty library says so in its own words below.
@@ -7696,11 +7696,13 @@ function MemoriesScreen({ state, setState }) {
                                             available it points at Scan
                                             instead (_memoriesImportCopy) */}
         {totalCount === 0 && attendedTotal === 0 && (
-          <div className="mem-first">
+          <div className="mem-first pk" data-sky={festivalPrint(FESTIVAL_CONFIG.id).sky}>
             <h2>Your weekend, remembered</h2>
             <p>
               {_memoriesImportCopy(pickerAvailable, scanAvailable).invite}
             </p>
+            <PrintScene id={FESTIVAL_CONFIG.id} eager />
+            <div className="pk-band">
             {pickerAvailable
               ? <FieldButton onClick={handlePickClick}>Import from camera roll</FieldButton>
               : (
@@ -7715,6 +7717,7 @@ function MemoriesScreen({ state, setState }) {
               <FieldButton data-mem-mark-sets kind="secondary" style={{ marginTop: 10 }}
                 onClick={() => setState(s => ({ ...s, tab: "recap", artist: null }))}>Mark the sets you saw</FieldButton>
             )}
+            </div>
           </div>
         )}
         {totalCount === 0 && attendedTotal > 0 && (
@@ -8284,16 +8287,12 @@ function MeScreen({ state, setState }) {
   const tagline = passLive
     ? `DAY ${NOW.night} OF ${_fname}`
     : `${_fname}${_cfg.dates ? ` · ${_cfg.dates.toUpperCase()}` : ""}`;
-  // The pass's photo: the festival's licensed art, as on the chooser.
-  const _passRec = typeof festivalArtFor === "function" ? festivalArtFor(_cfg.id) : null;
-  const [passFailed, setPassFailed] = React.useState(false);
-  const passPhoto = _passRec && /^festival-art\/[a-z0-9-]+\.webp$/.test(_passRec.card || "") && !passFailed ? _passRec.card : null;
 
   return (
     <ScreenFrame bg="var(--paper)">
       {/* TopBar brings its own 20px side padding: a second 20 here set the
           title 20px in from everything under it. */}
-      <div style={{ padding: "8px 0" }}>
+      <div className="pk-top" style={{ padding: "8px 0" }}>
         <TopBar title="Me" tight />
       </div>
       <ScrollBody ref={useStaggerFade("me")} style={{ padding: "10px 20px 94px" }}>
@@ -8302,14 +8301,9 @@ function MeScreen({ state, setState }) {
             as the pass's stamp. With no photo for this festival the card
             keeps its shape on the accent wash. ─────────────────────── */}
         <section data-animate data-me-pass aria-label="Your festival pass" style={{ margin: "4px 0 16px" }}>
-          <div className={`me-pass${passPhoto ? "" : " plain"}`}>
-            {passPhoto && (
-              <span className="me-pass-media" aria-hidden="true">
-                <img src={`./${passPhoto}`} alt="" decoding="async" onError={() => setPassFailed(true)} />
-                <span className="me-pass-scrim" />
-              </span>
-            )}
+          <div className="me-pass pk" data-sky={festivalPrint(_cfg.id).sky}>
             <span className="me-pass-stamp">{passLive && <i aria-hidden="true" />}<span>{tagline}</span></span>
+            <PrintScene id={_cfg.id} eager />
             <div className="me-pass-who">
               <div
                 onClick={profile ? undefined : promptName}
@@ -11542,10 +11536,13 @@ function RecapStart({ state, setState, onDone }) {
   }, []);
   if (!nights.length) {
     return (
-      <div className="mem-first recap-first" data-recap-empty>
+      <div className="mem-first recap-first pk" data-sky="sunrise" data-recap-empty style={{ marginTop: -10 }}>
         <h2>Your recap starts here</h2>
         <p>Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in.</p>
+        <PrintScene id={FESTIVAL_CONFIG.id} eager />
+        <div className="pk-band">
         <FieldButton data-recap-lineup onClick={() => setState(s => ({ ...s, tab: "lineup", artist: null, _navStack: [] }))}>Open the lineup</FieldButton>
+        </div>
       </div>
     );
   }
@@ -11640,7 +11637,7 @@ function RecapScreen({ state, setState }) {
     const archived = Object.values(archive).filter(f => f.id !== CFG.id);
     return (
       <ScreenFrame bg="var(--paper)">
-        <div style={{ padding: "8px 20px", display: "flex", alignItems: "center", gap: 10 }}>
+        <div className="pk-top" style={{ padding: "8px 20px 8px 8px", display: "flex", alignItems: "center", gap: 0 }}>
           <button onClick={back} aria-label="Back" style={{
             background: "transparent", border: "none", padding: 0, cursor: "pointer",
             fontSize: 22, color: "var(--ink)", lineHeight: 1, width: 44, height: 44,
@@ -11663,7 +11660,7 @@ function RecapScreen({ state, setState }) {
 
   return (
     <ScreenFrame bg="var(--paper)">
-      <div style={{ padding: "8px 20px", display: "flex", alignItems: "center", gap: 10, background: "var(--paper)" }}>
+      <div className="pk-top" style={{ padding: "8px 20px 8px 8px", display: "flex", alignItems: "center", gap: 0 }}>
         <button onClick={back} aria-label="Back" style={{
           background: "transparent", border: "none", padding: 0, cursor: "pointer",
           fontSize: 22, color: "var(--ink)", lineHeight: 1, width: 44, height: 44,

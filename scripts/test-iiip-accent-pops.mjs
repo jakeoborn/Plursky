@@ -108,7 +108,7 @@ try {
           check(t.fid === fid, `${tag}: mounted ${t.fid}, want ${fid}`);
           check(t.mode === pick, `${tag}: mode is ${t.mode}`);
           // The hero is the festival's block print, the same ink band for everyone (2026-12-29); the pops live below it.
-          check(t.cutBg === 'rgb(17, 40, 43)' && t.cutAA.length > 0 && t.cutAA.every(x => x.r >= 4.5), `${tag}: the hero's band is ${t.cutBg}, words ${JSON.stringify(t.cutAA)} (want ink #11282B, ≥4.5)`);
+          check(t.cutBg === 'rgb(201, 40, 90)' && t.cutAA.length > 0 && t.cutAA.every(x => x.r >= 4.5), `${tag}: the hero's band is ${t.cutBg}, words ${JSON.stringify(t.cutAA)} (want the festival's sky #C9285A, ≥4.5)`);
           if (pops) {
             check(t.ledger.pops, `${tag}: the ledger row does not opt in (print.pops)`);
             check(t.attr === 'on', `${tag}: <html data-fest-pop> is ${t.attr}, want "on"`);
@@ -139,7 +139,7 @@ try {
             check(m.selBg === t.ledger.accRgb, `${tag}: the selected map chip is ${m.selBg}, want the accent ${t.ledger.accRgb}`);
           } else {
             check(m.shadow === 'none', `${tag}: the base map header has a shadow ${m.shadow}`);
-            check(m.selBg === INK[pick], `${tag}: the base selected map chip is ${m.selBg}, want ink ${INK[pick]}`);
+            check(m.selBg === 'rgb(255, 240, 208)', `${tag}: the base selected map chip is ${m.selBg}, want the cream of the words on the sky`);
           }
 
           // ── Stage chips: the open lineup header's stage rows (one stage picked), then

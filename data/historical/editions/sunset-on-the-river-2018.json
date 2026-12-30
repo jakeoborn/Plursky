@@ -5,7 +5,7 @@
  "year": 2018,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -34,12 +34,6 @@
    "key": "marshmello",
    "performers": [
     "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
    ]
   },
   {
@@ -48,12 +42,6 @@
    "key": "rezz",
    "performers": [
     "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
    ]
   },
   {
@@ -62,12 +50,6 @@
    "key": "nghtmre",
    "performers": [
     "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
    ]
   },
   {
@@ -76,12 +58,14 @@
    "key": "san-holo",
    "performers": [
     "san-holo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2018:slander",
+   "name": "Slander",
+   "key": "slander",
+   "performers": [
+    "slander"
    ]
   },
   {
@@ -90,12 +74,6 @@
    "key": "k-d",
    "performers": [
     "k-d"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
    ]
   },
   {
@@ -104,12 +82,6 @@
    "key": "elephante",
    "performers": [
     "elephante"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
    ]
   },
   {
@@ -118,12 +90,6 @@
    "key": "two-friends",
    "performers": [
     "two-friends"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
    ]
   },
   {
@@ -132,12 +98,6 @@
    "key": "loud-luxury",
    "performers": [
     "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:sunset-stage"
-    }
    ]
   },
   {
@@ -146,12 +106,6 @@
    "key": "borgore",
    "performers": [
     "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
@@ -160,12 +114,6 @@
    "key": "hippie-sabotage",
    "performers": [
     "hippie-sabotage"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
@@ -174,12 +122,6 @@
    "key": "space-jesus",
    "performers": [
     "space-jesus"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
@@ -188,12 +130,6 @@
    "key": "bear-grillz",
    "performers": [
     "bear-grillz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
@@ -202,26 +138,14 @@
    "key": "boogie-t",
    "performers": [
     "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2018:squnto-megachop",
-   "name": "SQUNTO (Megachop)",
-   "key": "squnto-megachop",
+   "id": "sunset-on-the-river-2018:squnto",
+   "name": "Squnto",
+   "key": "squnto",
    "performers": [
-    "squnto-megachop"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
+    "squnto"
    ]
   },
   {
@@ -230,12 +154,6 @@
    "key": "quix",
    "performers": [
     "quix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
@@ -244,12 +162,6 @@
    "key": "warez",
    "performers": [
     "warez"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
@@ -258,12 +170,6 @@
    "key": "winta",
    "performers": [
     "winta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:eclipse-stage"
-    }
    ]
   },
   {
@@ -272,12 +178,6 @@
    "key": "destructo",
    "performers": [
     "destructo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   },
   {
@@ -286,12 +186,6 @@
    "key": "yo-gotti",
    "performers": [
     "yo-gotti"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   },
   {
@@ -300,12 +194,6 @@
    "key": "anna-lunoe",
    "performers": [
     "anna-lunoe"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   },
   {
@@ -314,12 +202,6 @@
    "key": "ac-slater",
    "performers": [
     "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   },
   {
@@ -328,12 +210,6 @@
    "key": "wax-motif",
    "performers": [
     "wax-motif"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   },
   {
@@ -342,12 +218,6 @@
    "key": "habstrakt",
    "performers": [
     "habstrakt"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   },
   {
@@ -356,12 +226,6 @@
    "key": "gypz",
    "performers": [
     "gypz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   },
   {
@@ -370,38 +234,258 @@
    "key": "black-frames",
    "performers": [
     "black-frames"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "sunset-on-the-river-2018:horizon-stage"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:2300:marshmello",
+   "artistId": "sunset-on-the-river-2018:marshmello",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:2155:rezz",
+   "artistId": "sunset-on-the-river-2018:rezz",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:2055:nghtmre",
+   "artistId": "sunset-on-the-river-2018:nghtmre",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "20:55",
+   "end": "21:55"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:1955:san-holo",
+   "artistId": "sunset-on-the-river-2018:san-holo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:1855:slander",
+   "artistId": "sunset-on-the-river-2018:slander",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "18:55",
+   "end": "19:55"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:1755:k-d",
+   "artistId": "sunset-on-the-river-2018:k-d",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "17:55",
+   "end": "18:55"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:1700:elephante",
+   "artistId": "sunset-on-the-river-2018:elephante",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "17:00",
+   "end": "17:55"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:1605:two-friends",
+   "artistId": "sunset-on-the-river-2018:two-friends",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "16:05",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:sunset-stage:1500:loud-luxury",
+   "artistId": "sunset-on-the-river-2018:loud-luxury",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:sunset-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:2245:borgore",
+   "artistId": "sunset-on-the-river-2018:borgore",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:2130:hippie-sabotage",
+   "artistId": "sunset-on-the-river-2018:hippie-sabotage",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:2030:space-jesus",
+   "artistId": "sunset-on-the-river-2018:space-jesus",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:1930:bear-grillz",
+   "artistId": "sunset-on-the-river-2018:bear-grillz",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:1830:boogie-t",
+   "artistId": "sunset-on-the-river-2018:boogie-t",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:1730:squnto",
+   "artistId": "sunset-on-the-river-2018:squnto",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:1630:quix",
+   "artistId": "sunset-on-the-river-2018:quix",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:1530:warez",
+   "artistId": "sunset-on-the-river-2018:warez",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:eclipse-stage:1500:winta",
+   "artistId": "sunset-on-the-river-2018:winta",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:eclipse-stage",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:2230:destructo",
+   "artistId": "sunset-on-the-river-2018:destructo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:2155:yo-gotti",
+   "artistId": "sunset-on-the-river-2018:yo-gotti",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "21:55",
+   "end": "22:25"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:2030:anna-lunoe",
+   "artistId": "sunset-on-the-river-2018:anna-lunoe",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:1915:ac-slater",
+   "artistId": "sunset-on-the-river-2018:ac-slater",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:1800:wax-motif",
+   "artistId": "sunset-on-the-river-2018:wax-motif",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:1645:habstrakt",
+   "artistId": "sunset-on-the-river-2018:habstrakt",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "16:45",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:1530:gypz",
+   "artistId": "sunset-on-the-river-2018:gypz",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "15:30",
+   "end": "16:45"
+  },
+  {
+   "id": "sunset-on-the-river-2018:d1:horizon-stage:1500:black-frames",
+   "artistId": "sunset-on-the-river-2018:black-frames",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2018:horizon-stage",
+   "start": "15:00",
+   "end": "15:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
+   "kind": "schedule_graphic",
    "site": "groovecruisechris.com",
    "url": "https://www.groovecruisechris.com/smf-tampa-2018-set-times-released-plan-your-weekend-now/",
    "title": "SMF Tampa 2018 set times released, Plan your weekend now",
    "publisher": "Groove Cruise Chris",
    "published": "2018-04-09",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
    "scope": "full",
-   "sha256": "f304f2f032526929362d4d64246f466e70022a394f96a65a424ccf245ac57f06",
-   "bytes": 2182
+   "sha256": "7962a8098069bd015f2c9e60066e7d5cc852a91637fe4ff61908a0eb953c8460",
+   "bytes": 1003,
+   "image": {
+    "url": "https://www.groovecruisechris.com/wp-content/uploads/2018/04/smf-tampa-2018-set-times.jpg",
+    "width": 1080,
+    "height": 2060
+   },
+   "reads": [
+    {
+     "at": "2026-12-29T21:21:35Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:30:49Z",
+     "zoom": 2
+    }
+   ],
+   "read2Sha256": "4d0967f8d61d9657d29676a9d7d2fa10f02873652950f4f6d00a75fc54dfb628",
+   "heldOut": "A contest winner's opening slot has no act name and is not listed."
   },
   "captures": [
    {
-    "page": "lineup",
+    "page": "schedule",
     "url": "https://www.groovecruisechris.com/smf-tampa-2018-set-times-released-plan-your-weekend-now/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "f304f2f032526929362d4d64246f466e70022a394f96a65a424ccf245ac57f06"
+    "fetchedAt": "2026-12-29",
+    "sha256": "7962a8098069bd015f2c9e60066e7d5cc852a91637fe4ff61908a0eb953c8460"
    }
   ],
   "cancelledDays": [
@@ -417,9 +501,9 @@
      "publisher": "Your EDM",
      "published": "2018-05-27",
      "fetchedAt": "2026-12-02",
-     "sha256": "266e538ed386ae5b773d761747f6ee77dfd88339c780545ca44979409746ab91"
+     "sha256": "736c0a636f903e449c3763b7e77429bcc158bb92774929a3e8ba5464af099c80"
     },
-    "dropped": 25
+    "dropped": 0
    }
   ]
  }

@@ -654,21 +654,12 @@ function _lineupDayOver(day) {
   return left != null && left < 0;
 }
 function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
-  const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
-  const [failed, setFailed] = React.useState(false);
-  const photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") && !failed ? rec.card : null;
   // Top of the poster when it bills one; else these are just the last sets
   // on each stage, so the card says so rather than calling them headliners.
   const word = billed ? topTierLabel(acts.length > 1) : "Closing the night";
   return (
     <section data-lineup-headliners aria-label={`${dayLabel} ${word.toLowerCase()}`} style={{ margin: "8px 0 12px" }}>
-      <div className={`lh-card${photo ? "" : " plain"}`}>
-        {photo && (
-          <span className="lh-media" aria-hidden="true">
-            <img src={`./${photo}`} alt="" decoding="async" onError={() => setFailed(true)} />
-            <span className="lh-scrim" />
-          </span>
-        )}
+      <div className="lh-card pk" data-sky={festivalPrint(FESTIVAL_CONFIG.id).sky}>
         <span className="lh-eyebrow">{dayLabel} · {word}</span>
         <ol className="lh-list">
           {acts.map((a, i) => {
@@ -685,6 +676,7 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
             );
           })}
         </ol>
+        <PrintScene id={FESTIVAL_CONFIG.id} />
       </div>
     </section>
   );
@@ -1522,8 +1514,8 @@ function LineupScreen({ state, setState }) {
           transition: reduceMotion ? "none" : collapsed ? "opacity 160ms ease, max-height 0s linear 160ms" : "opacity 160ms ease",
         }}>
       <div ref={filtersRef} style={{ background: "var(--paper)", pointerEvents: "auto" }}>
-      <div data-lineup-header style={{
-        padding: "8px 8px 4px 20px",
+      <div data-lineup-header className="pk-top" style={{
+        padding: "8px 8px 10px 20px",
         display: "flex", alignItems: "center", gap: 4,
       }}>
         {state._navStack?.length > 0 && (

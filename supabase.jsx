@@ -1176,7 +1176,7 @@ const _STORAGE_KEY_CLASSES = {
     "*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1",
     "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1",
     "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1",
-    "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
+    "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_been_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
     "plursky_survey_v1", "plursky_taste_picks_v1", "wellness", "status_me",
     "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile",

@@ -75,22 +75,21 @@ function usePlurskyWide() {
 }
 window.usePlurskyWide = usePlurskyWide;
 
-function TabBar({ active, onChange, current, railOnly }) {
+function TabBar({ active, onChange, current, railOnly, postFest, festival }) {
   const wide = usePlurskyWide();
   // Post-festival, the Map loses utility (you're not navigating stages
   // anymore) while Memories becomes the reason to keep the app. Swap the
   // Map tab for Memories once the festival ends — the lifecycle pivot from
   // live wayfinding to the rewatch loop.
-  const isPostFestival = (() => {
-    try { return Date.now() > (window.FESTIVAL_CONFIG?.endMs || Infinity); } catch { return false; }
-  })();
+  // postFest comes from App: on Home it is about the festival Home shows.
+  const isPostFestival = !!postFest;
   const tabs = isPostFestival ? [
-    { id: "home",     label: "Today",    icon: HomeIcon },
+    { id: "home",     label: "Home",     icon: HomeIcon },
     { id: "lineup",   label: "Lineup",   icon: LineupIcon },
     { id: "memories", label: "Memories", icon: MemoriesIcon },
     { id: "me",       label: "Me",       icon: MeIcon },
   ] : [
-    { id: "home",    label: "Today",  icon: HomeIcon },
+    { id: "home",    label: "Home",   icon: HomeIcon },
     { id: "lineup",  label: "Lineup", icon: LineupIcon },
     { id: "map",     label: "Map",    icon: MapIcon },
     { id: "me",      label: "Me",     icon: MeIcon },
@@ -129,10 +128,10 @@ function TabBar({ active, onChange, current, railOnly }) {
           side rail: these head and foot blocks are display:none on a phone
           and only appear in the rail. */}
       {wide && <div className="ps-rail-only ps-rail-head">
-        <div className="ps-rail-brand">Plursky</div>
-        <div className="ps-rail-fest">{(window.FESTIVAL_CONFIG && (window.FESTIVAL_CONFIG.name || window.FESTIVAL_CONFIG.shortName)) || ""}</div>
-        <button type="button" className="ps-rail-all" onClick={() => { haptic.light(); onChange("landing"); }}>
-          <span aria-hidden="true">←</span> All festivals
+        <div className="ps-rail-brand"><PlurskyLogo height={26} /></div>
+        <div className="ps-rail-fest">{festival || (window.FESTIVAL_CONFIG && (window.FESTIVAL_CONFIG.name || window.FESTIVAL_CONFIG.shortName)) || ""}</div>
+        <button type="button" className="ps-rail-all" onClick={() => { haptic.light(); onChange("find"); }}>
+          Find a festival
         </button>
       </div>}
       {tabs.map(t => {
@@ -225,7 +224,7 @@ const stroke = (on) => ({
 const _tabIcon = (d) => function TabIcon({ on }) {
   return <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style={stroke(on)}><path d={d} /></svg>;
 };
-const HomeIcon = _tabIcon("M12 20 3.5 9 M12 20 8.5 5 M12 20 15.5 5 M12 20 20.5 9 M9 20h6");
+const HomeIcon = _tabIcon("M4 11 12 4l8 7v8.5a.5.5 0 0 1-.5.5H15v-6H9v6H4.5a.5.5 0 0 1-.5-.5z");
 const LineupIcon = _tabIcon("M4 6h16 M4 12h11 M4 18h14");
 const MapIcon = _tabIcon("M9 4 3 6.2v13.8l6-2.2 6 2.2 6-2.2V4l-6 2.2L9 4z M9 4v13.8 M15 6.2V20");
 const MeIcon = _tabIcon("M12 12.5a4.25 4.25 0 1 0 0-8.5 4.25 4.25 0 0 0 0 8.5z M4.5 20.5c1.4-3.7 4.3-5.6 7.5-5.6s6.1 1.9 7.5 5.6");
@@ -2505,26 +2504,41 @@ function festivalArtFor(id) {
   const rec = id && window.PLURSKY_FESTIVAL_ART?.[id];
   return rec && /^festival-art\/tiles\/[a-z0-9-]+\.webp$/.test(rec.tile || "") && rec.sourcePage ? rec : null;
 }
-// Block prints of the places festivals happen, made for Plursky (festival-prints/,
-// how they are made: festival-prints/README.md). The sky is cut out of each picture,
-// so the page's own colour is the sky: the festival's by day, ink at night, gold at
-// sunrise. Keyed by series, so every edition shares its place. A festival with no
-// print yet keeps the layout, with its photo where the scene would be, or the crowd
-// alone when it has no photo either.
-const FESTIVAL_PRINTS = {
-  "lights-all-night": { art: "fairpark", wide: true, sky: "red", focus: "50%" },
-  "edc-lv": { art: "speedway", sky: "pink", focus: "62%" },
-  "ultra-miami": { art: "bay", sky: "teal", focus: "50%" },
-  "coachella": { art: "desert", sky: "orange", focus: "30%" },
+// The main picture of a festival is a real photo of it (festivalPhotos). Under it
+// can stand its block print: the skyline or landmark of its own place, and
+// nothing else (festival-prints/, rules in festival-prints/README.md). The sky is
+// cut out, so the page's own colour is the sky: the festival's by day, ink at
+// night, gold at sunrise. Keyed by series, listed under its sky. A number is the
+// print's width over its height; a name with no number has no print that is good
+// enough, and its photo stands alone.
+const PRINTS_BY_SKY = {
+  red: `bass-canyon defqon1 dwp:2.27 electric-love:4.33 feq:4.04 forbidden-kingdom governors-ball:4.82
+    groove-cruise:2.2 hard-summer:4.0 ilesoniq:3.24 jackpot:3.59 lights-all-night:3.54 lollapalooza-chile:3.79
+    portola:6.19 sonar:3.49 suenos sziget:4.41 time-warp untold:3.31`,
+  teal: `bass-coast beyond-wonderland-socal bumbershoot:2.99 creamfields crssd-fall:3.42 das-energi:2.21
+    day-zero-tulum decadence-colorado:2.78 dreamstate-socal:4.92 lollapalooza:4.58 lollapalooza-argentina:3.47
+    lost-in-dreams:4.86 lost-lands:5.94 summerfest:3.82 tomorrowland-brasil tomorrowland-thailand:2.46
+    tomorrowland-winter:5.02 ultra-europe:3.39 ultra-miami wobbleland`,
+  orange: `acl:2.27 arc:2.29 awakenings beyond-wonderland-midwest boom-festival:2.77 coachella decadence-arizona:2.2
+    edc-orlando escape-halloween:4.14 fvded:4.55 kappa-futurfestival:2.48 lollapalooza-brasil lollapalooza-india
+    movement:5.04 outside-lands:3.87 sunset-on-the-river:3.92 ubbi-dubbi:4.0 ultra-south-africa:5.97 wasteland`,
+  pink: `beyond-wonderland-gorge bottlerock:2.2 countdown-nye edc-lv edc-mexico edc-thailand electric-forest
+    iii-points lightning-in-a-bottle medusa:4.18 mysteryland:3.34 nocturnal-wonderland ozora parookaville
+    primavera-sound:4.96 project-glow:2.5 shambhala tomorrowland veld:3.03 world-club-dome:4.15`,
 };
+const FESTIVAL_PRINTS = {};
+for (const [sky, names] of Object.entries(PRINTS_BY_SKY)) for (const n of names.trim().split(/\s+/)) {
+  const [name, ratio] = n.split(":");
+  FESTIVAL_PRINTS[name] = { art: ratio ? name : null, ratio: +ratio || null, sky, src: ratio ? `./festival-prints/${name}.webp` : null };
+}
 const PRINT_SKIES = ["red", "teal", "orange", "pink"];
 function festivalPrint(id) {
   const series = String(id || "").replace(/-\d{4}$/, "");
   const p = FESTIVAL_PRINTS[series];
-  if (p) return { ...p, src: `./festival-prints/${p.art}.webp`, wideSrc: p.wide ? `./festival-prints/${p.art}-wide.webp` : null };
+  if (p) return p;
   let h = 0;
   for (const ch of series) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  return { art: null, sky: PRINT_SKIES[h % PRINT_SKIES.length], src: null, wideSrc: null };
+  return { art: null, ratio: null, sky: PRINT_SKIES[h % PRINT_SKIES.length], src: null };
 }
 // Which sky a running festival is under, on its own clock: "" by day (its own
 // colour), "night" once the sun is down, "sunrise" around dawn. Festivals with
@@ -2539,21 +2553,75 @@ function printHour(cfg, nowMs = Date.now()) {
   if (m >= rise - 50 && m < rise + 90) return "sunrise";
   return m >= set + 30 || m < rise ? "night" : "";
 }
-function PrintScene({ id, eager = false, wide = false }) {
-  const print = festivalPrint(id);
-  const rec = festivalArtFor(id);
-  const photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? `./${rec.card}` : null;
+// The sky a festival's screens wear right now: its own colour, except on a
+// night it is running, when it follows the sun.
+function printHourSky(cfg) {
+  if (!cfg) return "red";
+  const now = Date.now();
+  const on = cfg.startMs && cfg.endMs && now >= cfg.startMs && now <= cfg.endMs;
+  return (on && printHour(cfg, now)) || festivalPrint(cfg.id).sky;
+}
+// The same, kept current: a phone left open on one screen sees the sun go down.
+// Only a changed sky draws the app again.
+function useSky(cfg) {
+  const sky = printHourSky(cfg);
+  const [, redraw] = React.useState(0);
+  React.useEffect(() => {
+    const t = setInterval(() => { if (printHourSky(cfg) !== sky) redraw(n => n + 1); }, 30000);
+    return () => clearInterval(t);
+  }, [cfg, sky]);
+  return sky;
+}
+// The iPhone's own clock and battery sit on the sky, and follow Light and Dark
+// unless told: cream words on a dark sky, dark ones on gold and on paper.
+// `sky` is the frame's; Home and Today are read from the print on screen,
+// until it scrolls away. Older builds have no setClock and stay as they were.
+function useNativeClockColor(sky, screen) {
+  React.useEffect(() => {
+    const set = window.Capacitor?.Plugins?.Appearance?.setClock;
+    if (!set) return undefined;
+    let last = null, raf = 0;
+    const read = () => {
+      raf = 0;
+      const pk = sky ? null : document.querySelector(".np .pk[data-sky]");
+      const s = sky || (pk && pk.getBoundingClientRect().bottom > 60 ? pk.dataset.sky : null);
+      const color = !s ? "auto" : s === "sunrise" ? "dark" : "light";
+      if (color === last) return;
+      last = color;
+      try { Promise.resolve(set({ color })).catch(() => {}); } catch {}
+    };
+    const soon = () => { if (!raf) raf = requestAnimationFrame(read); };
+    soon();
+    const t = setTimeout(soon, 400);
+    const tick = setInterval(soon, 30000);   // the sky turns with nobody touching the screen
+    document.addEventListener("scroll", soon, { capture: true, passive: true });
+    return () => { clearTimeout(t); clearInterval(tick); cancelAnimationFrame(raf); document.removeEventListener("scroll", soon, { capture: true }); };
+  }, [sky, screen]);
+}
+// A few festivals look better in one of their gallery photos than on their card.
+const FESTIVAL_LEAD_PHOTO = { "medusa": 1, "veld": 1, "sziget": 1, "bumbershoot": 1, "bottlerock": 1, "sonar": 1, "ilesoniq": 1, "lollapalooza-brasil": 1, "primavera-sound": 6, "summerfest": 3, "world-club-dome": 1, "edc-lv-2027": 1 };
+// Real photos of a festival, best first; the next one stands in when a file
+// cannot load (the gallery is not on a phone with no signal). Never key art.
+function festivalPhotos(id) {
+  const series = String(id || "").replace(/-\d{4}$/, ""), art = window.PLURSKY_FESTIVAL_ART || {};
+  const card = k => { const r = art[k]; return r && r.kind === "photo" && /^festival-art\/[a-z0-9-]+\.webp$/.test(r.card || "") ? `./${r.card}` : null; };
+  const editions = Object.keys(art).filter(k => k !== id && k.replace(/-\d{4}$/, "") === series).sort().reverse();
+  const pics = typeof festivalGalleryFor === "function" ? festivalGalleryFor(id) : [];
+  const shot = n => pics[n - 1] ? festivalGallerySrc(pics[n - 1].file) : null;
+  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[id] || FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
+}
+// `photo` leads with the real photo; without it the block print leads. `art` is
+// the print that stands under a photo, so it never falls back to that photo.
+function PrintScene({ id, eager = false, photo = false, art = false }) {
+  const print = festivalPrint(id), photos = festivalPhotos(id);
   const [failed, setFailed] = React.useState(0);
   React.useEffect(() => setFailed(0), [id]);
-  const crowd = "./festival-prints/crowd.webp";
-  const src = [print.src, photo, crowd].filter(Boolean)[failed];
+  const src = (photo ? [...photos, print.src] : [print.src, ...(art ? [] : photos)]).filter(Boolean)[failed];
   if (!src) return null;
   const isPrint = src === print.src;
-  const img = <img src={src} alt="" decoding="async" loading={eager ? "eager" : "lazy"} onError={() => setFailed(n => n + 1)}
-    style={isPrint && print.focus ? { objectPosition: `${print.focus} 0` } : undefined} />;
   return (
-    <figure className={`pk-scene${isPrint ? "" : src === crowd ? " pk-crowd" : " pk-photo"}`} data-print-scene={isPrint ? print.art : src === crowd ? "crowd" : "photo"} aria-hidden="true">
-      {isPrint && wide && print.wideSrc ? <picture><source media="(min-width:900px)" srcSet={print.wideSrc} />{img}</picture> : img}
+    <figure className={`pk-scene${isPrint ? "" : " pk-photo"}`} style={isPrint ? { "--ar": print.ratio } : undefined} data-print-scene={isPrint ? print.art : "photo"} aria-hidden="true">
+      <img src={src} alt="" decoding="async" loading={eager ? "eager" : "lazy"} onError={() => setFailed(n => n + 1)} />
     </figure>
   );
 }
@@ -4444,7 +4512,7 @@ function StatusStrip() {
 
   return (
     // Field Mode: quiet 12pt status in tabular figures, on the shell colour.
-    <div style={{
+    <div className="pk-top" style={{
       flexShrink: 0,
       // minHeight, not height: a fixed 24px box let a scaled clock spill out
       // of the strip and print over the screen title underneath it.

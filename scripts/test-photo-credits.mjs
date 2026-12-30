@@ -41,10 +41,10 @@ const html = read('photo-credits.html'), bad = problems(html);
     if (key(billed) !== want || (want && !html.includes(`id="a-${want}"`))) bad.push(`"${billed}" links to the credit of "${key(billed)}", not "${want}"`);
   if (!src.includes('"#a-" + permanentArtistKey(artist)')) bad.push('the Photo credit link is not built from the photo it shows');
 }
-const jsx = ['app', 'artist', 'home', 'landing', 'lineup', 'spotify', 'recap-engine', 'map'].map(n => [n, read(`${n}.jsx`)]);
+const jsx = ['app', 'artist', 'home', 'home-hub', 'landing', 'lineup', 'spotify', 'recap-engine', 'map'].map(n => [n, read(`${n}.jsx`)]);
 for (const [n, s] of jsx) if (/<PhotoCredit\b/.test(s)) bad.push(`${n}.jsx: a credit line on a picture`);
 // Every screen that shows ledger photos carries the text link at its foot.
-const LINKED = { artist: '<PhotoCreditLink artist={activeName} />', home: '<PhotoCreditLink', lineup: '<PhotoCreditLink', artists: '<PhotoCreditLink', app: '<PhotoCreditLink', landing: 'data-photo-credits-link' };
+const LINKED = { artist: '<PhotoCreditLink artist={activeName} />', home: '<PhotoCreditLink', lineup: '<PhotoCreditLink', artists: '<PhotoCreditLink', 'home-hub': 'data-photo-credits-link' };
 for (const [n, link] of Object.entries(LINKED)) if (!read(`${n}.jsx`).includes(link)) bad.push(`${n}.jsx shows ledger photos without the Photo credits link`);
 // And so does every part of the app that draws a face: in itself, or in the
 // screen it sits in.
@@ -56,12 +56,12 @@ function faceless(files) {
   for (const [n, s] of parts) if (/^[A-Z]/.test(n) && FACE.test(s)) { faces++; if (!LINK.test(s) && !LINK.test(parts.get(INSIDE[n]) || '')) out.push(`${n} draws artist photos with no Photo credits link on its screen`); }
   return [out, faces];
 }
-const APP = ['app', 'artist', 'artists', 'home', 'landing', 'lineup', 'map', 'spotify'].map(n => read(`${n}.jsx`)), [unlinked, faces] = faceless(APP);
+const APP = ['app', 'artist', 'artists', 'home', 'landing', 'lineup', 'map', 'spotify', 'home-hub'].map(n => read(`${n}.jsx`)), [unlinked, faces] = faceless(APP);
 bad.push(...unlinked);
-for (const [n, i] of [['TimelineGrid', 5], ['SpotifyScreen', 7], ['StageLineupSheet', 6], ['OnbSchedulePreview', 0]]) { // each link is needed
+for (const [n, i] of [['TimelineGrid', 5], ['SpotifyScreen', 7], ['StageLineupSheet', 6]]) { // each link is needed
   const from = APP[i].indexOf(`function ${n}(`), at = APP[i].indexOf('<PhotoCreditLink', from), cut = APP.with(i, APP[i].slice(0, at) + '<No' + APP[i].slice(at + 1));
   if (from < 0 || at < 0 || !faceless(cut)[0].length) bad.push(`a lost link is not noticed: ${n}`);
-} if (faces < 14) bad.push(`only ${faces} parts with faces read (the scan broke?)`);
+} if (faces < 13) bad.push(`only ${faces} parts with faces read (the scan broke?)`);
 for (const f of Object.keys(WORDING)) if (!want.some(([, x]) => x.includes(`Credit: ${WORDING[f]}`))) bad.push(`data/photo-attribution.json: ${f} belongs to no photo`);
 // And every web page that shows one.
 for (const dir of ['artists', 'f', 'genres', 'past', 'welcome']) for (const e of readdirSync(join(ROOT, dir), { recursive: true })) {

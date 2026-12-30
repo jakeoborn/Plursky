@@ -241,8 +241,8 @@
    },
    "top": [
     "FISHER",
-    "Nicole Moudaber",
-    "The Martinez Brothers"
+    "The Martinez Brothers",
+    "Nicole Moudaber"
    ]
   },
   {
@@ -4395,10 +4395,10 @@
    "name": "Bumbershoot 2019",
    "year": 2019,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "ultra5280.com",
+    "kind": "schedule_graphic",
+    "name": "brooklynvegan.com",
     "scope": "full"
    },
    "days": [
@@ -4419,14 +4419,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 62,
-    "sets": 0
+    "stages": 4,
+    "artists": 61,
+    "sets": 59,
+    "billedOnly": 2
    },
    "top": [
-    "The Lumineers",
-    "REZZ",
-    "Louis The Child"
+    "Jai Wolf",
+    "Taking Back Sunday",
+    "REZZ"
    ]
   },
   {
@@ -7372,8 +7373,8 @@
    },
    "top": [
     "Kaskade",
-    "Seven Lions",
-    "Illenium"
+    "Illenium",
+    "Seven Lions"
    ]
   },
   {
@@ -8172,7 +8173,7 @@
    "top": [
     "ZEDD",
     "DJ Snake",
-    "Green Velvet"
+    "Slander"
    ]
   },
   {
@@ -8347,7 +8348,7 @@
    "top": [
     "Steve Aoki",
     "Zeds Dead",
-    "Fisher"
+    "Cosmic Gate"
    ]
   },
   {
@@ -8573,10 +8574,10 @@
    "name": "Decadence Colorado 2015",
    "year": 2015,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "schedule_graphic",
+    "name": "thissongslaps.com",
     "scope": "full"
    },
    "days": [
@@ -8592,14 +8593,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 23,
-    "sets": 0
+    "stages": 2,
+    "artists": 25,
+    "sets": 25
    },
    "top": [
-    "deadmau5",
-    "Jack Ü",
-    "Bassnectar"
+    "Hardwell",
+    "Excision",
+    "Illenium"
    ]
   },
   {
@@ -9201,7 +9202,12 @@
    "name": "Defqon.1 2013",
    "year": 2013,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "mixesdb.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -9221,8 +9227,9 @@
    ],
    "counts": {
     "stages": 11,
-    "artists": 158,
-    "sets": 0
+    "artists": 160,
+    "sets": 166,
+    "billedOnly": 2
    },
    "top": [
     "Da Tweekaz",
@@ -13413,10 +13420,10 @@
    "name": "Escape Halloween 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "pressenterprise.com",
+    "kind": "schedule_graphic",
+    "name": "orangecountyedm.com",
     "scope": "full"
    },
    "days": [
@@ -13432,13 +13439,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 68,
-    "sets": 0
+    "stages": 5,
+    "artists": 92,
+    "sets": 89,
+    "billedOnly": 5
    },
    "top": [
-    "Tiesto",
-    "Avicii",
+    "Armin van Buuren",
+    "Steve Aoki",
     "Afrojack"
    ]
   },
@@ -13449,11 +13457,11 @@
    "name": "Escape Halloween 2013",
    "year": 2013,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "icangiveyouhouse.com",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "orangecountyedm.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -13463,14 +13471,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 9,
-    "sets": 0
+    "stages": 5,
+    "artists": 42,
+    "sets": 42
    },
    "top": [
     "Hardwell",
     "Richie Hawtin",
-    "Dubfire"
+    "W&W"
    ]
   },
   {
@@ -14661,11 +14669,11 @@
    "name": "Groove Cruise Miami 2019",
    "year": 2019,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "groovecruisechris.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -14687,17 +14695,12 @@
      "day": 4,
      "date": "2019-01-13",
      "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2019-01-14",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 40,
-    "sets": 0
+    "stages": 12,
+    "artists": 101,
+    "sets": 159
    },
    "top": [
     "Kaskade",
@@ -14712,11 +14715,11 @@
    "name": "Groove Cruise Miami 2018",
    "year": 2018,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "groovecruisechris.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -14733,22 +14736,17 @@
      "day": 3,
      "date": "2018-01-28",
      "label": "Sunday"
-    },
-    {
-     "day": 4,
-     "date": "2018-01-29",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 47,
-    "sets": 0
+    "stages": 12,
+    "artists": 71,
+    "sets": 125
    },
    "top": [
     "Jamie Jones",
-    "Markus Schulz",
-    "R3HAB"
+    "Cosmic Gate",
+    "Markus Schulz"
    ]
   },
   {
@@ -14809,10 +14807,10 @@
    "name": "Groove Cruise Miami 2016",
    "year": 2016,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "groovecruisechris.com",
+    "kind": "schedule_graphic",
+    "name": "EDMTunes",
     "scope": "full"
    },
    "days": [
@@ -14835,17 +14833,12 @@
      "day": 4,
      "date": "2016-01-25",
      "label": "Monday"
-    },
-    {
-     "day": 5,
-     "date": "2016-01-26",
-     "label": "Tuesday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 57,
-    "sets": 0
+    "stages": 7,
+    "artists": 64,
+    "sets": 103
    },
    "top": [
     "Markus Schulz",
@@ -14860,11 +14853,11 @@
    "name": "Groove Cruise Miami 2015",
    "year": 2015,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
+    "kind": "schedule_graphic",
     "name": "groovecruisechris.com",
-    "scope": "partial"
+    "scope": "full"
    },
    "days": [
     {
@@ -14886,17 +14879,12 @@
      "day": 4,
      "date": "2015-01-31",
      "label": "Saturday"
-    },
-    {
-     "day": 5,
-     "date": "2015-02-01",
-     "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 38,
-    "sets": 0
+    "stages": 7,
+    "artists": 45,
+    "sets": 83
    },
    "top": [
     "Oliver Heldens",
@@ -15131,7 +15119,7 @@
    "top": [
     "Benny Benassi",
     "Manufactured Superstars",
-    "Boris"
+    "Shannon Williams"
    ]
   },
   {
@@ -17554,11 +17542,11 @@
    "name": "Lights All Night 2019",
    "year": 2019,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "thissongslaps.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -17573,14 +17561,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
+    "stages": 5,
+    "artists": 57,
+    "sets": 57
    },
    "top": [
-    "Tritonal",
     "Skrillex",
-    "Kayzo"
+    "Subtronics",
+    "Liquid Stranger"
    ]
   },
   {
@@ -17651,8 +17639,8 @@
    },
    "top": [
     "NGHTMRE",
-    "Seven Lions",
-    "Liquid Stranger"
+    "Liquid Stranger",
+    "Seven Lions"
    ]
   },
   {
@@ -17807,11 +17795,11 @@
    "name": "Lights All Night 2012",
    "year": 2012,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
+    "kind": "schedule_graphic",
     "name": "electronicmidwest.com",
-    "scope": "partial"
+    "scope": "full"
    },
    "days": [
     {
@@ -17831,14 +17819,14 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 45,
-    "sets": 0
+    "stages": 4,
+    "artists": 79,
+    "sets": 79
    },
    "top": [
     "Tiesto",
-    "Zedd",
-    "Avicii"
+    "Alesso",
+    "Zedd"
    ]
   },
   {
@@ -18865,7 +18853,12 @@
    "name": "Lollapalooza Argentina 2016",
    "year": 2016,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "indiehoy.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -18879,14 +18872,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 4,
     "artists": 51,
-    "sets": 0
+    "sets": 49,
+    "billedOnly": 2
    },
    "top": [
-    "Zedd",
+    "Kaskade",
     "Florence + The Machine",
-    "Eminem"
+    "Jack Ü"
    ]
   },
   {
@@ -20741,10 +20735,10 @@
    "name": "Medusa Festival 2019",
    "year": 2019,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "lasprovincias.es",
+    "kind": "schedule_graphic",
+    "name": "houseandujar.com",
     "scope": "full"
    },
    "days": [
@@ -20766,8 +20760,8 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 119,
-    "sets": 0
+    "artists": 134,
+    "sets": 136
    },
    "top": [
     "Afrojack",
@@ -20864,10 +20858,10 @@
    "name": "Medusa Festival 2016",
    "year": 2016,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "schedule_graphic",
+    "name": "dodmagazine.es",
     "scope": "full"
    },
    "days": [
@@ -20889,13 +20883,13 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 139,
-    "sets": 0
+    "artists": 136,
+    "sets": 143
    },
    "top": [
-    "Axwell",
     "Afrojack",
-    "Martin Garrix"
+    "Martin Garrix",
+    "Adam Beyer"
    ]
   },
   {
@@ -21660,7 +21654,12 @@
    "name": "Nocturnal Wonderland 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -21674,14 +21673,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 3,
     "artists": 82,
-    "sets": 0
+    "sets": 52,
+    "billedOnly": 30
    },
    "top": [
-    "Gryffin",
     "Alison Wonderland",
-    "Subtronics"
+    "Subtronics",
+    "Seven Lions"
    ]
   },
   {
@@ -21888,7 +21888,12 @@
    "name": "Nocturnal Wonderland 2015",
    "year": 2015,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -21907,14 +21912,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 5,
     "artists": 126,
-    "sets": 0
+    "sets": 124,
+    "billedOnly": 7
    },
    "top": [
-    "Kaskade",
-    "Pretty Lights",
-    "Bassnectar"
+    "Armin van Buuren",
+    "Afrojack",
+    "Alesso"
    ]
   },
   {
@@ -24786,7 +24792,7 @@
    "top": [
     "Jamie XX",
     "Caribou",
-    "Interpol"
+    "Caspa"
    ]
   },
   {
@@ -24872,8 +24878,8 @@
    },
    "top": [
     "Excision",
-    "Seven Lions",
-    "Justin Martin"
+    "Liquid Stranger",
+    "Seven Lions"
    ]
   },
   {
@@ -25267,7 +25273,7 @@
    "top": [
     "Excision",
     "Skrillex",
-    "Justin Martin"
+    "Liquid Stranger"
    ]
   },
   {
@@ -25307,8 +25313,8 @@
    },
    "top": [
     "Excision",
-    "Justin Martin",
-    "Liquid Stranger"
+    "Liquid Stranger",
+    "Justin Martin"
    ]
   },
   {
@@ -27693,9 +27699,9 @@
    "name": "Sunset Music Festival 2018",
    "year": 2018,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
+    "kind": "schedule_graphic",
     "name": "groovecruisechris.com",
     "scope": "full"
    },
@@ -27708,13 +27714,13 @@
    ],
    "counts": {
     "stages": 3,
-    "artists": 25,
-    "sets": 0
+    "artists": 26,
+    "sets": 26
    },
    "top": [
-    "Marshmello",
     "Rezz",
-    "Borgore"
+    "Borgore",
+    "NGHTMRE"
    ]
   },
   {
@@ -27858,7 +27864,7 @@
    "top": [
     "Hardwell",
     "Zedd",
-    "DJ Snake"
+    "W&W"
    ]
   },
   {
@@ -28999,7 +29005,12 @@
    "name": "Time Warp Germany 2019",
    "year": 2019,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29008,9 +29019,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 7,
+    "artists": 44,
+    "sets": 45
    },
    "top": [
     "Jamie Jones",
@@ -29056,7 +29067,12 @@
    "name": "Time Warp Germany 2017",
    "year": 2017,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29065,9 +29081,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 40,
-    "sets": 0
+    "stages": 6,
+    "artists": 41,
+    "sets": 41
    },
    "top": [
     "Jamie Jones",
@@ -29082,7 +29098,12 @@
    "name": "Time Warp Germany 2016",
    "year": 2016,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29091,9 +29112,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 6,
     "artists": 40,
-    "sets": 0
+    "sets": 40
    },
    "top": [
     "Jamie Jones",
@@ -29108,7 +29129,12 @@
    "name": "Time Warp Germany 2015",
    "year": 2015,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29117,9 +29143,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 6,
     "artists": 39,
-    "sets": 0
+    "sets": 39
    },
    "top": [
     "Jamie Jones",
@@ -29227,10 +29253,10 @@
    "name": "Time Warp Germany 2011",
    "year": 2011,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "technoszene.com",
+    "kind": "schedule_graphic",
+    "name": "mixesdb.com",
     "scope": "full"
    },
    "days": [
@@ -29243,7 +29269,8 @@
    "counts": {
     "stages": 6,
     "artists": 42,
-    "sets": 0
+    "sets": 41,
+    "billedOnly": 1
    },
    "top": [
     "Loco Dice",
@@ -29258,10 +29285,10 @@
    "name": "Time Warp Germany 2010",
    "year": 2010,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "technoszene.com",
+    "kind": "schedule_graphic",
+    "name": "mixesdb.com",
     "scope": "full"
    },
    "days": [
@@ -29272,9 +29299,10 @@
     }
    ],
    "counts": {
-    "stages": 6,
-    "artists": 38,
-    "sets": 0
+    "stages": 5,
+    "artists": 39,
+    "sets": 37,
+    "billedOnly": 2
    },
    "top": [
     "Loco Dice",
@@ -32670,11 +32698,11 @@
    "name": "Untold 2016",
    "year": 2016,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "gazetadecluj.ro",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "gherlainfo.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32699,14 +32727,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
+    "stages": 6,
+    "artists": 183,
+    "sets": 184
    },
    "top": [
-    "TIESTO",
     "ARMIN VAN BUUREN",
-    "AFROJACK"
+    "AFROJACK",
+    "TIESTO"
    ]
   },
   {

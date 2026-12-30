@@ -1,25 +1,42 @@
 {
   "id": "sunset-on-the-river-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
+    "kind": "schedule_graphic",
     "site": "groovecruisechris.com",
     "url": "https://www.groovecruisechris.com/smf-tampa-2018-set-times-released-plan-your-weekend-now/",
     "title": "SMF Tampa 2018 set times released, Plan your weekend now",
     "publisher": "Groove Cruise Chris",
     "published": "2018-04-09",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "f304f2f032526929362d4d64246f466e70022a394f96a65a424ccf245ac57f06",
-    "bytes": 2182
+    "sha256": "7962a8098069bd015f2c9e60066e7d5cc852a91637fe4ff61908a0eb953c8460",
+    "bytes": 1003,
+    "image": {
+      "url": "https://www.groovecruisechris.com/wp-content/uploads/2018/04/smf-tampa-2018-set-times.jpg",
+      "width": 1080,
+      "height": 2060
+    },
+    "reads": [
+      {
+        "at": "2026-12-29T21:21:35Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:30:49Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "4d0967f8d61d9657d29676a9d7d2fa10f02873652950f4f6d00a75fc54dfb628",
+    "heldOut": "A contest winner's opening slot has no act name and is not listed."
   },
   "printed": {
     "days": {
-      "1": "Day 1",
-      "2": "Day 2"
-    }
+      "1": "Saturday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,7 +47,6 @@
     "evidence": "https://www.wusf.org/news/2018-05-29/threats-of-severe-weather-dampens-weekend-music-festivals",
     "published": "2018-05-29"
   },
-  "note": "A fan blog's day-by-day, stage-by-stage list of the official schedule, published 9 April 2018 and updated 16 April; set times are not used and the \"Reverb Nation Winner\" placeholder is left out. Sunday's acts are dropped because day 2 was cancelled.",
   "cancelledDays": [
     {
       "date": "2018-05-27",
@@ -44,14 +60,15 @@
         "publisher": "Your EDM",
         "published": "2018-05-27",
         "fetchedAt": "2026-12-02",
-        "sha256": "266e538ed386ae5b773d761747f6ee77dfd88339c780545ca44979409746ab91"
+        "sha256": "736c0a636f903e449c3763b7e77429bcc158bb92774929a3e8ba5464af099c80"
       },
-      "dropped": 25
+      "dropped": 0
     }
   ],
   "verified": {
-    "billings": 25,
-    "inSourceText": true
+    "billings": 26,
+    "inSourceText": true,
+    "sets": 26
   },
   "stageOrder": [
     "Sunset Stage",

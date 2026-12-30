@@ -1,43 +1,67 @@
 {
   "id": "time-warp-2019",
-  "method": "official_lineup_html",
-  "official": "https://www.time-warp.de/germany/lineup/index_eng.html",
-  "format": "timewarp-subsite",
-  "window": {
-    "from": "20190307",
-    "to": "20190406",
-    "why": "the month before the festival: the address's next capture is from 2021"
-  },
-  "chosen": "20190331170135",
-  "archivedUrl": "https://web.archive.org/web/20190331170135/https://www.time-warp.de/germany/lineup/index_eng.html",
-  "sha256": "5e518e3df12f1e416b080412386e78e919c8b1720aa5f8e9426d462b6c8597a6",
-  "title": "Lineup",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20190331170135",
-      "archivedUrl": "https://web.archive.org/web/20190331170135/https://www.time-warp.de/germany/lineup/index_eng.html",
-      "sha256": "5e518e3df12f1e416b080412386e78e919c8b1720aa5f8e9426d462b6c8597a6",
-      "bytes": 286241,
-      "via": "firecrawl",
-      "title": "Lineup",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Saturday 6 April 2019"
-      ],
-      "printed": {
-        "edition": "Germany",
-        "dates": "06 April 2019",
-        "city": "Mannheim",
-        "lists": [
-          ""
-        ]
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "schedule_graphic",
+    "site": "fazemag.de",
+    "url": "https://www.fazemag.de/25-jahre-time-warp-hier-ist-der-timetable/",
+    "title": "25 Jahre Time Warp – hier ist der Timetable!",
+    "publisher": "FAZEmag",
+    "published": "2019-03-28",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "74fc1e7314e9547b0905c066365e544493bc182d30226c89c094929b007732df",
+    "bytes": 1616,
+    "image": {
+      "url": "https://i0.wp.com/www.fazemag.de/wp-content/uploads/2021/12/TW19_Timetable_A4.jpg?ssl=1",
+      "width": 1500,
+      "height": 1067
+    },
+    "reads": [
+      {
+        "at": "2026-12-29T21:39:36Z",
+        "zoom": 2
       },
-      "billings": 46
-    }
+      {
+        "at": "2026-12-29T21:29:38Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "0e6d76135beb9c8903e6b741a698d0a8e97f429e0c0a9a624d4bf927a98e1d98"
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday"
+    },
+    "heldOutRows": []
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-04-06..2019-04-07",
+    "evidence": "https://www.fazemag.de/das-war-die-time-warp-2019-die-polizei-bilanz/",
+    "published": "2019-04-10"
+  },
+  "emptyDays": [
+    "2019-04-07"
+  ],
+  "verified": {
+    "billings": 44,
+    "inSourceText": true,
+    "sets": 45
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5",
+    "Floor 6",
+    "Floor 7"
   ],
   "dropped": []
 }

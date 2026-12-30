@@ -307,11 +307,14 @@
   {"id": "commons-flags-unread-by-name", "commit": "this change", "what": "adding a photo by name took it as clean when Commons' deletion and permission flags could not be read", "guards": ["test:test-commons-photos"]},
   {"id": "live-bar-dark-on-dark", "commit": "this change", "what": "the live bar's act name was dark on dark in Light mode", "guards": ["test:test-appearance"]},
   {"id": "live-bar-over-tabs", "commit": "this change", "what": "on iPhones the live bar covered the top of the tab bar", "guards": ["test:test-appearance"]},
-  {"id": "landing-button-cut", "commit": "this change", "what": "on iPhones the first screen's button ran off the bottom edge", "guards": ["test:test-block-prints"]},
+  {"id": "landing-button-cut", "commit": "this change", "what": "on iPhones the first screen's button ran off the bottom edge", "guards": ["test:test-landing-routing"]},
   {"id": "spotify-photo-namesake", "commit": "this change", "what": "an artist page showed no Spotify photo when a namesake ranked first in the search by name", "guards": ["test:test-artist-face"]},
   {"id": "crew-leave-share", "commit": "18648c6100", "what": "after Leave a stage share could keep running and a find-me card stayed up for the crew", "guards": ["test:test-crew-membership"]},
   {"id": "one-weekend-act-ends-choice", "commit": "this change", "what": "one act playing a single weekend stopped Coachella asking which weekend you are going to", "guards": ["test:test-coachella-shortlist"]},
   {"id": "app-photo-namesake", "commit": "this change", "what": "the app's artist page looked its Spotify photo up by name, so a namesake could hide the act's photo or show in its place", "guards": ["test:test-spotify-image-compliance"]},
-  {"id": "poor-artist-photos", "commit": "this change", "what": "blurry, grainy, dark or far-away artist photos were shown, and the photo scripts could add them again", "guards": ["test:test-artist-photo-ledger"]}
+  {"id": "poor-artist-photos", "commit": "this change", "what": "blurry, grainy, dark or far-away artist photos were shown, and the photo scripts could add them again", "guards": ["test:test-artist-photo-ledger"]},
+  {"id": "front-page-no-tabs", "commit": "this change", "what": "the front page had no bottom tabs and was more than 13 phone screens long", "guards": ["test:test-landing-routing"]},
+  {"id": "scan-found-nothing-silent", "commit": "this change", "what": "a first-run photo scan that found no festivals moved on without saying so", "guards": ["test:test-onboarding-scan"]},
+  {"id": "festival-without-its-picture", "commit": "this change", "what": "Decadence Colorado, one day before it opened, showed a generic crowd drawing with no photo and nothing of Denver in it", "guards": ["test:test-block-prints"]}
  ]
 }

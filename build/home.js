@@ -2319,7 +2319,9 @@ function HomeScreen({
     tba: tba,
     sunrise: duoSunrise(),
     live: liveCount
-  }) : React.createElement(NpPoster, null)), isPostFestival && React.createElement("div", {
+  }) : React.createElement(NpPoster, null)), isLive && React.createElement(HomeRailLive, {
+    setState: setState
+  }), isPostFestival && React.createElement("div", {
     style: boardGap
   }, React.createElement("div", {
     style: {
@@ -4823,15 +4825,19 @@ function NpPoster({
     className: "pk-when"
   }, npNoBreak(cfg.dates), place ? React.createElement(React.Fragment, null, " · ", React.createElement("span", null, place)) : null), React.createElement(PrintScene, {
     id: cfg.id,
-    eager: true
+    eager: true,
+    photo: true
   }), React.createElement("div", {
-    className: "np-cut pk-band",
+    className: `np-cut pk-band pk-place${festivalPrint(cfg.id).src ? "" : " pk-bare"}`,
     "data-np-cut": true
   }, ended ? React.createElement("b", {
     className: "pk-wrap"
   }, "That's a wrap.") : m ? React.createElement(PrintCount, {
     m: m
-  }) : null));
+  }) : null, React.createElement(PrintScene, {
+    id: cfg.id,
+    art: true
+  })));
 }
 function PrintCount({
   m
@@ -4885,8 +4891,14 @@ function NpStrip({
     className: "pk-when"
   }, line), React.createElement(PrintScene, {
     id: FESTIVAL_CONFIG.id,
-    eager: true
-  }), React.createElement("div", {
+    eager: true,
+    photo: true
+  }), festivalPrint(FESTIVAL_CONFIG.id).src && React.createElement("div", {
+    className: "pk-place"
+  }, React.createElement(PrintScene, {
+    id: FESTIVAL_CONFIG.id,
+    art: true
+  })), React.createElement("div", {
     className: "np-cut pk-band",
     "data-np-cut": true
   }, React.createElement("div", {

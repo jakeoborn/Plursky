@@ -56,7 +56,7 @@ const RICH = JSON.stringify({ 1: [
 
 let checks = 0, failed = 0;
 const liveChipShown = (page) => page.evaluate(() => [...document.querySelectorAll('[data-landing-chip="fill"]')]
-  .some(el => /^Happening now$/.test(el.textContent.trim()) && el.getBoundingClientRect().width > 0));
+  .some(el => /^Happening now$/i.test(el.textContent.trim()) && el.getBoundingClientRect().width > 0));
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
 const note = (msg) => console.log(`  · ${msg}`);
 
@@ -84,7 +84,7 @@ async function open(browser, { url, width, big, reduced, themePref, font, liveAt
     localStorage.setItem('plursky_moments_v1', rich);
     localStorage.setItem('plursky_attended_v1', JSON.stringify({ 1: ['n4', 'k1', 'k6'] }));
     localStorage.setItem('edc-lv-2026_saved_v1', JSON.stringify(['n4', 'k1', 'k6']));
-    localStorage.setItem('plursky_saved_festivals_v1', JSON.stringify({ v: 1, ids: ['edc-lv-2026', 'acl-2026'] }));
+    localStorage.setItem('plursky_saved_festivals_v1', JSON.stringify({ v: 1, ids: ['edc-lv-2026', 'acl-2026', 'edc-orlando-2026'] }));
     if (pref) localStorage.setItem('theme_pref', pref);
   }, [RICH, themePref || null]);
   if (font) await ctx.addInitScript((f) => { document.addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.textContent = `*{font-family:${f} !important}`; document.head.appendChild(st); }); }, font);
@@ -249,7 +249,7 @@ try {
   // Each pass also runs in Verdana: a wide face like the runner's fallbacks,
   // and the fonts #275's QA captured "Memorie / s" in. A layout that holds
   // whole words only in this Mac's fonts is not a fix.
-  for (const [label, url] of [['landing', BASE], ['memories', BASE + '?tab=memories']]) {
+  for (const [label, url] of [['landing', BASE], ['find', BASE + '?tab=find'], ['memories', BASE + '?tab=memories']]) {
     for (const font of [null, 'Verdana']) for (const width of [393, 320, 280]) {
       // The wide pass also runs with Reduce Motion on, the setting that gives
       // every element a 0.01ms transition: a fit that measured mid-transition
@@ -282,7 +282,7 @@ try {
   }
 
   // ── Target size + labelling at normal type ───────────────────────────────
-  for (const [label, url] of [['landing', BASE], ['memories', BASE + '?tab=memories']]) {
+  for (const [label, url] of [['landing', BASE], ['find', BASE + '?tab=find'], ['memories', BASE + '?tab=memories']]) {
     const { ctx, page } = await open(browser, { url, width: 393, liveAt: label === 'landing' ? LIVE_AT : null });
     const a = await audit(page);
     if (label === 'landing') check(await liveChipShown(page), `landing: the pinned clock shows a "Happening now" chip at normal type (positive control)`);

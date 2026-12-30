@@ -27,7 +27,7 @@ const PAGES = [
   ['/past/', 'night-morning'], ['/past/acl-2015/', 'night-morning'], ['/past/tomorrowland-2015/', 'night-morning'], ['/no-such-page/', 'night-fog'], ['/plan.html', 'night-peak'], ['/share.html', 'night-fog'],
   ['/first/', 'night-dusk'], ['/first/#p=edc-las-vegas-2011', 'night-dusk'], ['/birthday/#0805', 'night-peak'],
   ['/privacy.html', null], ['/about.html', null], ['/terms.html', null], ['/f/edc-orlando-2026/', null], ['/f/tomorrowland-2027/', null],
-  ['/plan.html#long', 'night-peak'], ['/index.html?tab=memories', 'night-prints'],
+  ['/plan.html#long', 'night-peak'], ['/index.html?tab=memories', 'festival-art/'],
 ];
 let bad = 0, lines = 0;
 const check = (c, m) => { if (!c) { bad++; console.log(`  ✗ ${m}`); } };

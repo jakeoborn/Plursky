@@ -2924,6 +2924,7 @@ function MapScreen({
     ink: "var(--ink)"
   }, React.createElement("div", {
     "data-map-header": true,
+    className: "pk-top",
     style: {
       flexShrink: 0,
       padding: "8px 16px 10px 20px",
