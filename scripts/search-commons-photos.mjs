@@ -14,7 +14,8 @@
 //   names.json  [{ "key", "name", "q" }]   q = the words to search for, or with
 //               "file": a Commons file of the act: its categories named after the
 //               act are read instead, which spares Commons' (often busy) search
-//   picks.json  [{ "key", "name", "title" }]  title = "File:…", one or more per act
+//   picks.json  [{ "key", "name", "title" }]  title = "File:…", one or more per act;
+//               "crop": [left, top, width, height] as fractions keeps that part
 //   --offset N --limit N   a slice of the list   --out <path>   where to write
 //   --minutes N   stop collecting after N minutes and save (240)
 // Wikimedia allows about ten requests a minute, so this runs in GitHub Actions
@@ -48,7 +49,7 @@ export function candidate(q, page) {
   return { title, where, desc, cats: cats.filter(c => !/^(CC-|Self-pub|Files? |Flickr|Uploaded|Pages |Taken with|Images? |Photographs? (by|taken))/i.test(c)).slice(0, 8), date: text(md.DateTimeOriginal?.value).slice(0, 20), license: lic.license, author, w: ii.width, h: ii.height };
 }
 
-const fileInfo = titles => api(COMMONS, { action: 'query', titles: titles.join('|'), prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(WIDTH) });
+const fileInfo = (titles, width = WIDTH) => api(COMMONS, { action: 'query', titles: titles.join('|'), prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(width) });
 
 const DETAILS = { prop: 'imageinfo', iiprop: 'extmetadata|mime|size', iiextmetadatalanguage: 'en', iiextmetadatafilter: 'LicenseShortName|Artist|ImageDescription|Categories|DateTimeOriginal' };
 // The categories named after the act that its known file sits in.
@@ -162,11 +163,13 @@ async function collect(rows, out, minutes, each = async () => {}) {
   writeFileSync(out, JSON.stringify(found, null, 1) + '\n');
 }
 
-async function fetchThumb(title, page, to) {
+// The Wikimedia size whose cropped part still fills an artist page.
+const cropWidth = ([, , w], full) => { const need = [1280, 1920, 3840].find(s => s * w >= WIDTH) || 3840; return Math.min(need, full); };
+async function fetchThumb(title, page, to, crop) {
   const res = await wmFetch(page.imageinfo[0].thumburl || page.imageinfo[0].url);
   const tmp = to + '.src', ii = page.imageinfo[0];
   writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
-  toWebp(tmp, to, ii.thumbwidth || ii.width, ii.thumbheight || ii.height);
+  toWebp(tmp, to, ii.thumbwidth || ii.width, ii.thumbheight || ii.height, crop);
 }
 async function pagesOf(titles) {
   const all = new Map();
@@ -196,15 +199,19 @@ async function add(picks) {
     const page = pages.get(p.title), md = page?.imageinfo?.[0]?.extmetadata || {};
     const lic = mapLicense(md.LicenseShortName?.value), author = cleanAuthor(md.Artist?.value), flag = addFlag(flags.get(p.title.replace(/^File:/, '')));
     if (!lic || !author || flag) { console.log('refused:', p.name, p.title, flag ? `${flag.reason} ${flag.detail}` : 'license or credit'); continue; }
-    if (isRejected(p.title) || !bigEnough(page.imageinfo[0].width, page.imageinfo[0].height)) { console.log('refused:', p.name, p.title, 'turned down before, or too small'); continue; }
+    const [cw, ch] = p.crop ? p.crop.slice(2) : [1, 1], full = page.imageinfo[0];
+    if (isRejected(p.title) || !bigEnough(full.width * cw, full.height * ch)) { console.log('refused:', p.name, p.title, 'turned down before, or too small'); continue; }
     const asset = `artist-photos/${artistKey(p.name)}.webp`;
     if (existsSync(join(ROOT, asset))) { console.log('file exists:', asset); continue; }
-    try { await fetchThumb(p.title, page, join(ROOT, asset)); } catch (e) { console.log('failed', p.title, e.message); continue; }
+    try {
+      const big = p.crop ? Object.values((await fileInfo([p.title], cropWidth(p.crop, full.width))).query.pages)[0] : page;
+      await fetchThumb(p.title, big, join(ROOT, asset), p.crop);
+    } catch (e) { console.log('failed', p.title, e.message); continue; }
     const row = { artist: p.name, author, source: 'commons', ...lic,
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(p.title.replace(/^File:/, '').replace(/ /g, '_')).replace(/%2C/g, ',').replace(/%28/g, '(').replace(/%29/g, ')'),
       reviewedBy: "Commons pipeline: chosen by eye from the act's Commons files", reviewedAt: new Date().toISOString(), allowExport: false, asset,
       sha256: createHash('sha256').update(readFileSync(join(ROOT, asset))).digest('hex'),
-      changes: `Wikimedia ${WIDTH}px thumbnail, converted to WebP. Display may crop and overlay.`, online: true };
+      changes: `${p.crop ? 'Cropped from the original, resized' : `Wikimedia ${WIDTH}px thumbnail`}, converted to WebP. Display may crop and overlay.`, online: true };
     try { validatePhoto(row, ROOT); } catch (e) { unlinkSync(join(ROOT, asset)); console.log('refused:', p.name, e.message); continue; }
     ledger.push(row); have.add(artistKey(p.name));
   }

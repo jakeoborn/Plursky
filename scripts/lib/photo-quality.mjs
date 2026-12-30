@@ -20,9 +20,12 @@ export const bigEnough = (w, h) => Math.min(w, h) >= MIN_SIDE;
 
 // Portrait photos are stored 800 wide, landscape 960: both fill the artist
 // page's photo at about its real size, for half the weight of a 1,280 copy.
-export function toWebp(src, out, w, h) {
-  const size = h > w && w > 800 ? ['-resize', '800', '0'] : [];
-  try { execFileSync('cwebp', ['-quiet', '-q', '74', '-metadata', 'none', ...size, src, '-o', out]); } finally { unlinkSync(src); }
+// `crop` is a part of the picture as fractions: [left, top, width, height].
+export function toWebp(src, out, w, h, crop) {
+  const part = crop ? ['-crop', ...[crop[0] * w, crop[1] * h, crop[2] * w, crop[3] * h].map(n => String(Math.floor(n)))] : [];
+  if (crop) [w, h] = [Math.floor(crop[2] * w), Math.floor(crop[3] * h)];
+  const size = crop && h <= w && w > WIDTH ? ['-resize', String(WIDTH), '0'] : h > w && w > 800 ? ['-resize', '800', '0'] : [];
+  try { execFileSync('cwebp', ['-quiet', '-q', '74', '-metadata', 'none', ...part, ...size, src, '-o', out]); } finally { unlinkSync(src); }
 }
 // Width and height out of a WebP file's header (lossy, lossless or extended).
 export function webpSize(buf) {
