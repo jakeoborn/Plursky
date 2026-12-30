@@ -206,6 +206,8 @@ const SRC = [
   ["every meet target is built through _meetTargetFor (only the drawn map's own click sets one raw)", s => (s.match(/setMeetTarget\(\{/g) || []).length === 1 && !/setMeetTarget\(target\)/.test(s) && /setMeet = t => setMeetTarget\(_meetTargetFor\(t, useRealMap\)\)/.test(s)],
   ["GO HERE only where the map can place the stage", /onGoHere:\s*canRouteToStage \? goToStage : null/],
   ["GO HERE asks about the selected stage, not the festival", /canRouteToStage = \(useRealMap \? REAL_MAP_STAGES : PLACED_STAGES\)\.some\(s => s\.id === selectedStage\)/],
+  // CRSSD's stages have no x/y, so only the stage id says the target moved.
+  ["the meet pin follows a stage with no grid position", /\[loaded, meetTarget\?\.stageId, meetTarget\?\.x/],
   ["a text-only target is never rallied", /meetPin && isSharing/],
   ["a failed map overlay is dropped, not an error card", /e\.sourceId === "official-map"\)[\s\S]{0,240}removeSource\("official-map"\)[\s\S]{0,40}return;/],
 ];
@@ -332,6 +334,7 @@ const MUT = [
   ["maps draw a text-only target", "meetTarget: meetPin", "meetTarget: meetTarget", "src"],
   ["GO HERE on every map", "canRouteToStage ? goToStage : null", "goToStage", "src"],
   ["GO HERE to a stage the map does not draw", ".some(s => s.id === selectedStage)", ".length > 0", "src"],
+  ["the meet pin ignores a new stage", "meetTarget?.stageId, meetTarget?.x", "meetTarget?.x", "src"],
   ["stage meet built raw", "setMeet({", "setMeetTarget({", "src"],
   ["overlay failure becomes the error card", "e.sourceId === \"official-map\"", "e.sourceId === \"never\"", "src"],
 ];
