@@ -54,9 +54,20 @@ try {
     const acts = (window.ARTISTS || []).filter(a => a.start && a.day != null);
     const ledger = acts.find(a => getPermanentArtistImage(a.name));
     const pair = acts.find(a => _duoMembers(a.name).length === 2);
-    const plain = acts.find(a => _duoMembers(a.name).length === 1 && !getPermanentArtistImage(a.name) && a !== ledger);
+    const plain = acts.find(a => _duoMembers(a.name).length === 1 && !getListArtistImage(a.name) && a !== ledger);
     return { ledgerUrl: ledger ? String(getPermanentArtistImage(ledger.name)?.url || getPermanentArtistImage(ledger.name)).replace(/^\.?\//, "").split("?")[0] : null, ledger: ledger?.id, pair: pair?.id, pairName: pair?.name, plain: plain?.id, ledgerName: ledger?.name, plainName: plain?.name };
   });
+  // A photo too weak to show big stands in small list circles only: no artist page,
+  // tile, share picture or face over 60 px gets it, and it is a real 160 px file.
+  const weak = await pre.page.evaluate(async () => {
+    const keys = window.PLURSKY_SMALL_PHOTOS.split(" "), a = Object.values(_DATA_SETS).flatMap(d => d.artists).find(x => keys.includes(PlurskyArtistKey.artistKey(x.name)));
+    const small = getListArtistImage(a.name, 42), img = await createImageBitmap(await (await fetch(small.url)).blob());
+    const host = document.createElement("div"); document.body.append(host);
+    ReactDOM.createRoot(host).render(React.createElement(React.Fragment, null, [42, 96].map(size => React.createElement(DuoFace, { key: size, name: a.name, size }))));
+    await new Promise(r => { const c = new MessageChannel(); let n = 0; c.port1.onmessage = () => (host.children.length || ++n > 5000 ? r() : c.port2.postMessage(0)); c.port2.postMessage(0); });
+    return { name: a.name, both: keys.filter(k => PLURSKY_ARTIST_PHOTOS[k]).length, w: img.width, big: [getPermanentArtistImage(a.name), getArtistImage(a.name), getShareableArtistImage(a.name), getListArtistImage(a.name, 96)].filter(Boolean).length, shown: [...host.children].map(e => !!e.querySelector("img")).join() };
+  });
+  check(weak.big === 0 && weak.both === 0 && weak.w === 160 && weak.shown === "true,false", `a weak photo shows only in small circles (${JSON.stringify(weak)})`);
   await pre.ctx.close();
   check(pick.ledger && pick.pair && pick.plain, `fixture acts found in ${FID} (ledger ${pick.ledgerName}, pair ${pick.pairName}, plain ${pick.plainName})`);
   const saved = [pick.ledger, pick.pair, pick.plain].filter(Boolean);

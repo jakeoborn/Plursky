@@ -5,6 +5,7 @@ import { resolve, sep } from 'node:path';
 // lookup calls), so "Tiësto" and "TIËSTO" are one row, and a set-tag billing
 // finds its artist's photo. Ledger rows themselves are unchanged.
 import '../../data/artist-key.js';
+import { webpSize } from './photo-quality.mjs';
 const { artistKey } = globalThis.PlurskyArtistKey;
 // CC-BY-SA-3.0-DE (the German port of 3.0) admitted 2026-10-12 by Jake's delegated f13 ruling
 // (Chuckie, Electric Love 2013 portraits); the credit names the port.
@@ -137,6 +138,22 @@ export function validateLedger(records, root) {
     const row = validatePhoto(rec, root), key = artistKey(row.artist);
     if (names.has(key)) throw new Error('Duplicate artist photo: ' + key);
     names.add(key); out[key] = row;
+  }
+  return out;
+}
+// data/artist-photos/small.json: photos a person found too weak to show big. They
+// stay as 160 px squares for the small circles in lists, and nowhere else.
+export function smallPhotos(rows, ledger, root) {
+  const out = {};
+  for (const r of rows) {
+    const key = artistKey(r.artist), fail = why => { throw new Error(`Small artist photo ${r.artist}: ${why}`); };
+    if (ledger[key]) fail('has a good photo, so the small one must go');
+    if (out[key]) fail('twice');
+    if (!cleanText(r.author) || !licenses.has(r.license) || !https(r.licenseUrl) || !https(r.sourceUrl)) fail('license/source evidence required');
+    if (r.asset !== `artist-photos/small/${key}.webp`) fail(`file must be artist-photos/small/${key}.webp`);
+    const size = webpSize(readFileSync(resolve(root, r.asset)));
+    if (size[0] !== 160 || size[1] !== 160) fail('must be 160 by 160, never a size that could be shown big');
+    out[key] = r;
   }
   return out;
 }

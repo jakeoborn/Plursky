@@ -19,6 +19,7 @@ const extra = u => file(u) ? [file(u).replace(/^File:/, '').replace(/\.[a-z0-9]{
 const want = [];
 for (const [k, p] of Object.entries(PHOTOS)) want.push([`a-${k}`, p.source === 'official'
   ? [p.publisher, p.sourceUrl, ...(p.photographer ? [p.author] : [])] : [p.author, p.sourceUrl, p.licenseUrl, ...extra(p.sourceUrl)]]);
+for (const r of JSON.parse(read('data/artist-photos/small.json'))) want.push([`a-${r.asset.split('/').pop().replace('.webp', '')}`, [r.author, r.sourceUrl, r.licenseUrl, 'small square', ...extra(r.sourceUrl)]]);
 for (const [k, ps] of Object.entries(GALLERY)) for (const p of ps) want.push([`g-${k}`, [p.author, p.sourcePage, p.licenseUrl, p.changes, ...extra(p.sourcePage)]]);
 for (const [k, r] of Object.entries(ART)) if (r.licenseId) want.push([`f-${k}`, [r.author, r.sourcePage, r.licenseUrl, r.changes, ...extra(r.sourcePage)]]);
 
@@ -37,7 +38,7 @@ const html = read('photo-credits.html'), bad = problems(html);
   const src = read('chrome.jsx'), part = n => new RegExp(`function ${n}\\(name\\) \\{[\\s\\S]*?\\n\\}`).exec(src)[0];
   await import('../data/artist-key.js');
   const key = new Function('window', `${part('photoLookupName')}\n${part('permanentArtistKey')}\nreturn permanentArtistKey`)({ PlurskyArtistKey: globalThis.PlurskyArtistKey, PLURSKY_ARTIST_PHOTOS: PHOTOS });
-  for (const [billed, want] of [['Boys Noize Live', 'boys-noize'], ['Tycho DJ Set', 'tycho'], ['Martin Garrix', 'martin-garrix'], ['Nobody We Know', '']])
+  for (const [billed, want] of [['Boys Noize Live', 'boys-noize'], ['Kaskade DJ Set', 'kaskade'], ['Hardwell', 'hardwell'], ['Nobody We Know', '']])
     if (key(billed) !== want || (want && !html.includes(`id="a-${want}"`))) bad.push(`"${billed}" links to the credit of "${key(billed)}", not "${want}"`);
   if (!src.includes('"#a-" + permanentArtistKey(artist)')) bad.push('the Photo credit link is not built from the photo it shows');
 }

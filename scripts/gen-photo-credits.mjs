@@ -32,7 +32,8 @@ const licensed = (author, src, lic, licUrl, changes) => {
   return `${title ? `<cite>${esc(title)}</cite> by ` : ''}${link(src, author)}, ${link(licUrl, licenseLabel(lic), 'license noopener')}${words ? `. Credit: ${esc(words)}` : ''}${changes ? `. ${esc(changes)}` : ''}`;
 };
 
-const artists = Object.entries(win('data/artist-photos.js').PLURSKY_ARTIST_PHOTOS)
+const small = JSON.parse(read('data/artist-photos/small.json')).map(r => [path.basename(r.asset, '.webp'), { ...r, source: 'commons', changes: 'Cropped to a small square.' }]);
+const artists = [...Object.entries(win('data/artist-photos.js').PLURSKY_ARTIST_PHOTOS), ...small]
   .filter(([, p]) => p.author && p.sourceUrl && p.asset)
   .sort((a, b) => a[1].artist.localeCompare(b[1].artist, 'en'))
   .map(([k, p]) => `  <li id="a-${esc(k)}"><b>${esc(p.artist)}</b> ${p.source === 'official'

@@ -56,3 +56,11 @@ with visible credit access; broken-image fallback; no-jump and offline device
 proof; final 320/393 Dark/Light review; cache-version bump at the build lane's
 next free slot. Do not merge before those delivery and review gates are closed.
 Do not touch festival-card PR #273 or redesign the app-wide board in this patch.
+
+## Photos too weak to show big
+
+An act whose only free photo is blurry, dark or far away keeps it as a 160 px square in
+`artist-photos/small/`, credited in `data/artist-photos/small.json`. Only small round list
+faces may use it (`getListArtistImage`, 60 px at most). Artist pages, tiles, share pictures
+and web pages never do. `build-artist-photo-ledger.mjs` removes the square once the act has
+a good photo in the ledger.

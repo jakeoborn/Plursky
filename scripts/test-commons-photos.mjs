@@ -229,7 +229,7 @@ eq(cleanAuthor(''), null, 'empty refused');
 }
 
 { // Search by name: the whole name, an open license and a credit, or it is not shown.
-  const v = value => ({ value }), pg = (title, extra = {}, mime = 'image/jpeg') => ({ title, imageinfo: [{ mime, width: 900, height: 600, extmetadata: { LicenseShortName: v('CC BY-SA 4.0'), Artist: v('Ana'), ...extra } }] });
+  const v = value => ({ value }), pg = (title, extra = {}, mime = 'image/jpeg') => ({ title, imageinfo: [{ mime, width: 1200, height: 800, extmetadata: { LicenseShortName: v('CC BY-SA 4.0'), Artist: v('Ana'), ...extra } }] });
   eq(addFlag(undefined)?.reason, 'commons-flags-unread', 'flags that could not be read refuse the photo');
   eq(candidate('Tiësto', pg('File:Tiesto live.jpg'))?.where, 'title', 'accents do not matter');
   eq(candidate('GRiZ', pg('File:Grizzly bear.jpg')), null, 'part of a longer word is not the name');
