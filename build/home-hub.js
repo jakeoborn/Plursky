@@ -120,6 +120,7 @@ function homeItems({
 function homeDefaultPick({
   items,
   activeId,
+  lastOpen = (null),
   now,
   plus
 }) {
@@ -131,6 +132,8 @@ function homeDefaultPick({
   if (going.length) return going[0];
   var reg = _homeRegistry();
   var ordered = typeof _sortFestivalsForSwitcher === "function" ? _sortFestivalsForSwitcher(reg, now) : reg;
+  var last = lastOpen && (items.find(i => i.id === lastOpen) || ordered.find(f => f.config.id === lastOpen && ["live", "upcoming"].includes(_homePhase(f, now)) && landingCanEnter(f, now, plus)));
+  if (last) return last.kind ? last : _homeItem(last, "peek");
   var planned = ordered.find(f => ["live", "upcoming"].includes(_homePhase(f, now)) && landingCanEnter(f, now, plus) && typeof _festivalPlanStatus === "function" && _festivalPlanStatus(f.config.id).saved > 0);
   if (planned) return _homeItem(planned, "peek");
   if (items.length) return items[0];
@@ -153,10 +156,15 @@ function homePickItem(key, ctx) {
 function _homeContext(index) {
   var now = Date.now();
   var cfg = typeof FESTIVAL_CONFIG !== "undefined" ? FESTIVAL_CONFIG : null;
+  var lastOpen = null;
+  try {
+    if (localStorage.getItem("active_festival_explicit") !== "0") lastOpen = localStorage.getItem("active_festival_id");
+  } catch {}
   return {
     now,
     plus: !!window._isPlusSub?.(),
     activeId: cfg ? cfg.id : null,
+    lastOpen,
     items: homeItems({
       savedIds: readSavedFestivals(),
       been: readBeenFestivals(),

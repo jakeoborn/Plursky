@@ -97,6 +97,25 @@ try {
     check(await page.evaluate(id => FESTIVAL_CONFIG.id === id, HERE), `${tag}: looking at a stamp switched the open festival`);
     await ctx.close();
   };
+  // The poster's place line never says the town twice ("Indio, Indio, CA").
+  const place = async () => {
+    const { ctx, page } = await open("map", 393, 852, {});
+    const twice = await page.evaluate(() => FESTIVALS_REGISTRY.map(f => npPlace(f.config.locationShort, String(f.config.location || "").split(" · ").pop().trim()))
+      .filter(p => { const w = p.toLowerCase().split(",").map(s => s.trim()); return new Set(w).size !== w.length; }));
+    check(!twice.length, `place lines say a name twice: ${twice.join(" | ")}`);
+    await ctx.close();
+  };
+  // Small phones: the welcome picture keeps its stage and crowd (the lower half of the art).
+  const welcome = async () => {
+    const { ctx, page } = await open("map", 320, 568, {});
+    await page.evaluate(() => { localStorage.clear(); sessionStorage.removeItem("__s"); });
+    await ctx.addInitScript(() => localStorage.removeItem("onboarded"));
+    await page.goto(BASE, { waitUntil: "domcontentloaded" });
+    await page.waitForSelector(".hh-sun");
+    const r = await page.evaluate(() => { const i = document.querySelector(".hh-sun"), b = document.querySelector(".hh-words").getBoundingClientRect(); return { h: i.clientHeight, pos: getComputedStyle(i).objectPosition, over: b.bottom - innerHeight }; });
+    check(r.h >= 230 && r.pos === "50% 100%" && r.over <= 1, `welcome 320x568: ${JSON.stringify(r)}`);
+    await ctx.close();
+  };
   const empty = async () => {
     const { ctx, page, errors } = await open("me", 393, 852, {});
     check(await page.locator("[data-stamp]").count() === 0 && await page.locator("[data-passport-add]").count() === 1, "no marks: the passport does not offer to add the first");
@@ -108,7 +127,7 @@ try {
   };
   await Promise.all([
     screens("lineup", 393, 852), screens("map", 393, 852), screens("lineup", 320, 700), screens("map", 1280, 900),
-    find(), me(393, 852), me(320, 640), me(1280, 900), empty(),
+    find(), me(393, 852), me(320, 640), me(1280, 900), empty(), place(), welcome(),
   ]);
   await browser.close();
 } catch (e) { check(false, String(e.message || e).split("\n").slice(0, 3).join(" ")); }

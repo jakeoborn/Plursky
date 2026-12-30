@@ -4801,12 +4801,16 @@ function NpName({
     }, w)) : lead + w;
   });
 }
+function npPlace(short, city) {
+  var has = short && city && city.toLowerCase().split(",").some(p => p.trim() === short.trim().toLowerCase());
+  return [has ? null : short, city].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+}
 function NpPoster({
   ended = false
 }) {
   var cfg = FESTIVAL_CONFIG;
   var city = (String(cfg.location || "").split(" · ").pop() || "").trim() || null;
-  var place = [cfg.locationShort, city].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+  var place = npPlace(cfg.locationShort, city);
   var m = !ended && typeof posterCountdownModel === "function" ? posterCountdownModel({
     config: cfg
   }, Date.now()) : null;

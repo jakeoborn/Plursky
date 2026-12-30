@@ -3092,12 +3092,18 @@ function NpName({ name }) {
     return /^[IVX]{2,}$/.test(w) ? <React.Fragment key={i}>{lead}<span className="np-roman">{w}</span></React.Fragment> : lead + w;
   });
 }
+// "Zilker Park, Austin, TX". Where the short place is already part of the city
+// ("Indio" in "Indio, CA"), the city says it alone.
+function npPlace(short, city) {
+  const has = short && city && city.toLowerCase().split(",").some(p => p.trim() === short.trim().toLowerCase());
+  return [has ? null : short, city].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+}
 // The festival's name, when and where, a real photo of it, then the days to go
 // ("That's a wrap" after) in the sky over its block print.
 function NpPoster({ ended = false }) {
   const cfg = FESTIVAL_CONFIG;
   const city = (String(cfg.location || "").split(" · ").pop() || "").trim() || null;
-  const place = [cfg.locationShort, city].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+  const place = npPlace(cfg.locationShort, city);
   const m = !ended && typeof posterCountdownModel === "function" ? posterCountdownModel({ config: cfg }, Date.now()) : null;
   return (
     <section className="np-poster pk-poster" data-np-poster>
