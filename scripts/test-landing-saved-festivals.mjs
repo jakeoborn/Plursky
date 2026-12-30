@@ -386,6 +386,11 @@ if (gatedEntry) {
   check(pick(items(["aa-2027", "bb-2027"])).id === "aa-2027", "home: opens on your next festival");
   check(pick(items(["aa-2027", "bb-2027"]), "bb-2027").id === "bb-2027", "home: or on the one of yours already open");
   check(pick(items(["aa-2027", "live-2027"]), "aa-2027").id === "live-2027", "home: one of yours that is on now comes first");
+  const back = (its, lastOpen) => S.homeDefaultPick({ items: its, activeId: lastOpen, lastOpen, now: now2, plus: false });
+  check(back(items([]), "bb-2027").key === "id:bb-2027" && back(items([]), "bb-2027").kind === "peek", "home: with nothing marked going, the festival you last had open");
+  check(back(items([], { gone: [2026], old: [2019] }), "gone-2026").key === "been:gone", "home: the last one open may be one you have been to");
+  check(back(items(["aa-2027"]), "bb-2027").id === "aa-2027", "home: a going mark beats the last one open");
+  check(["gone-2026", "gated-live-2027", "nope-2027"].every(id => back(items([]), id).id !== id), "home: an ended, locked or unknown last festival is not shown");
   S.setRegistry(real);
 }
 

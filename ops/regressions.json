@@ -317,6 +317,7 @@
   {"id": "scan-found-nothing-silent", "commit": "this change", "what": "a first-run photo scan that found no festivals moved on without saying so", "guards": ["test:test-onboarding-scan"]},
   {"id": "festival-without-its-picture", "commit": "this change", "what": "Decadence Colorado, one day before it opened, showed a generic crowd drawing with no photo and nothing of Denver in it", "guards": ["test:test-block-prints"]},
   {"id": "screens-unnamed-festival", "commit": "this change", "what": "Lineup and Map never said which festival they showed, and Lineup's first set sat at the foot of the phone", "guards": ["test:test-festival-title"]},
+  {"id": "town-said-twice", "commit": "this change", "what": "Coachella's page said \"Indio, Indio, CA\"", "guards": ["test:test-festival-title"]},
   {"id": "stage-pins-off-the-official-map", "commit": "this change", "what": "Lollapalooza's and Outside Lands' stage pins stood up to 1.1 km from where the festival's own map draws them, and nine festivals with a fitted map pinned no stage", "guards": ["test:test-poster-over-real-map", "test:test-real-map-default"]},
   {"id": "map-mask-over-the-art", "commit": "this change", "what": "the dimming mask was drawn over the festival's own map and cut it off at the venue box (Governors Ball lost its southern third)", "guards": ["test:test-real-map-default"]}
  ]

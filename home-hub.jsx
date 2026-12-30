@@ -104,10 +104,11 @@ function homeItems({ savedIds, been, index, now }) {
 }
 
 // The festival Home opens on when nothing was tapped: one you are going to that
-// is on now, else the one already open if it is yours, else your next one, else
-// one you saved sets for, else one you have been to. With no marks at all it is
-// the next festival anyone can open, offered as a suggestion ("peek").
-function homeDefaultPick({ items, activeId, now, plus }) {
+// is on now, else the one already open if it is yours, else your next one. With
+// nothing marked going: the festival you last had open, else one you saved sets
+// for, else one you have been to, else the next festival anyone can open,
+// offered as a suggestion ("peek").
+function homeDefaultPick({ items, activeId, lastOpen = /** @type {any} */ (null), now, plus }) {
   const going = items.filter(i => i.kind === "going");
   const live = going.find(i => _homePhase(i.entry, now) === "live");
   if (live) return live;
@@ -116,6 +117,8 @@ function homeDefaultPick({ items, activeId, now, plus }) {
   if (going.length) return going[0];
   const reg = _homeRegistry();
   const ordered = typeof _sortFestivalsForSwitcher === "function" ? _sortFestivalsForSwitcher(reg, now) : reg;
+  const last = lastOpen && (items.find(i => i.id === lastOpen) || ordered.find(f => f.config.id === lastOpen && ["live", "upcoming"].includes(_homePhase(f, now)) && landingCanEnter(f, now, plus)));
+  if (last) return last.kind ? last : _homeItem(last, "peek");
   const planned = ordered.find(f => ["live", "upcoming"].includes(_homePhase(f, now)) && landingCanEnter(f, now, plus)
     && typeof _festivalPlanStatus === "function" && _festivalPlanStatus(f.config.id).saved > 0);
   if (planned) return _homeItem(planned, "peek");
@@ -139,7 +142,10 @@ function homePickItem(key, ctx) {
 function _homeContext(index) {
   const now = Date.now();
   const cfg = typeof FESTIVAL_CONFIG !== "undefined" ? FESTIVAL_CONFIG : null;
-  return { now, plus: !!window._isPlusSub?.(), activeId: cfg ? cfg.id : null,
+  // Opened by the person, not the festival the app starts a new phone on.
+  let lastOpen = null;
+  try { if (localStorage.getItem("active_festival_explicit") !== "0") lastOpen = localStorage.getItem("active_festival_id"); } catch {}
+  return { now, plus: !!window._isPlusSub?.(), activeId: cfg ? cfg.id : null, lastOpen,
     items: homeItems({ savedIds: readSavedFestivals(), been: readBeenFestivals(), index: index || null, now }) };
 }
 // The screen a plain launch opens: Home, or the festival's own live page when
