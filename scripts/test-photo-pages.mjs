@@ -162,7 +162,7 @@ const jobs = {
     await music.settle(2);
     checkTiles(await tiles(music.page, '[data-music-faces] .vx-tile'), tag, 6);
     const names = await music.page.locator('[data-music-faces] .duo-name').allTextContents();
-    ok(names.includes('Tiësto') && names.includes('Illenium'), `${tag}: Music opens on ${names.join(', ')}`);
+    ok(names.includes('Tiësto') && names.includes('Martin Garrix'), `${tag}: Music opens on ${names.join(', ')}`);
     ok(!/—/.test(await music.page.locator('[data-music-faces]').textContent()), `${tag}: a tile prints a dash for a genre`);
     // Nothing saved: the playlist is still there to build, from the lineup.
     ok(await music.page.locator('[data-soundtrack-card] button', { hasText: 'Build lineup playlist' }).count() === 1, `${tag}: no lineup playlist to build with nothing saved`);
