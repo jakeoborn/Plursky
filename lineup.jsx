@@ -624,10 +624,10 @@ const _lineupUnsplitRange = (n) => {
   try { return FESTIVAL_CONFIG.dayDates?.[n]?.name || FESTIVAL_CONFIG.dates || ""; } catch { return ""; }
 };
 
-// The day's headliners as a billboard at the top of the list: the festival's
-// own licensed photo behind the biggest names on the bill, closer first
-// (Jake, Nov 18: "make everything top tier with a wow factor"). No artist
-// photo here: a Spotify image may only be shown uncropped with nothing over it.
+// The day's headliners in one short row at the top of the list, closer first,
+// on the festival's own sky. Each face stands clear with its name under it: a
+// Spotify image may only be shown with nothing over it. Short on purpose: the
+// sets themselves are what this screen is for.
 // Shown on a day that is not running; on the running night Now leads instead.
 function _lineupHeadliners(dayArtists) {
   const timed = a => !!a.start && !setTimesUnconfirmed(a);
@@ -662,21 +662,21 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
       <div className="lh-card pk" data-sky={festivalPrint(FESTIVAL_CONFIG.id).sky}>
         <span className="lh-eyebrow">{dayLabel} · {word}</span>
         <ol className="lh-list">
-          {acts.map((a, i) => {
+          {acts.map(a => {
             const stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE).name;
             const when = a.start && !setTimesUnconfirmed(a) ? fmt12(a.start) : null;
             return (
               <li key={a.id}>
                 <button data-lineup-headliner={a.id} className="lh-act" onClick={() => onOpen(a.id)}
                   aria-label={`${a.name}${when ? ", " + when : ""}${stage ? ", " + stage : ""}`}>
-                  <span className={`lh-name${i === 0 ? " top" : ""}`}>{actDisplayName(a.name)}</span>
-                  <span className="lh-meta">{[when, stage].filter(Boolean).join(" · ")}</span>
+                  <DuoAvatar name={a.name} size={56} />
+                  <span className="lh-name">{actDisplayName(a.name)}</span>
+                  <span className="lh-meta">{when || stage}</span>
                 </button>
               </li>
             );
           })}
         </ol>
-        <PrintScene id={FESTIVAL_CONFIG.id} />
       </div>
     </section>
   );
@@ -1524,6 +1524,7 @@ function LineupScreen({ state, setState }) {
           </button>
         )}
         <div style={{ flex: 1, minWidth: 0 }}>
+          <FestivalTitle tab="lineup" setState={setState} />
           <h1 className="duo-title" style={{ margin: 0 }}>Lineup</h1>
         </div>
         {nowButton}

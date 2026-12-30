@@ -441,6 +441,100 @@ function HomeHero({ item, now, plus, setState, find }) {
   );
 }
 
+// ── The festival a screen belongs to, and the way to another one ───────────
+// Lineup and Map each show one festival. Its name stands over the title and
+// opens your own festivals: a tap keeps you on the same screen, in that one.
+function FestivalTitle({ tab, setState }) {
+  const [open, setOpen] = React.useState(false);
+  const c = FESTIVAL_CONFIG, entry = _homeRegistry().find(f => f.config.id === c.id);
+  const item = entry ? _homeItem(entry, "peek") : null;
+  const full = _homeName(c.name), name = full.length > 22 && c.shortName ? _homeName(c.shortName) : full;
+  return (
+    <>
+      <button type="button" className="hh-title" data-festival-title={c.id} aria-haspopup="dialog" aria-expanded={open}
+        aria-label={`${full}, switch festival`} onClick={() => setOpen(true)}>
+        {item && <span className="hh-dot" aria-hidden="true"><HomePhoto item={item} eager /></span>}
+        <b>{name}</b>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+      </button>
+      {/* In the body: the header folds away and paints its own colors. */}
+      {open && ReactDOM.createPortal(<YourFestivalsSheet tab={tab} setState={setState} onClose={() => setOpen(false)} />, document.body)}
+    </>
+  );
+}
+function YourFestivalsSheet({ tab, setState, onClose }) {
+  useHomeMarks();
+  const [index] = useHistorical("index.json");
+  const { items, activeId } = _homeContext(index.data);
+  const here = items.find(i => i.id === activeId);
+  const entry = !here && _homeRegistry().find(f => f.config.id === activeId);
+  const rows = entry ? [_homeItem(entry, "peek"), ...items] : items;
+  const pick = i => { onClose(); if (i.id !== activeId) homeOpen(i, tab, setState); };
+  return (
+    <FieldSheet title="Your festivals" onClose={onClose}>
+      <div className="hh-pick" data-your-festivals={rows.length}>
+        {rows.map(i => {
+          const on = i.id === activeId;
+          return (
+            <button type="button" key={i.key} data-switch-to={i.key} aria-current={on ? "true" : undefined} className={`hh-${i.kind}`} onClick={() => pick(i)}>
+              <span className="hh-dot" aria-hidden="true"><HomePhoto item={i} eager /></span>
+              <span><b>{i.name}</b><span>{i.kind === "been" ? `Been ${i.years.join(", ")}` : [i.kind === "going" && "Going", _homeShortDates(i.entry), !i.entry.available && (i.entry.previewOnly ? "Early access" : "No lineup yet")].filter(Boolean).join(" · ")}</span></span>
+              {on && <i role="img" aria-label="Open now">{_hhIcon(_HH_ICONS.check)}</i>}
+            </button>
+          );
+        })}
+      </div>
+      <button type="button" className="hh-second" data-switch-find onClick={() => { onClose(); setState(s => ({ ...s, tab: "find", artist: null, findMode: "going" })); }}>Find a festival</button>
+    </FieldSheet>
+  );
+}
+
+// ── Passport ───────────────────────────────────────────────────────────────
+// On Me: one stamp for every festival you marked, been first, each its own
+// drawn place under its own sky (a festival with no print uses its photo).
+// A stamp opens that festival on Home, where everything else about it is.
+function MePassport({ setState }) {
+  const [all, setAll] = React.useState(false), first = usePlurskyWide() ? 6 : 4;
+  React.useState(seedBeenFestivals);
+  useHomeMarks();
+  const [index] = useHistorical("index.json");
+  const { items } = _homeContext(index.data);
+  const been = items.filter(i => i.kind === "been"), list = [...been, ...items.filter(i => i.kind === "going")];
+  const add = () => setState(s => ({ ...s, tab: "find", artist: null, findMode: "been" }));
+  return (
+    <section className="hh-pass" data-me-passport={list.length} aria-labelledby="me-passport-h">
+      <div className="hh-sect"><h2 id="me-passport-h">Your passport</h2>
+        {list.length > 0 && <button type="button" className="hh-link" data-passport-add onClick={add}>Add one</button>}</div>
+      {!list.length && (
+        <div className="hh-nopass">
+          <p>Every festival you’ve been to gets a stamp here.</p>
+          <button type="button" className="hh-second" data-passport-add onClick={add}>Add your first</button>
+        </div>
+      )}
+      <div className="hh-stamps">
+        {(all ? list : list.slice(0, first)).map(i => (
+          <button type="button" key={i.key} className={`pk hh-stamp hh-${i.kind}`} data-sky={festivalPrint(i.id).sky} data-stamp={i.key}
+            aria-label={`${i.name}, ${i.kind === "been" ? `been ${i.years.join(", ")}` : `going, ${_homeShortDates(i.entry)}`}`}
+            onClick={() => setState(s => ({ ...s, tab: "landing", artist: null, homePick: i.key }))}>
+            <b>{i.name}</b>
+            <span>{i.kind === "been" ? i.years.join(", ") : `Going · ${npNoBreak(_homeShortDates(i.entry))}`}</span>
+            <PrintScene id={i.id} />
+          </button>
+        ))}
+      </div>
+      {!all && list.length > first && <button type="button" className="hh-second" data-passport-all onClick={() => setAll(true)}>Show all {list.length}</button>}
+    </section>
+  );
+}
+// "3 festivals been to · 2 coming up", under your name on Me.
+function MePassportCount() {
+  useHomeMarks();
+  const { items } = _homeContext(null);
+  const been = items.filter(i => i.kind === "been").length, going = items.length - been;
+  const words = [been && `${been} festival${been === 1 ? "" : "s"} been to`, going && `${going} coming up`].filter(Boolean).join(" · ");
+  return words ? <span className="me-pass-code" data-me-count>{words}</span> : null;
+}
+
 // ── Picking ────────────────────────────────────────────────────────────────
 // The past festivals people are most likely to have been to come first; the
 // rest follow by how many years Plursky holds.

@@ -1045,7 +1045,7 @@ function LineupHeadliners({
     className: "lh-eyebrow"
   }, dayLabel, " · ", word), React.createElement("ol", {
     className: "lh-list"
-  }, acts.map((a, i) => {
+  }, acts.map(a => {
     var stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE).name;
     var when = a.start && !setTimesUnconfirmed(a) ? fmt12(a.start) : null;
     return React.createElement("li", {
@@ -1055,14 +1055,15 @@ function LineupHeadliners({
       className: "lh-act",
       onClick: () => onOpen(a.id),
       "aria-label": `${a.name}${when ? ", " + when : ""}${stage ? ", " + stage : ""}`
-    }, React.createElement("span", {
-      className: `lh-name${i === 0 ? " top" : ""}`
+    }, React.createElement(DuoAvatar, {
+      name: a.name,
+      size: 56
+    }), React.createElement("span", {
+      className: "lh-name"
     }, actDisplayName(a.name)), React.createElement("span", {
       className: "lh-meta"
-    }, [when, stage].filter(Boolean).join(" · "))));
-  })), React.createElement(PrintScene, {
-    id: FESTIVAL_CONFIG.id
-  })));
+    }, when || stage)));
+  }))));
 }
 function _lineupScroller() {
   return document.querySelector("[data-grid-scroll]") || document.querySelector("[data-lineup-scroll]");
@@ -2039,7 +2040,10 @@ function LineupScreen({
       flex: 1,
       minWidth: 0
     }
-  }, React.createElement("h1", {
+  }, React.createElement(FestivalTitle, {
+    tab: "lineup",
+    setState: setState
+  }), React.createElement("h1", {
     className: "duo-title",
     style: {
       margin: 0

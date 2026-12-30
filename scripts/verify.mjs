@@ -3292,6 +3292,16 @@ for (const [script, label] of [
     fail(`landing finder failed${detail ? ` — ${detail}` : ""}`);
   }
 
+  console.log("▸ Festival title gate — Lineup and Map name their festival and switch it, Me stamps every festival you marked");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-festival-title.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`festival title failed${detail ? ` — ${detail}` : ""}`);
+  }
+
   console.log("▸ Days to go — every \"In N days\" counts calendar days to the first printed day");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-days-to-go.mjs"],

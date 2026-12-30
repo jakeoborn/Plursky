@@ -754,6 +754,182 @@ function HomeHero({
     onClick: open("home")
   }, React.createElement("span", null, React.createElement("b", null, "All about ", item.name), React.createElement("span", null, "Tickets, weather, photos, past years")), _hhIcon(_HH_ICONS.right)));
 }
+function FestivalTitle({
+  tab,
+  setState
+}) {
+  var [open, setOpen] = React.useState(false);
+  var c = FESTIVAL_CONFIG,
+    entry = _homeRegistry().find(f => f.config.id === c.id);
+  var item = entry ? _homeItem(entry, "peek") : null;
+  var full = _homeName(c.name),
+    name = full.length > 22 && c.shortName ? _homeName(c.shortName) : full;
+  return React.createElement(React.Fragment, null, React.createElement("button", {
+    type: "button",
+    className: "hh-title",
+    "data-festival-title": c.id,
+    "aria-haspopup": "dialog",
+    "aria-expanded": open,
+    "aria-label": `${full}, switch festival`,
+    onClick: () => setOpen(true)
+  }, item && React.createElement("span", {
+    className: "hh-dot",
+    "aria-hidden": "true"
+  }, React.createElement(HomePhoto, {
+    item: item,
+    eager: true
+  })), React.createElement("b", null, name), React.createElement("svg", {
+    width: "14",
+    height: "14",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2.4",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, React.createElement("path", {
+    d: "M6 9l6 6 6-6"
+  }))), open && ReactDOM.createPortal(React.createElement(YourFestivalsSheet, {
+    tab: tab,
+    setState: setState,
+    onClose: () => setOpen(false)
+  }), document.body));
+}
+function YourFestivalsSheet({
+  tab,
+  setState,
+  onClose
+}) {
+  useHomeMarks();
+  var [index] = useHistorical("index.json");
+  var {
+    items,
+    activeId
+  } = _homeContext(index.data);
+  var here = items.find(i => i.id === activeId);
+  var entry = !here && _homeRegistry().find(f => f.config.id === activeId);
+  var rows = entry ? [_homeItem(entry, "peek"), ...items] : items;
+  var pick = i => {
+    onClose();
+    if (i.id !== activeId) homeOpen(i, tab, setState);
+  };
+  return React.createElement(FieldSheet, {
+    title: "Your festivals",
+    onClose: onClose
+  }, React.createElement("div", {
+    className: "hh-pick",
+    "data-your-festivals": rows.length
+  }, rows.map(i => {
+    var on = i.id === activeId;
+    return React.createElement("button", {
+      type: "button",
+      key: i.key,
+      "data-switch-to": i.key,
+      "aria-current": on ? "true" : undefined,
+      className: `hh-${i.kind}`,
+      onClick: () => pick(i)
+    }, React.createElement("span", {
+      className: "hh-dot",
+      "aria-hidden": "true"
+    }, React.createElement(HomePhoto, {
+      item: i,
+      eager: true
+    })), React.createElement("span", null, React.createElement("b", null, i.name), React.createElement("span", null, i.kind === "been" ? `Been ${i.years.join(", ")}` : [i.kind === "going" && "Going", _homeShortDates(i.entry), !i.entry.available && (i.entry.previewOnly ? "Early access" : "No lineup yet")].filter(Boolean).join(" · "))), on && React.createElement("i", {
+      role: "img",
+      "aria-label": "Open now"
+    }, _hhIcon(_HH_ICONS.check)));
+  })), React.createElement("button", {
+    type: "button",
+    className: "hh-second",
+    "data-switch-find": true,
+    onClick: () => {
+      onClose();
+      setState(s => ({
+        ...s,
+        tab: "find",
+        artist: null,
+        findMode: "going"
+      }));
+    }
+  }, "Find a festival"));
+}
+function MePassport({
+  setState
+}) {
+  var [all, setAll] = React.useState(false),
+    first = usePlurskyWide() ? 6 : 4;
+  React.useState(seedBeenFestivals);
+  useHomeMarks();
+  var [index] = useHistorical("index.json");
+  var {
+    items
+  } = _homeContext(index.data);
+  var been = items.filter(i => i.kind === "been"),
+    list = [...been, ...items.filter(i => i.kind === "going")];
+  var add = () => setState(s => ({
+    ...s,
+    tab: "find",
+    artist: null,
+    findMode: "been"
+  }));
+  return React.createElement("section", {
+    className: "hh-pass",
+    "data-me-passport": list.length,
+    "aria-labelledby": "me-passport-h"
+  }, React.createElement("div", {
+    className: "hh-sect"
+  }, React.createElement("h2", {
+    id: "me-passport-h"
+  }, "Your passport"), list.length > 0 && React.createElement("button", {
+    type: "button",
+    className: "hh-link",
+    "data-passport-add": true,
+    onClick: add
+  }, "Add one")), !list.length && React.createElement("div", {
+    className: "hh-nopass"
+  }, React.createElement("p", null, "Every festival you’ve been to gets a stamp here."), React.createElement("button", {
+    type: "button",
+    className: "hh-second",
+    "data-passport-add": true,
+    onClick: add
+  }, "Add your first")), React.createElement("div", {
+    className: "hh-stamps"
+  }, (all ? list : list.slice(0, first)).map(i => React.createElement("button", {
+    type: "button",
+    key: i.key,
+    className: `pk hh-stamp hh-${i.kind}`,
+    "data-sky": festivalPrint(i.id).sky,
+    "data-stamp": i.key,
+    "aria-label": `${i.name}, ${i.kind === "been" ? `been ${i.years.join(", ")}` : `going, ${_homeShortDates(i.entry)}`}`,
+    onClick: () => setState(s => ({
+      ...s,
+      tab: "landing",
+      artist: null,
+      homePick: i.key
+    }))
+  }, React.createElement("b", null, i.name), React.createElement("span", null, i.kind === "been" ? i.years.join(", ") : `Going · ${npNoBreak(_homeShortDates(i.entry))}`), React.createElement(PrintScene, {
+    id: i.id
+  })))), !all && list.length > first && React.createElement("button", {
+    type: "button",
+    className: "hh-second",
+    "data-passport-all": true,
+    onClick: () => setAll(true)
+  }, "Show all ", list.length));
+}
+function MePassportCount() {
+  useHomeMarks();
+  var {
+    items
+  } = _homeContext(null);
+  var been = items.filter(i => i.kind === "been").length,
+    going = items.length - been;
+  var words = [been && `${been} festival${been === 1 ? "" : "s"} been to`, going && `${going} coming up`].filter(Boolean).join(" · ");
+  return words ? React.createElement("span", {
+    className: "me-pass-code",
+    "data-me-count": true
+  }, words) : null;
+}
 var _HOME_BEEN_FIRST = ["edc-lv", "ultra-miami", "coachella", "lollapalooza", "electric-forest", "lost-lands", "edc-orlando", "hard-summer", "acl", "escape-halloween", "lights-all-night", "tomorrowland"];
 function homeBeenList(index, now) {
   var by = new Map(),

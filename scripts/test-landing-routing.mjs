@@ -189,13 +189,13 @@ try {
 
   // ── 4. Save persists, and does not disturb artist selections ─────────────
   {
-    const { ctx, page } = await open(browser, { url: `${BASE}?tab=me`, init: {
+    const { ctx, page } = await open(browser, { url: `${BASE}?tab=home`, init: {
       active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
       'edc-lv-2026_saved_v1': JSON.stringify(['n4']),
       plursky_saved_festivals_v1: null,
     }});
     await page.evaluate(() => {
-      const b = [...document.querySelectorAll('button')].find(x => /Save this festival/.test(x.innerText || ''));
+      const b = [...document.querySelectorAll('button')].find(x => /^Save .* to your saved festivals$/.test(x.getAttribute('aria-label') || ''));
       if (b) b.click();
     });
     await sleep(400);

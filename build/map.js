@@ -2953,13 +2953,20 @@ function MapScreen({
     strokeLinejoin: "round"
   }, React.createElement("path", {
     d: "M15 6 L9 12 L15 18"
-  }))), React.createElement("h1", {
+  }))), React.createElement("div", {
+    style: {
+      flex: "1 1 150px",
+      minWidth: 0
+    }
+  }, React.createElement(FestivalTitle, {
+    tab: "map",
+    setState: setState
+  }), React.createElement("h1", {
     className: "duo-title",
     style: {
-      margin: 0,
-      flex: "1 0 auto"
+      margin: 0
     }
-  }, "Map"), React.createElement("span", {
+  }, "Map")), React.createElement("span", {
     "data-map-posture": true,
     className: "duo-code",
     style: {

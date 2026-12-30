@@ -120,6 +120,11 @@ licence allows it: `VxFaceTile` and `festivalPhotoFor` handle that.
   can be marked, and `readSavedFestivals` / `readBeenFestivals` to read them.
 - Looking at a festival on Home does not open it. `homeOpen` is the one door in.
 - While a festival you are going to is on, its own page is Home.
+- A screen that shows one festival names it over the title with `<FestivalTitle tab>`.
+  The name is the switcher: your festivals first, then Find.
+- Me is about you: your name, then `MePassport`, a stamp per marked festival. A stamp
+  opens that festival on Home.
+- The sets are what Lineup is for: the first rows show without a scroll on a phone.
 
 **The block print** opens every festival's own page (`.pk` in `index.html`,
 `festivalPrint`, `printHour` and `PrintScene` in `chrome.jsx`): one flat sky, a real
@@ -139,7 +144,7 @@ photo of the festival, then its print, a picture of the place with its sky cut o
 - Every other festival screen wears the same sky on its clock line and title:
   class `pk-top` on the header block, inside the frame's `.pk-frame[data-sky]`.
   Tools under it (lists, charts, the map) stay on paper. Past festivals is always night.
-- A card that opens a screen (the day's headliners, the pass on Me, an empty Memories
+- A card that opens a screen (a passport stamp on Me, an empty Memories
   or Recap) is `.pk`: words on the sky, `<PrintScene>`, then an ink band for the button.
 - Artists keep photos. Adding a print: `festival-prints/README.md`.
 

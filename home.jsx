@@ -2999,10 +2999,8 @@ function NpTool({ label, pressed, on, onClick, children }) {
   );
 }
 // Save/Unsave for the festival on screen, in the print head (W07, 12-10):
-// the home screen's empty state says "open a festival and tap Save", and the
-// only Save control lived under Me > Festival. Same store and event as
-// FestivalSaveRow (landing.jsx), so the two always agree. Saving never
-// navigates.
+// the same store and event as Home's Going mark, so the two always agree.
+// Saving never navigates.
 function NpSaveTool() {
   const id = FESTIVAL_CONFIG?.id;
   const can = !!id && typeof isFestivalSaved === "function" && typeof toggleSavedFestival === "function";

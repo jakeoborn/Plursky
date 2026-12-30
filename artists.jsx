@@ -791,7 +791,7 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
   );
 }
 
-// The entry on Me, under All festivals (placement settled 2026-10-22: B6 spec
+// The entry on Me, in the festival section (placement settled 2026-10-22: B6 spec
 // section 5's global entry). The back button returns to Me.
 function ArtistsDirectoryRow() {
   return (
