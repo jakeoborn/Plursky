@@ -483,26 +483,3 @@ function GetTheAppCard() {
     className: "lp-app-x"
   }, "×"));
 }
-function FestivalSaveRow({
-  festivalId,
-  name
-}) {
-  var [saved, setSaved] = React.useState(() => isFestivalSaved(festivalId));
-  React.useEffect(() => {
-    setSaved(isFestivalSaved(festivalId));
-  }, [festivalId]);
-  var label = saved ? `Saved: ${name || "this festival"} is in your saved festivals` : `Save ${name || "this festival"} to your saved festivals`;
-  return React.createElement(MeRow, {
-    onClick: () => {
-      toggleSavedFestival(festivalId);
-      setSaved(isFestivalSaved(festivalId));
-    },
-    "aria-pressed": saved,
-    "aria-label": label,
-    icon: saved ? "starFill" : "star",
-    accent: saved,
-    chevron: false,
-    title: saved ? "Saved" : "Save this festival",
-    sub: saved ? "Tap to remove" : "Keep it on your home screen"
-  });
-}

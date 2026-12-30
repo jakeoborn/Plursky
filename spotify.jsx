@@ -8277,16 +8277,7 @@ function MeScreen({ state, setState }) {
     [state.saved]
   );
 
-  // Tagline — "DAY N OF EDC LV 2026" once the festival is live, otherwise
-  // a pre-festival countdown line with the date range.
   const _cfg = window.FESTIVAL_CONFIG || {};
-  // NOW.day falls back to the next set's day, so before and after the
-  // festival it still says 1; only a running night makes it "Day N".
-  const passLive = !!NOW.night && !_mePostFest;
-  const _fname = (_cfg.shortName || _cfg.brand || "").toUpperCase();
-  const tagline = passLive
-    ? `DAY ${NOW.night} OF ${_fname}`
-    : `${_fname}${_cfg.dates ? ` · ${_cfg.dates.toUpperCase()}` : ""}`;
 
   return (
     <ScreenFrame bg="var(--paper)">
@@ -8296,14 +8287,10 @@ function MeScreen({ state, setState }) {
         <TopBar title="Me" tight />
       </div>
       <ScrollBody ref={useStaggerFade("me")} style={{ padding: "10px 20px 94px" }}>
-        {/* ── 1. Identity: a festival pass. The festival's own licensed
-            photo behind your avatar, name and ping code, with the day line
-            as the pass's stamp. With no photo for this festival the card
-            keeps its shape on the accent wash. ─────────────────────── */}
-        <section data-animate data-me-pass aria-label="Your festival pass" style={{ margin: "4px 0 16px" }}>
-          <div className="me-pass pk" data-sky={festivalPrint(_cfg.id).sky}>
-            <span className="me-pass-stamp">{passLive && <i aria-hidden="true" />}<span>{tagline}</span></span>
-            <PrintScene id={_cfg.id} eager />
+        {/* ── 1. You, then your passport: a stamp for every festival you
+            marked (home-hub.jsx), not only the one that is open. ──── */}
+        <section data-animate data-me-pass aria-label="You" style={{ margin: "4px 0 14px" }}>
+          <div className="me-pass pk" data-sky="night">
             <div className="me-pass-who">
               <div
                 onClick={profile ? undefined : promptName}
@@ -8324,6 +8311,7 @@ function MeScreen({ state, setState }) {
                   // do here is say who you are.
                   <button data-me-add-name className="me-pass-add" onClick={promptName}>Add your name</button>
                 )}
+                <MePassportCount />
                 <span className="me-pass-code">
                   <span aria-hidden="true" style={{ width: 7, height: 7, borderRadius: 999, background: pingColor, display: "inline-block", flexShrink: 0 }}/>
                   <span>Your crew color{setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : ""}</span>
@@ -8332,6 +8320,8 @@ function MeScreen({ state, setState }) {
             </div>
           </div>
         </section>
+
+        <MePassport setState={setState} />
 
         {/* ── Plursky+ entry (v249) ─────────────────────────────
             UNCONDITIONAL BY DESIGN. Every other paywall entry is content-
@@ -8458,7 +8448,7 @@ function MeScreen({ state, setState }) {
             background: "transparent", border: "none", cursor: "pointer", padding: "0 0 4px",
             textAlign: "left", color: "var(--ink)",
           }}>
-            <h2 className="duo-sect">Festival</h2>
+            <h2 className="duo-sect">{_homeName(_cfg.shortName || _cfg.name) || "Festival"}</h2>
             <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
               style={{ flexShrink: 0, transition: "transform 0.25s var(--ease-spring)", transform: festivalOpen ? "rotate(90deg)" : "rotate(0deg)" }}>
               <path d="M9 18 L15 12 L9 6"/>
@@ -8470,17 +8460,7 @@ function MeScreen({ state, setState }) {
             transition: "grid-template-rows 0.3s var(--ease-smooth)",
           }}>
             <div style={{ overflow: "hidden" }}>
-              {/* The festival page owns Save/Unsave (v341). Saving is separate
-                  from entering: browsing a festival never saves it, and saving
-                  never navigates. */}
               <div className="me-group">
-              {typeof FestivalSaveRow === "function" && (
-                <FestivalSaveRow festivalId={FESTIVAL_CONFIG?.id} name={FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name} />
-              )}
-              {/* Back to General Home. The scoped plan is untouched — this
-                  changes the screen, not active_festival_id or any saved key. */}
-              <MeRow onClick={() => setState(s => ({ ...s, tab: "landing", artist: null }))}
-                icon="grid" title="All festivals" sub="Your plan is kept" />
               {typeof ArtistsDirectoryRow === "function" && <ArtistsDirectoryRow />}
               </div>
               <HistoryRecordsSection state={state} setState={setState} />
