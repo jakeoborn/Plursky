@@ -5163,7 +5163,10 @@ function RealMap({
               source: "outside-mask",
               paint: {
                 "fill-color":   "#121A1B",  // the night map's own ground
-                "fill-opacity": 0.97,
+                // The festival's own map laid on the ground marks the grounds
+                // itself, so the real place around it stays readable (Jake,
+                // 2026-12-30: "the stylized map overlayed on actual geocoordinates").
+                "fill-opacity": ART_GEOREF ? 0.5 : 0.97,
                 "fill-antialias": true,
               },
             });
@@ -5468,7 +5471,11 @@ function RealMap({
         // 125 styledata in 2 s on III Points and on ACL). The style never
         // settles, so map "load" never fires and the avatar, stage and
         // landmark markers it adds never appear, while the GPU churns.
-        const _top = ["outside-mask", "festival-floor", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
+        // official-map sits right above the mask and the floor tint. Left out of
+        // this list until 2026-12-30, the mask was lifted over it and cut the
+        // festival's own map off at the venue box (Governors Ball lost its
+        // southern third, two stages with it).
+        const _top = ["outside-mask", "festival-floor", "official-map", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
         const _order = (() => { try { return (map.getStyle().layers || []).map((l) => l.id); } catch { return []; } })();
         const _tail = _order.slice(_order.length - _top.length);
         if (_top.some((id, i) => _tail[i] !== id)) _top.forEach((id) => {
@@ -5664,7 +5671,8 @@ function RealMap({
 
         // Pills never stack: a greedy pass in priority order (the selected
         // stage first, then festival order) hides any pill that would overlap
-        // one already shown or the style switch. The stage's 3D shape stays and
+        // one already shown or the style switch, after trying just below and just
+        // above its stage. The stage's 3D shape stays and
         // is still tappable; zooming in brings its name back.
         const _declutter = () => {
           // A Water/Medical filter is a question about amenities: the stage
@@ -5681,12 +5689,15 @@ function RealMap({
           const order = stages.filter(s => s.id === sel).concat(stages.filter(s => s.id !== sel));
           const GAP = 4;
           order.forEach((s) => {
-            const el = stageMarkersRef.current[s.id]?.getElement();
+            const mk = stageMarkersRef.current[s.id], el = mk?.getElement();
             if (!el) return;
-            const r = el.getBoundingClientRect();
-            const hit = taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP);
-            el.style.visibility = hit ? "hidden" : "";
-            if (!hit) taken.push(r);
+            const now = mk.getOffset().y, r0 = el.getBoundingClientRect();
+            const spot = [0, 28, -28].map(dy => ({ dy, left: r0.left, right: r0.right, top: r0.top - now + dy, bottom: r0.bottom - now + dy }))
+              .find(r => !taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP));
+            el.style.visibility = spot ? "" : "hidden";
+            if (spot) taken.push(spot);
+            const dy = spot ? spot.dy : 0;
+            if (dy !== now) mk.setOffset([0, dy]);
           });
         };
         let _declutterQueued = false;

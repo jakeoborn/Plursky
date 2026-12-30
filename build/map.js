@@ -6896,7 +6896,7 @@ function RealMap({
               source: "outside-mask",
               paint: {
                 "fill-color": "#121A1B",
-                "fill-opacity": 0.97,
+                "fill-opacity": ART_GEOREF ? 0.5 : 0.97,
                 "fill-antialias": true
               }
             });
@@ -7192,7 +7192,7 @@ function RealMap({
             });
           }
         });
-        var _top = ["outside-mask", "festival-floor", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter(id => map.getLayer(id));
+        var _top = ["outside-mask", "festival-floor", "official-map", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter(id => map.getLayer(id));
         var _order = (() => {
           try {
             return (map.getStyle().layers || []).map(l => l.id);
@@ -7392,12 +7392,22 @@ function RealMap({
           var order = stages.filter(s => s.id === sel).concat(stages.filter(s => s.id !== sel));
           var GAP = 4;
           order.forEach(s => {
-            var el = stageMarkersRef.current[s.id]?.getElement();
+            var mk = stageMarkersRef.current[s.id],
+              el = mk?.getElement();
             if (!el) return;
-            var r = el.getBoundingClientRect();
-            var hit = taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP);
-            el.style.visibility = hit ? "hidden" : "";
-            if (!hit) taken.push(r);
+            var now = mk.getOffset().y,
+              r0 = el.getBoundingClientRect();
+            var spot = [0, 28, -28].map(dy => ({
+              dy,
+              left: r0.left,
+              right: r0.right,
+              top: r0.top - now + dy,
+              bottom: r0.bottom - now + dy
+            })).find(r => !taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP));
+            el.style.visibility = spot ? "" : "hidden";
+            if (spot) taken.push(spot);
+            var dy = spot ? spot.dy : 0;
+            if (dy !== now) mk.setOffset([0, dy]);
           });
         };
         var _declutterQueued = false;

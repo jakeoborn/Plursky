@@ -65,7 +65,8 @@ const CASES = [
   { fid: "ultra-miami-2026", at: "2026-03-28T23:00:00Z", pins: true, overlay: "checked", georef: true },
   // III Points' official art is fitted to the streets (map-sources/iii-points-2026-geo-ties.json):
   // the warped plate is drawn at its measured bounds, each stage pinned on its drawing.
-  { fid: "iii-points-2026",  at: "2026-10-17T02:00:00Z", pins: true, checked: false, overlay: "fitted", w: 320 },
+  // Thirteen stages in three city blocks on the narrowest phone: four names fit.
+  { fid: "iii-points-2026",  at: "2026-10-17T02:00:00Z", pins: true, checked: false, overlay: "fitted", w: 320, names: 4 },
   // ACL: no venue box or footprint, and its configured centre is off the park.
   // ACL's official art is laid on Zilker Park as an APPROXIMATE fit (Jake,
   // 2026-11-12, map-sources/acl-2026-geo-ties.json): pinned at every tie.
@@ -132,7 +133,7 @@ try {
           if (!ll) return `${id} (drawn nowhere)`;
           const q = map.project([ll[1], ll[0]]), b = p.getBoundingClientRect();
           const dx = (b.left + b.right) / 2 - container.left - q.x, dy = q.y - ((b.top + b.bottom) / 2 - container.top);
-          return Math.abs(dx) < 3 && dy > -4 && dy < 60 ? null : `${id} (${Math.round(dx)},${Math.round(dy)} px)`;
+          return Math.abs(dx) < 3 && Math.abs(dy) < 32 ? null : `${id} (${Math.round(dx)},${Math.round(dy)} px)`;
         }).filter(Boolean),
         // The title's TEXT extent: a shrunk h1 box can hide text overflowing it.
         title: (t => { if (!t) return null; const rg = document.createRange(); rg.selectNodeContents(t); const b = rg.getBoundingClientRect(); return { l: b.left, t: b.top, r: b.right, b: b.bottom }; })(document.querySelector("[data-map-header] h1")),
@@ -144,6 +145,7 @@ try {
         overlaySrc: (s => s ? { url: s.url, coordinates: s.coordinates } : null)(map.getSource("official-map")),
         georef: window.ART_GEOREF || null,
         chips: [...document.querySelectorAll("[data-map-cat]")].map(b => b.getAttribute("data-map-cat")),
+        layers: map.getStyle().layers.map(l => l.id),
         amen: (window.AMENITIES || []).reduce((o, a) => (o[a.type] = (o[a.type] || 0) + 1, o), {}),
         dots: document.querySelectorAll("[data-realmap-amenity]").length,
       };
@@ -218,6 +220,8 @@ try {
     }
     const clash = r.title && r.postureBox && r.title.l < r.postureBox.r && r.title.r > r.postureBox.l && r.title.t < r.postureBox.b && r.title.b > r.postureBox.t;
     check(!clash, `${tag}: posture label prints over the "Map" title at ${C.w || 393} pt`);
+    // The festival's map lies over the dimming mask and the floor tint, never under them.
+    if (r.layer) for (const under of ["outside-mask", "festival-floor"]) check(!r.layers.includes(under) || r.layers.indexOf(under) < r.layers.indexOf("official-map"), `${tag}: ${under} covers the festival's map`);
     // overlay strength follows the tier
     if (C.overlay === "checked") check(r.layer && r.opacity >= 0.75, `${tag}: festival map at full strength (layer ${r.layer}, opacity ${r.opacity})`);
     if (C.overlay === "unchecked") check(r.layer && r.opacity > 0 && r.opacity <= 0.5, `${tag}: festival map faded (layer ${r.layer}, opacity ${r.opacity})`);
@@ -244,7 +248,7 @@ try {
       // Not every name fits at the zoom that frames the whole site (Outside
       // Lands: 7 names ~170 px wide across 393 pt); the collision pass hides
       // the rest, and zooming in must bring them back.
-      check(inView.length >= Math.ceil(r.stages / 2), `${tag}: only ${inView.length} of ${r.stages} stage names readable at the opening view`);
+      check(inView.length >= (C.names || Math.ceil(r.stages / 2)), `${tag}: only ${inView.length} of ${r.stages} stage names readable at the opening view`);
       check(inView.length === r.shown.length, `${tag}: ${r.shown.length - inView.length} shown stage name(s) cut off at the map's edge`);
     }
     // 5. chips
