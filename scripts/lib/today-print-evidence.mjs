@@ -69,10 +69,13 @@ export const faceEvidence = (page) => page.evaluate(() => {
     if (cs.transform === 'none') return true; const m = /^matrix\(([^)]+)\)$/.exec(cs.transform); if (!m) return false;
     const [x, b, c, y] = m[1].split(',').map(Number); return b === 0 && c === 0 && x >= 1 && Math.abs(x - y) < 0.001; };
   const ledger = window.PLURSKY_ARTIST_PHOTOS || {};
+  // A weak photo is right at 60 px or less; on a bigger face it counts as no row, so it fails.
+  const small = new Set((window.PLURSKY_SMALL_PHOTOS || '').split(' '));
+  const smallRow = (name, el) => { const k = window.PlurskyArtistKey.artistKey(name); return small.has(k) && el.getBoundingClientRect().width <= 60 ? { url: `./artist-photos/small/${k}.webp`, source: 'commons' } : null; };
   const np = document.querySelector('[data-night-print]') || document;
   const vis = el => el.getClientRects().length > 0;
   const faces = [...np.querySelectorAll('.duo-av[data-face]')].filter(vis).map(el => {
-    const img = el.querySelector('img'); const name = el.dataset.face; const row = ledger[window.PlurskyArtistKey.artistKey(name)] || null;
+    const img = el.querySelector('img'); const name = el.dataset.face; const row = ledger[window.PlurskyArtistKey.artistKey(name)] || smallRow(name, el);
     const r = el.getBoundingClientRect(); const ir = img && img.getBoundingClientRect();
     const box = q => [Math.round(q.left), Math.round(q.top), Math.round(q.width), Math.round(q.height)];
     return { name, source: el.dataset.photoSource || '', src: img ? img.getAttribute('src') : null, rect: box(r), imgRect: ir ? box(ir) : null,

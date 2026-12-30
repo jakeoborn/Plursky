@@ -19,7 +19,9 @@ const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ?
 const stopAt = Date.now() + arg('minutes', 300) * 60000;
 const ledger = JSON.parse(readFileSync(LEDGER, 'utf8'));
 const save = () => writeFileSync(LEDGER, JSON.stringify(ledger, null, 2) + '\n');
-const small = ledger.filter(r => r.source === 'commons' && r.asset.endsWith('.webp') && webpSize(readFileSync(join(ROOT, r.asset)))[0] < 790).slice(0, arg('limit', Infinity));
+// A photo cut to one part of the original stays: the whole original would undo the cut.
+const cut = r => /^Cropped from the original/.test(r.changes || '');
+const small = ledger.filter(r => r.source === 'commons' && !cut(r) && r.asset.endsWith('.webp') && webpSize(readFileSync(join(ROOT, r.asset)))[0] < 790).slice(0, arg('limit', Infinity));
 console.log(`${small.length} photos under 790 px wide`);
 let done = 0, failed = 0; const originalsTooSmall = [];
 for (let i = 0; i < small.length && Date.now() < stopAt; i += 50) {
