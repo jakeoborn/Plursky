@@ -30,25 +30,25 @@
 
   const STAGES = [
     { id: "main",          name: "ULTRA Main Stage", short: "MAIN", color: "#38bdf8",
-      x: 54, y: 60, size: 1.7, desc: "Central lawn · headliners",
+      x: 55.6, y: 60.8, size: 1.7, desc: "Central lawn · headliners",
       vibe: "The Big Screen", vibeNote: "Every closer, every pyro cue, every phone in the air. Bayfront's central lawn holds the whole festival at once.", peak: "20:00–24:00" },
     { id: "worldwide",     name: "Worldwide Stage", short: "WW", color: "#a855f7",
-      x: 39.7, y: 42.4, size: 1.2, labelAnchor: "S", desc: "West side, on Biscayne · bass, trance, hard",
+      x: 36.4, y: 44, size: 1.2, labelAnchor: "S", desc: "West side, on Biscayne · bass, trance, hard",
       vibe: "Bass Cathedral", vibeNote: "Dubstep and hard dance from noon. The crowd that never leaves the rail.", peak: "19:00–24:00" },
     { id: "megastructure", name: "Megastructure", short: "MEGA", color: "#f97316",
-      x: 35.7, y: 20.5, size: 1.3, desc: "RESISTANCE Megastructure · north end, techno + house",
+      x: 33.7, y: 21.5, size: 1.3, desc: "RESISTANCE Megastructure · north end, techno + house",
       vibe: "Techno Cathedral", vibeNote: "The Megastructure is the reason people fly in. Long sets, real selectors, no filler.", peak: "18:00–24:00" },
     { id: "cove",          name: "The Cove", short: "COVE", color: "#14b8a6",
-      x: 58, y: 38.4, size: 1, labelAnchor: "E", desc: "Bayfront · underground takeovers",
+      x: 64.7, y: 40.2, size: 1, labelAnchor: "E", desc: "Bayfront · underground takeovers",
       vibe: "Water's Edge", vibeNote: "Backs onto the bay. Smallest crowd, deepest selections, best breeze.", peak: "17:00–24:00" },
     { id: "live",          name: "Live Stage", short: "LIVE", color: "#ec4899",
-      x: 52.1, y: 38.1, size: 1.1, labelAnchor: "W", desc: "FPL Solar Amphitheater · live acts",
+      x: 52.2, y: 37.2, size: 1.1, labelAnchor: "W", desc: "FPL Solar Amphitheater · live acts",
       vibe: "Actual Instruments", vibeNote: "The amphitheater. Live sets, real drums, the one place at Ultra with fixed seating.", peak: "18:00–23:00" },
     { id: "umfradio",      name: "UMF Radio Stage", short: "RADIO", color: "#facc15",
-      x: 55.3, y: 84.5, size: 0.95, labelAnchor: "W", desc: "South end · takeover stage",
+      x: 52.6, y: 87.5, size: 0.95, labelAnchor: "W", desc: "South end · takeover stage",
       vibe: "Label Takeovers", vibeNote: "A different crew every day. Hard, fast, and tucked into the park's south end.", peak: "18:00–24:00" },
     { id: "oasis",         name: "Oasis", short: "OASIS", color: "#22c55e",
-      x: 61.3, y: 83.2, size: 0.85, labelAnchor: "E", desc: "South-east, by the bay · local + rising",
+      x: 60.8, y: 87, size: 0.85, labelAnchor: "E", desc: "South-east, by the bay · local + rising",
       vibe: "First Slot Energy", vibeNote: "Where Miami's own get their Ultra debut. Turn up early and you'll catch someone before they blow up.", peak: "16:00–22:00" },
   ];
 
@@ -315,39 +315,27 @@
       festivalBounds: { north: 25.779, south: 25.771,
                         west: -80.189, east: -80.183 },
     },
-    // Every anchor is the stage's own authored lat/lng, so the affine in
-    // map.jsx reproduces each stage's x/y exactly. Verified by scripts/verify.mjs.
-    // RE-SURVEYED 2026-09-06. The anchors that shipped before were `prov` —
-    // placed from the published site layout and co-authored with the x/y
-    // grid, so they round-tripped through the affine at 0–1 m while sitting
-    // 200–650 m from the actual park. Self-consistent and fictional.
-    //
-    // These are registered to ground truth: the official Ultra 2026 site map
-    // (Ultra_Miami_SiteMap_2026.jpg) fitted to 7 Biscayne Blvd cross-street
-    // intersections from OSM, plus the FPL Solar Amphitheater measured off the
-    // 2026-01-29 satellite capture (which agrees with the OSM way centroid to
-    // 11 m). Affine residuals 4–45 m on the street labels; precision ~±25 m.
-    // The street labels are all collinear, so the amphitheater is the only
-    // off-line tie point — do not drop `live` from the fit.
+    // Where the official 2026 site map draws each stage, through its thin-plate
+    // fit to 14 measured OSM points (map-sources/ultra-miami-2026-geo-ties.json,
+    // leave-one-out 12 m): output.stages of that file, so a pin always stands on
+    // its own drawing. verify.mjs compares the two. (The 2026-09-06 survey these
+    // replace used an affine fit and stood 6-49 m off the drawn stages.)
     //
     // Stage x/y are projected from these anchors by
-    // scripts/build-ultra-map-2026.mjs (2026-12-09), which also generates
-    // ultra-2026.svg, so the art is an exact affine image of them and the
-    // ART_WAIVERS entry that stood in for this redraw is gone.
+    // scripts/build-ultra-map-2026.mjs, which also generates ultra-2026.svg.
     gpsAnchors: [
       // Leading triple spans the largest triangle — _solveMapAffine reads only
       // the first three, and a thin triple is unstable. Do not reorder.
-      { stageId: "cove",          lat: 25.77618, lng: -80.18565, src: "osm" },
-      { stageId: "megastructure", lat: 25.77731, lng: -80.18721, src: "osm" },
-      { stageId: "oasis",         lat: 25.77336, lng: -80.18542, src: "osm" },
-      { stageId: "main",          lat: 25.77482, lng: -80.18593, src: "osm" },
-      { stageId: "worldwide",     lat: 25.77593, lng: -80.18693, src: "osm" },
-      { stageId: "umfradio",      lat: 25.77328, lng: -80.18584, src: "osm" },
-      // Unchanged — FPL Solar Amphitheater, the one anchor that was already
-      // measured. Map-art identity check, confirmed against the official map:
+      { stageId: "cove",          lat: 25.776066, lng: -80.185181, src: "osm" },
+      { stageId: "megastructure", lat: 25.777241, lng: -80.187349, src: "osm" },
+      { stageId: "oasis",         lat: 25.773119, lng: -80.185453, src: "osm" },
+      { stageId: "main",          lat: 25.774767, lng: -80.185816, src: "osm" },
+      { stageId: "worldwide",     lat: 25.77583, lng: -80.187162, src: "osm" },
+      { stageId: "umfradio",      lat: 25.773087, lng: -80.186026, src: "osm" },
+      // The FPL Solar Amphitheater. Map-art identity check on the official map:
       // the UPPER Resistance structure is THE COVE, the LOWER one (by
       // Worldwide) is the MEGASTRUCTURE. Don't swap them.
-      { stageId: "live",          lat: 25.77620, lng: -80.18606, src: "osm" },
+      { stageId: "live",          lat: 25.776255, lng: -80.186059, src: "osm" },
     ],
     weatherEndpoint: "https://api.weather.gov/points/25.78,-80.19",
     mainStageId: "main",

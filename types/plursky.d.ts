@@ -55,7 +55,11 @@ interface FestivalConfig {
   // A new field goes here first: reading one that is not listed is an error,
   // which is how a misspelled field is caught.
   crowdAnchors?: any; gates?: any; guide?: any; hours?: any; landmarks?: any; lineupAnnouncedMs?: any;
-  lineupSource?: any; mapArtIsGeoregistered?: any; mapArtYear?: any; mapGeoref?: any;
+  lineupSource?: any; mapArtIsGeoregistered?: any; mapArtYear?: any; 
+  /** The official map fitted to the ground (scripts/build-geo-plate.py); `stages` = where it draws each stage, [lat, lng]. */
+  mapGeoref?: { image: string; bounds: [number, number, number, number]; model: string; ties: string; rmsM: number; looRmsM: number;
+    approximate?: boolean; stages?: Record<string, [number, number]> };
+ 
   mapPrintsStageNames?: any; mapSource?: any; mapTheme?: any; officialEvent?: any; officialStages?: any;
   placeLabel?: any; policies?: any; posterBilling?: any; print?: any; scheduleSource?: any; setClocks?: any;
   setTimesProvisional?: any; stageScope?: any; untimedShortlist?: any; venueSource?: any;

@@ -444,7 +444,10 @@
     // homography: scripts/build-geo-plate.py over map-sources/dreamstate-socal-2026-geo-ties.json.
     // The real map lays this plate down at its bounds; still no distance claims.
     mapGeoref: { image: "geo-maps/dreamstate-socal-2026.webp", bounds: [-118.1955541, 33.7505923, -118.1880717, 33.7552658], model: "homography",
-                 ties: "map-sources/dreamstate-socal-2026-geo-ties.json", rmsM: 13.8, looRmsM: 19.8 },
+                 ties: "map-sources/dreamstate-socal-2026-geo-ties.json", rmsM: 13.8, looRmsM: 19.8,
+                 // Where the fitted art draws each stage (output.stages of the ties file).
+                 stages: { sequence: [33.755061, -118.195269], void: [33.752209, -118.19295], vision: [33.753023, -118.191755],
+                           dream: [33.75148, -118.188631], "beatbox-art-car": [33.753696, -118.19329] } },
     mapStyle: "image-overlay",
     mapTheme: "park",
     mapPrintsStageNames: true,

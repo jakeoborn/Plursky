@@ -1031,7 +1031,13 @@
     // Oblique art, so a homography. The real map lays this plate down at its
     // bounds; stages stay pending.
     mapGeoref: { image: "geo-maps/iii-points-2026.webp", bounds: [-80.2054892, 25.7966535, -80.2000044, 25.8007702], model: "homography",
-                 ties: "map-sources/iii-points-2026-geo-ties.json", rmsM: 5.2, looRmsM: 19.2 },
+                 ties: "map-sources/iii-points-2026-geo-ties.json", rmsM: 5.2, looRmsM: 19.2,
+                 // Where the fitted art draws each stage (output.stages of the ties file).
+                 stages: { "mind-melt": [25.798764, -80.201257], sec3: [25.798454, -80.203875], rc95: [25.799295, -80.204912],
+                           s3qu3nce: [25.799837, -80.202812], vertex: [25.797481, -80.20335], "players-club": [25.799213, -80.202074],
+                           "halo-88": [25.7998, -80.203994], "grand-central": [25.797873, -80.204138], "door-iv": [25.798974, -80.202825],
+                           "iii-points-radio": [25.799594, -80.203437], isotropic: [25.800285, -80.203696], unforeseen: [25.797995, -80.202061],
+                           "444": [25.798043, -80.201842] } },
     mapStyle: "image-overlay",
     mapSource: { url: "https://www.iiipoints.com/assets/campaign/festival-map-2026-1080.webp", observedAt: "2026-10-15", mapYear: 2026 },
     // The art prints every stage name as signage (verified on the pinned

@@ -543,10 +543,9 @@ function readoutHonest(avatar) {
 // geo coordinates" of the venue): the ART is placed by its own tie points,
 // street corners, buildings and shorelines that both the art and the ground
 // draw, fitted by scripts/build-geo-plate.py into a north-up plate
-// (cfg.mapGeoref). That places the art, never a stage: stages keep following
-// gpsAnchors and the gates above, so a fitted festival still pins nothing and
-// reads NO STAGE PINS until its stages are checked. Only a fit whose ties
-// agree within ARTFIT_MAX_RMS_M counts; a looser one is ignored, not faded.
+// (cfg.mapGeoref). The same fit says where the art draws each stage
+// (mapGeoref.stages), and that is where its pin goes (_fittedStageGps); a fit
+// that lists none pins nothing. Only a fit whose ties agree within ARTFIT_MAX_RMS_M counts; a looser one is ignored, not faded.
 // The one exception is a fit its ties file marks `approximate` (Jake,
 // 2026-11-12: "I think we can make it work with event map over the location
 // it's being held at"): art drawn too far out of proportion to agree within
@@ -593,7 +592,23 @@ const POSTER_OPACITY_FITTED = 0.82;
 // PENDING exactly like III Points until anchors are measured. Same predicate
 // as "checked" and as the distance readouts (geometryVerifiedFor), not a list.
 const REAL_MAP_PLACES_CHECKED = !!MAP_AFFINE && !!MAP_REGISTRATION_SOURCED;
-const REAL_MAP_STAGES = REAL_MAP_PLACES_CHECKED ? PLACED_STAGES : [];
+// Where a fitted official map draws a stage, on the ground (Jake, 2026-12-29:
+// each map has to "match the map graphic overlayed on top of actual
+// cooridinates"). build-geo-plate.py carries the drawn stage through the same
+// fit that lays the art, so the pin always stands on its own drawing. This is
+// a PIN position only: distances, walk times and photo tags still ask
+// geometryVerifiedFor() / gpsAnchors, never this.
+function _fittedStageGps(stageId) {
+  const p = ART_GEOREF && ART_GEOREF.stages && ART_GEOREF.stages[stageId];
+  return Array.isArray(p) && _validGps({ lat: p[0], lng: p[1] }) ? { lat: p[0], lng: p[1] } : null;
+}
+// One stage's place on the real map: its drawn spot on fitted art, else its
+// checked grid position.
+function _stageGps(s) {
+  return _fittedStageGps(s.id) || mapToGps(s.x, s.y);
+}
+const REAL_MAP_STAGES = REAL_MAP_PLACES_CHECKED ? PLACED_STAGES
+  : (typeof STAGES !== "undefined" ? STAGES : []).filter(s => !!_fittedStageGps(s.id));
 const REAL_MAP_AMENITIES = REAL_MAP_PLACES_CHECKED && typeof AMENITIES !== "undefined" ? AMENITIES : [];
 // Where the real map may put a TARGET: a meet pin, a crew marker, either end
 // of a route (#313 item 7). Raw GPS always places (a pin dropped on the
@@ -604,6 +619,9 @@ const REAL_MAP_AMENITIES = REAL_MAP_PLACES_CHECKED && typeof AMENITIES !== "unde
 function _realMapTarget(p) {
   if (!p) return null;
   if (_validGps(p.gps)) return { lat: p.gps.lat, lng: p.gps.lng };
+  // A named stage stands where the fitted official map draws it.
+  const drawn = p.stageId ? _fittedStageGps(p.stageId) : null;
+  if (drawn) return drawn;
   if (!REAL_MAP_PLACES_CHECKED || !Number.isFinite(p.x) || !Number.isFinite(p.y)) return null;
   const ll = mapToGps(p.x, p.y);
   return _validGps(ll) ? ll : null;
@@ -2020,8 +2038,9 @@ function MapScreen({ state, setState }) {
   React.useEffect(() => { setMeetTarget(t => _meetTargetFor(t, useRealMap)); }, [useRealMap]);
   // What the maps may draw: a text-only target has no position.
   const meetPin = meetTarget && !meetTarget.textOnly ? meetTarget : null;
-  // GO HERE routes to a stage only where the map on screen can place it.
-  const canRouteToStage = !useRealMap || REAL_MAP_PLACES_CHECKED;
+  // GO HERE routes to a stage only where the map on screen can place THAT stage
+  // (Escape's 2025 map draws five of its seven 2026 stages).
+  const canRouteToStage = (useRealMap ? REAL_MAP_STAGES : PLACED_STAGES).some(s => s.id === selectedStage);
   // The posture label says what the map on screen can claim (POSTER_TIER).
   // Unchecked art is drawn faded AND its stages are pending, so it says both.
   // Wherever a plate drawn for another edition is on screen, the label names
@@ -2030,7 +2049,7 @@ function MapScreen({ state, setState }) {
   const artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   const artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
   const mapPostureLabel = artYear + (REAL_MAP_ONLY || (useRealMap && !REAL_MAP_PLACES_CHECKED)
-    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS")
+    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP" : "OFFICIAL MAP") + (REAL_MAP_STAGES.length ? "" : " · NO STAGE PINS")
       : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS")
     : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3
         ? "OFFICIAL MAP"
@@ -4895,7 +4914,7 @@ function RealMap({
       const stagesExtrusionData = (selectedId) => {
         const feats = [];
         stages.forEach((s) => {
-          const { lat, lng } = mapToGps(s.x, s.y);
+          const { lat, lng } = _stageGps(s);
           const d   = _designFor(s.id);
           const sel = s.id === selectedId;
           const r   = d.radius * (sel ? 1.2 : 1.0);
@@ -5085,7 +5104,7 @@ function RealMap({
         _mapLog("[plursky-map] setupOverlayLayers START — stages count:", stages?.length || 0);
         if (stages && stages.length) {
           const s0 = stages[0];
-          const ll = mapToGps(s0.x, s0.y);
+          const ll = _stageGps(s0);
           _mapLog(`[plursky-map] stage[0] = id:${s0.id} svg(${s0.x},${s0.y}) → lat:${ll?.lat?.toFixed(5)} lng:${ll?.lng?.toFixed(5)}`);
         }
 
@@ -5145,7 +5164,10 @@ function RealMap({
               source: "outside-mask",
               paint: {
                 "fill-color":   "#121A1B",  // the night map's own ground
-                "fill-opacity": 0.97,
+                // The festival's own map laid on the ground marks the grounds
+                // itself, so the real place around it stays readable (Jake,
+                // 2026-12-30: "the stylized map overlayed on actual geocoordinates").
+                "fill-opacity": ART_GEOREF ? 0.5 : 0.97,
                 "fill-antialias": true,
               },
             });
@@ -5196,7 +5218,7 @@ function RealMap({
         const stageZonesData = () => ({
           type: "FeatureCollection",
           features: stages.map((s) => {
-            const { lat, lng } = mapToGps(s.x, s.y);
+            const { lat, lng } = _stageGps(s);
             return {
               type: "Feature",
               properties: { id: s.id, color: s.color },
@@ -5298,7 +5320,7 @@ function RealMap({
         // (Walkway spokes were tried but read as a busy starburst from a
         // single point; the plaza alone gives the map its center of gravity.)
         const _centroidLatLng = (() => {
-          const pts = stages.map(s => mapToGps(s.x, s.y));
+          const pts = stages.map(s => _stageGps(s));
           const lat = pts.reduce((sum, p) => sum + p.lat, 0) / pts.length;
           const lng = pts.reduce((sum, p) => sum + p.lng, 0) / pts.length;
           return { lat, lng };
@@ -5450,7 +5472,11 @@ function RealMap({
         // 125 styledata in 2 s on III Points and on ACL). The style never
         // settles, so map "load" never fires and the avatar, stage and
         // landmark markers it adds never appear, while the GPU churns.
-        const _top = ["outside-mask", "festival-floor", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
+        // official-map sits right above the mask and the floor tint. Left out of
+        // this list until 2026-12-30, the mask was lifted over it and cut the
+        // festival's own map off at the venue box (Governors Ball lost its
+        // southern third, two stages with it).
+        const _top = ["outside-mask", "festival-floor", "official-map", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
         const _order = (() => { try { return (map.getStyle().layers || []).map((l) => l.id); } catch { return []; } })();
         const _tail = _order.slice(_order.length - _top.length);
         if (_top.some((id, i) => _tail[i] !== id)) _top.forEach((id) => {
@@ -5578,7 +5604,7 @@ function RealMap({
         // the visual icon (Kinetic lotus, Quantum pyramid, etc.) and
         // the pill is just the label. Tap either to open the place card.
         stages.forEach(s => {
-          const { lat, lng } = mapToGps(s.x, s.y);
+          const { lat, lng } = _stageGps(s);
           const pill = document.createElement("div");
           pill.style.cssText =
             "background:rgba(247,237,224,0.96);color:#1a120d;" +
@@ -5623,7 +5649,7 @@ function RealMap({
         const grounds = stages.length >= 2 ? [] : _groundsLngLats(FESTIVAL_CONFIG);
         if (stages.length >= 2 || grounds.length >= 2) {
           const b = new maplibregl.LngLatBounds();
-          if (stages.length >= 2) stages.forEach((s) => { const { lat, lng } = mapToGps(s.x, s.y); b.extend([lng, lat]); });
+          if (stages.length >= 2) stages.forEach((s) => { const { lat, lng } = _stageGps(s); b.extend([lng, lat]); });
           else grounds.forEach((ll) => b.extend(ll));
           const box = containerRef.current?.getBoundingClientRect();
           // Sides leave half a pill's width (~90 px) so an edge stage's name fits.
@@ -5646,7 +5672,8 @@ function RealMap({
 
         // Pills never stack: a greedy pass in priority order (the selected
         // stage first, then festival order) hides any pill that would overlap
-        // one already shown or the style switch. The stage's 3D shape stays and
+        // one already shown or the style switch, after trying just below and just
+        // above its stage. The stage's 3D shape stays and
         // is still tappable; zooming in brings its name back.
         const _declutter = () => {
           // A Water/Medical filter is a question about amenities: the stage
@@ -5663,12 +5690,15 @@ function RealMap({
           const order = stages.filter(s => s.id === sel).concat(stages.filter(s => s.id !== sel));
           const GAP = 4;
           order.forEach((s) => {
-            const el = stageMarkersRef.current[s.id]?.getElement();
+            const mk = stageMarkersRef.current[s.id], el = mk?.getElement();
             if (!el) return;
-            const r = el.getBoundingClientRect();
-            const hit = taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP);
-            el.style.visibility = hit ? "hidden" : "";
-            if (!hit) taken.push(r);
+            const now = mk.getOffset().y, r0 = el.getBoundingClientRect();
+            const spot = [0, 28, -28].map(dy => ({ dy, left: r0.left, right: r0.right, top: r0.top - now + dy, bottom: r0.bottom - now + dy }))
+              .find(r => !taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP));
+            el.style.visibility = spot ? "" : "hidden";
+            if (spot) taken.push(spot);
+            const dy = spot ? spot.dy : 0;
+            if (dy !== now) mk.setOffset([0, dy]);
           });
         };
         let _declutterQueued = false;
@@ -5879,7 +5909,7 @@ function RealMap({
     if (!selected) return;
     const s = stages.find(st => st.id === selected);
     if (!s) return;
-    const { lat, lng } = mapToGps(s.x, s.y);
+    const { lat, lng } = _stageGps(s);
     mapRef.current.flyTo({
       center: [lng, lat],
       zoom: 16.6,
@@ -5937,7 +5967,7 @@ function RealMap({
     } else {
       meetMarkerRef.current.setLngLat([lng, lat]);
     }
-  }, [loaded, meetTarget?.x, meetTarget?.y, meetTarget?.gps?.lat, meetTarget?.gps?.lng]);
+  }, [loaded, meetTarget?.stageId, meetTarget?.x, meetTarget?.y, meetTarget?.gps?.lat, meetTarget?.gps?.lng]);
 
   // Saved-set gold ★ markers — small star DOM pin floating above each
   // stage pillar whose lineup has an upcoming saved set tonight. Same
@@ -5953,7 +5983,7 @@ function RealMap({
       const s = stages.find(st => st.id === stageId);
       if (!s) return;
       seen.add(stageId);
-      const { lat, lng } = mapToGps(s.x, s.y);
+      const { lat, lng } = _stageGps(s);
       if (!live[stageId]) {
         const el = document.createElement("div");
         el.style.cssText =
@@ -5992,7 +6022,7 @@ function RealMap({
         ? toNightMin(window.NOW.time)
         : 0;
       const features = stages.map(s => {
-        const { lat, lng } = mapToGps(s.x, s.y);
+        const { lat, lng } = _stageGps(s);
         const density = typeof _crowdDensity === "function" ? _crowdDensity(s.id, nowMin) : 0.04;
         return {
           type: "Feature",
@@ -6028,7 +6058,8 @@ function RealMap({
   // Route line: avatar → selected stage / meet target
   React.useEffect(() => {
     if (!loaded || !mapRef.current) return;
-    const target = meetTarget || (selected ? stages.find(s => s.id === selected) : null);
+    const picked = !meetTarget && selected ? stages.find(s => s.id === selected) : null;
+    const target = meetTarget || (picked ? { x: picked.x, y: picked.y, stageId: picked.id } : null);
     const src = mapRef.current.getSource("route");
     if (!src) return;
     if (!target) {

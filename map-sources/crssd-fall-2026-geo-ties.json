@@ -330,6 +330,20 @@
       "ref": "mean of OSM nodes 2802972911, 49135043"
     }
   ],
+  "stages": {
+    "oceanview": [
+      950,
+      740
+    ],
+    "palms": [
+      250,
+      810
+    ],
+    "citysteps": [
+      425,
+      815
+    ]
+  },
   "output": {
     "image": "geo-maps/crssd-fall-2026.webp",
     "size": [
@@ -387,6 +401,20 @@
       "Pacific Hwy x W Cedar St": 1.9
     },
     "checksM": {},
+    "stages": {
+      "oceanview": [
+        32.724177,
+        -117.172837
+      ],
+      "palms": [
+        32.720202,
+        -117.172557
+      ],
+      "citysteps": [
+        32.721225,
+        -117.1725
+      ]
+    },
     "inputsSha256": "5e464d9b7bea4f652997010e3f250fea5e68bd41f3abaab4ed0f892253bc42e7",
     "plateSha256": "a7a7bb3c1df70178dcf249bd560fa654352c485292090230a9ea48be4caf573d",
     "sha256": "06b2c7a79115fe62aa66d7dbe19e788720bdfacb4e94fe6262f80965f8da0818"

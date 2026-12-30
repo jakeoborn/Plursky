@@ -626,7 +626,20 @@ var OFFICIAL_MAP_SRC = ART_GEOREF ? ART_GEOREF.image : FESTIVAL_CONFIG.mapImage;
 var POSTER_OPACITY_UNCHECKED = 0.35;
 var POSTER_OPACITY_FITTED = 0.82;
 var REAL_MAP_PLACES_CHECKED = !!MAP_AFFINE && !!MAP_REGISTRATION_SOURCED;
-var REAL_MAP_STAGES = REAL_MAP_PLACES_CHECKED ? PLACED_STAGES : [];
+function _fittedStageGps(stageId) {
+  var p = ART_GEOREF && ART_GEOREF.stages && ART_GEOREF.stages[stageId];
+  return Array.isArray(p) && _validGps({
+    lat: p[0],
+    lng: p[1]
+  }) ? {
+    lat: p[0],
+    lng: p[1]
+  } : null;
+}
+function _stageGps(s) {
+  return _fittedStageGps(s.id) || mapToGps(s.x, s.y);
+}
+var REAL_MAP_STAGES = REAL_MAP_PLACES_CHECKED ? PLACED_STAGES : (typeof STAGES !== "undefined" ? STAGES : []).filter(s => !!_fittedStageGps(s.id));
 var REAL_MAP_AMENITIES = REAL_MAP_PLACES_CHECKED && typeof AMENITIES !== "undefined" ? AMENITIES : [];
 function _realMapTarget(p) {
   if (!p) return null;
@@ -634,6 +647,8 @@ function _realMapTarget(p) {
     lat: p.gps.lat,
     lng: p.gps.lng
   };
+  var drawn = p.stageId ? _fittedStageGps(p.stageId) : null;
+  if (drawn) return drawn;
   if (!REAL_MAP_PLACES_CHECKED || !Number.isFinite(p.x) || !Number.isFinite(p.y)) return null;
   var ll = mapToGps(p.x, p.y);
   return _validGps(ll) ? ll : null;
@@ -2511,10 +2526,10 @@ function MapScreen({
     setMeetTarget(t => _meetTargetFor(t, useRealMap));
   }, [useRealMap]);
   var meetPin = meetTarget && !meetTarget.textOnly ? meetTarget : null;
-  var canRouteToStage = !useRealMap || REAL_MAP_PLACES_CHECKED;
+  var canRouteToStage = (useRealMap ? REAL_MAP_STAGES : PLACED_STAGES).some(s => s.id === selectedStage);
   var artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   var artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
-  var mapPostureLabel = artYear + (REAL_MAP_ONLY || useRealMap && !REAL_MAP_PLACES_CHECKED ? useRealMap && POSTER_TIER === "fitted" ? ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS" : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS" : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3 ? "OFFICIAL MAP" : "LAYOUT ONLY");
+  var mapPostureLabel = artYear + (REAL_MAP_ONLY || useRealMap && !REAL_MAP_PLACES_CHECKED ? useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP" : "OFFICIAL MAP") + (REAL_MAP_STAGES.length ? "" : " · NO STAGE PINS") : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS" : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3 ? "OFFICIAL MAP" : "LAYOUT ONLY");
   var mapAmenities = useRealMap ? REAL_MAP_AMENITIES : typeof AMENITIES !== "undefined" ? AMENITIES : [];
   var [realMapNote, setRealMapNote] = React.useState(null);
   var _disableRealMap = why => {
@@ -6677,7 +6692,7 @@ function RealMap({
           var {
             lat,
             lng
-          } = mapToGps(s.x, s.y);
+          } = _stageGps(s);
           var d = _designFor(s.id);
           var sel = s.id === selectedId;
           var r = d.radius * (sel ? 1.2 : 1.0);
@@ -6846,7 +6861,7 @@ function RealMap({
         _mapLog("[plursky-map] setupOverlayLayers START — stages count:", stages?.length || 0);
         if (stages && stages.length) {
           var s0 = stages[0];
-          var ll = mapToGps(s0.x, s0.y);
+          var ll = _stageGps(s0);
           _mapLog(`[plursky-map] stage[0] = id:${s0.id} svg(${s0.x},${s0.y}) → lat:${ll?.lat?.toFixed(5)} lng:${ll?.lng?.toFixed(5)}`);
         }
         applyPlurskyPalette();
@@ -6881,7 +6896,7 @@ function RealMap({
               source: "outside-mask",
               paint: {
                 "fill-color": "#121A1B",
-                "fill-opacity": 0.97,
+                "fill-opacity": ART_GEOREF ? 0.5 : 0.97,
                 "fill-antialias": true
               }
             });
@@ -6964,7 +6979,7 @@ function RealMap({
             var {
               lat,
               lng
-            } = mapToGps(s.x, s.y);
+            } = _stageGps(s);
             return {
               type: "Feature",
               properties: {
@@ -7049,7 +7064,7 @@ function RealMap({
           }
         });
         var _centroidLatLng = (() => {
-          var pts = stages.map(s => mapToGps(s.x, s.y));
+          var pts = stages.map(s => _stageGps(s));
           var lat = pts.reduce((sum, p) => sum + p.lat, 0) / pts.length;
           var lng = pts.reduce((sum, p) => sum + p.lng, 0) / pts.length;
           return {
@@ -7177,7 +7192,7 @@ function RealMap({
             });
           }
         });
-        var _top = ["outside-mask", "festival-floor", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter(id => map.getLayer(id));
+        var _top = ["outside-mask", "festival-floor", "official-map", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter(id => map.getLayer(id));
         var _order = (() => {
           try {
             return (map.getStyle().layers || []).map(l => l.id);
@@ -7286,7 +7301,7 @@ function RealMap({
           var {
             lat,
             lng
-          } = mapToGps(s.x, s.y);
+          } = _stageGps(s);
           var pill = document.createElement("div");
           pill.style.cssText = "background:rgba(247,237,224,0.96);color:#1a120d;" + `border:2px solid ${s.color};` + "padding:4px 11px;border-radius:999px;" + "font-family:'Geist Mono',monospace;font-size:10.5px;" + "letter-spacing:1.1px;font-weight:800;white-space:nowrap;" + "box-shadow:0 4px 12px rgba(0,0,0,0.45);" + "pointer-events:auto;cursor:pointer;" + "transform:translate(0,-44px);";
           pill.textContent = s.name.toUpperCase();
@@ -7325,7 +7340,7 @@ function RealMap({
             var {
               lat,
               lng
-            } = mapToGps(s.x, s.y);
+            } = _stageGps(s);
             b.extend([lng, lat]);
           });else grounds.forEach(ll => b.extend(ll));
           var box = containerRef.current?.getBoundingClientRect();
@@ -7377,12 +7392,22 @@ function RealMap({
           var order = stages.filter(s => s.id === sel).concat(stages.filter(s => s.id !== sel));
           var GAP = 4;
           order.forEach(s => {
-            var el = stageMarkersRef.current[s.id]?.getElement();
+            var mk = stageMarkersRef.current[s.id],
+              el = mk?.getElement();
             if (!el) return;
-            var r = el.getBoundingClientRect();
-            var hit = taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP);
-            el.style.visibility = hit ? "hidden" : "";
-            if (!hit) taken.push(r);
+            var now = mk.getOffset().y,
+              r0 = el.getBoundingClientRect();
+            var spot = [0, 28, -28].map(dy => ({
+              dy,
+              left: r0.left,
+              right: r0.right,
+              top: r0.top - now + dy,
+              bottom: r0.bottom - now + dy
+            })).find(r => !taken.some(t => r.left < t.right + GAP && r.right > t.left - GAP && r.top < t.bottom + GAP && r.bottom > t.top - GAP));
+            el.style.visibility = spot ? "" : "hidden";
+            if (spot) taken.push(spot);
+            var dy = spot ? spot.dy : 0;
+            if (dy !== now) mk.setOffset([0, dy]);
           });
         };
         var _declutterQueued = false;
@@ -7576,7 +7601,7 @@ function RealMap({
     var {
       lat,
       lng
-    } = mapToGps(s.x, s.y);
+    } = _stageGps(s);
     mapRef.current.flyTo({
       center: [lng, lat],
       zoom: 16.6,
@@ -7635,7 +7660,7 @@ function RealMap({
     } else {
       meetMarkerRef.current.setLngLat([lng, lat]);
     }
-  }, [loaded, meetTarget?.x, meetTarget?.y, meetTarget?.gps?.lat, meetTarget?.gps?.lng]);
+  }, [loaded, meetTarget?.stageId, meetTarget?.x, meetTarget?.y, meetTarget?.gps?.lat, meetTarget?.gps?.lng]);
   var starTick = useTick(60000);
   React.useEffect(() => {
     if (!loaded || !mapRef.current || !window.maplibregl) return;
@@ -7649,7 +7674,7 @@ function RealMap({
       var {
         lat,
         lng
-      } = mapToGps(s.x, s.y);
+      } = _stageGps(s);
       if (!live[stageId]) {
         var el = document.createElement("div");
         el.style.cssText = "width:20px;height:20px;border-radius:999px;background:rgba(13,8,4,0.92);" + "border:1.5px solid #fbbf24;display:flex;align-items:center;justify-content:center;" + "color:#fbbf24;font-family:'Geist Mono',monospace;font-size:13px;font-weight:900;" + "box-shadow:0 0 12px rgba(251,191,36,0.5),0 2px 6px rgba(0,0,0,0.5);" + "transform:translate(14px,-14px);pointer-events:none;";
@@ -7686,7 +7711,7 @@ function RealMap({
         var {
           lat,
           lng
-        } = mapToGps(s.x, s.y);
+        } = _stageGps(s);
         var density = typeof _crowdDensity === "function" ? _crowdDensity(s.id, nowMin) : 0.04;
         return {
           type: "Feature",
@@ -7726,7 +7751,12 @@ function RealMap({
   }, [styleKey]);
   React.useEffect(() => {
     if (!loaded || !mapRef.current) return;
-    var target = meetTarget || (selected ? stages.find(s => s.id === selected) : null);
+    var picked = !meetTarget && selected ? stages.find(s => s.id === selected) : null;
+    var target = meetTarget || (picked ? {
+      x: picked.x,
+      y: picked.y,
+      stageId: picked.id
+    } : null);
     var src = mapRef.current.getSource("route");
     if (!src) return;
     if (!target) {
