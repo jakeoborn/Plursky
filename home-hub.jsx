@@ -457,8 +457,8 @@ function FestivalTitle({ tab, setState }) {
         <b>{name}</b>
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
       </button>
-      {/* In the body: the header folds away and paints its own colors. */}
-      {open && ReactDOM.createPortal(<YourFestivalsSheet tab={tab} setState={setState} onClose={() => setOpen(false)} />, document.body)}
+      {/* Out of the header, which folds away and paints its own colors. */}
+      {open && ReactDOM.createPortal(<YourFestivalsSheet tab={tab} setState={setState} onClose={() => setOpen(false)} />, sheetHost())}
     </>
   );
 }

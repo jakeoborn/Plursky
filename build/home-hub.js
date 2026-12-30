@@ -794,7 +794,7 @@ function FestivalTitle({
     tab: tab,
     setState: setState,
     onClose: () => setOpen(false)
-  }), document.body));
+  }), sheetHost()));
 }
 function YourFestivalsSheet({
   tab,
