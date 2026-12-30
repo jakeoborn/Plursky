@@ -2038,8 +2038,9 @@ function MapScreen({ state, setState }) {
   React.useEffect(() => { setMeetTarget(t => _meetTargetFor(t, useRealMap)); }, [useRealMap]);
   // What the maps may draw: a text-only target has no position.
   const meetPin = meetTarget && !meetTarget.textOnly ? meetTarget : null;
-  // GO HERE routes to a stage only where the map on screen can place it.
-  const canRouteToStage = !useRealMap || REAL_MAP_STAGES.length > 0;
+  // GO HERE routes to a stage only where the map on screen can place THAT stage
+  // (Escape's 2025 map draws five of its seven 2026 stages).
+  const canRouteToStage = (useRealMap ? REAL_MAP_STAGES : PLACED_STAGES).some(s => s.id === selectedStage);
   // The posture label says what the map on screen can claim (POSTER_TIER).
   // Unchecked art is drawn faded AND its stages are pending, so it says both.
   // Wherever a plate drawn for another edition is on screen, the label names

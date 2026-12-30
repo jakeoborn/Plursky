@@ -205,6 +205,7 @@ const SRC = [
   ["both maps get only a placeable meet pin", s => (s.match(/meetTarget:\s*meetPin/g) || []).length === 2],
   ["every meet target is built through _meetTargetFor (only the drawn map's own click sets one raw)", s => (s.match(/setMeetTarget\(\{/g) || []).length === 1 && !/setMeetTarget\(target\)/.test(s) && /setMeet = t => setMeetTarget\(_meetTargetFor\(t, useRealMap\)\)/.test(s)],
   ["GO HERE only where the map can place the stage", /onGoHere:\s*canRouteToStage \? goToStage : null/],
+  ["GO HERE asks about the selected stage, not the festival", /canRouteToStage = \(useRealMap \? REAL_MAP_STAGES : PLACED_STAGES\)\.some\(s => s\.id === selectedStage\)/],
   ["a text-only target is never rallied", /meetPin && isSharing/],
   ["a failed map overlay is dropped, not an error card", /e\.sourceId === "official-map"\)[\s\S]{0,240}removeSource\("official-map"\)[\s\S]{0,40}return;/],
 ];
@@ -330,6 +331,7 @@ const MUT = [
   ["demo dot always shown", "el.style.display = shown ? \"\" : \"none\";", "el.style.display = \"\";", "targets"],
   ["maps draw a text-only target", "meetTarget: meetPin", "meetTarget: meetTarget", "src"],
   ["GO HERE on every map", "canRouteToStage ? goToStage : null", "goToStage", "src"],
+  ["GO HERE to a stage the map does not draw", ".some(s => s.id === selectedStage)", ".length > 0", "src"],
   ["stage meet built raw", "setMeet({", "setMeetTarget({", "src"],
   ["overlay failure becomes the error card", "e.sourceId === \"official-map\"", "e.sourceId === \"never\"", "src"],
 ];

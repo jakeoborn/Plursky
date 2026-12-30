@@ -2526,7 +2526,7 @@ function MapScreen({
     setMeetTarget(t => _meetTargetFor(t, useRealMap));
   }, [useRealMap]);
   var meetPin = meetTarget && !meetTarget.textOnly ? meetTarget : null;
-  var canRouteToStage = !useRealMap || REAL_MAP_STAGES.length > 0;
+  var canRouteToStage = (useRealMap ? REAL_MAP_STAGES : PLACED_STAGES).some(s => s.id === selectedStage);
   var artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   var artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
   var mapPostureLabel = artYear + (REAL_MAP_ONLY || useRealMap && !REAL_MAP_PLACES_CHECKED ? useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP" : "OFFICIAL MAP") + (REAL_MAP_STAGES.length ? "" : " · NO STAGE PINS") : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS" : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3 ? "OFFICIAL MAP" : "LAYOUT ONLY");
