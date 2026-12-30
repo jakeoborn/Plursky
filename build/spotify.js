@@ -12169,9 +12169,6 @@ function MeScreen({
   var savedCount = savedInLineup(state.saved).length;
   var badgesEarnedCount = React.useMemo(() => _computeBadges(state.saved).filter(b => b.earned).length, [state.saved]);
   var _cfg = window.FESTIVAL_CONFIG || {};
-  var passLive = !!NOW.night && !_mePostFest;
-  var _fname = (_cfg.shortName || _cfg.brand || "").toUpperCase();
-  var tagline = passLive ? `DAY ${NOW.night} OF ${_fname}` : `${_fname}${_cfg.dates ? ` · ${_cfg.dates.toUpperCase()}` : ""}`;
   return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement("div", {
@@ -12190,21 +12187,14 @@ function MeScreen({
   }, React.createElement("section", {
     "data-animate": true,
     "data-me-pass": true,
-    "aria-label": "Your festival pass",
+    "aria-label": "You",
     style: {
-      margin: "4px 0 16px"
+      margin: "4px 0 14px"
     }
   }, React.createElement("div", {
     className: "me-pass pk",
-    "data-sky": festivalPrint(_cfg.id).sky
-  }, React.createElement("span", {
-    className: "me-pass-stamp"
-  }, passLive && React.createElement("i", {
-    "aria-hidden": "true"
-  }), React.createElement("span", null, tagline)), React.createElement(PrintScene, {
-    id: _cfg.id,
-    eager: true
-  }), React.createElement("div", {
+    "data-sky": "night"
+  }, React.createElement("div", {
     className: "me-pass-who"
   }, React.createElement("div", {
     onClick: profile ? undefined : promptName,
@@ -12226,7 +12216,7 @@ function MeScreen({
     "data-me-add-name": true,
     className: "me-pass-add",
     onClick: promptName
-  }, "Add your name"), React.createElement("span", {
+  }, "Add your name"), React.createElement(MePassportCount, null), React.createElement("span", {
     className: "me-pass-code"
   }, React.createElement("span", {
     "aria-hidden": "true",
@@ -12238,7 +12228,9 @@ function MeScreen({
       display: "inline-block",
       flexShrink: 0
     }
-  }), React.createElement("span", null, "Your crew color", setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : "")))))), plusActive ? React.createElement(PlusActiveRow, null) : React.createElement("button", {
+  }), React.createElement("span", null, "Your crew color", setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : "")))))), React.createElement(MePassport, {
+    setState: setState
+  }), plusActive ? React.createElement(PlusActiveRow, null) : React.createElement("button", {
     onClick: () => setPlusOpen(true),
     "aria-label": "Plursky Plus — see what's included and subscribe",
     style: {
@@ -12507,7 +12499,7 @@ function MeScreen({
     }
   }, React.createElement("h2", {
     className: "duo-sect"
-  }, "Festival"), React.createElement("svg", {
+  }, _homeName(_cfg.shortName || _cfg.name) || "Festival"), React.createElement("svg", {
     "aria-hidden": "true",
     width: "13",
     height: "13",
@@ -12536,19 +12528,7 @@ function MeScreen({
     }
   }, React.createElement("div", {
     className: "me-group"
-  }, typeof FestivalSaveRow === "function" && React.createElement(FestivalSaveRow, {
-    festivalId: FESTIVAL_CONFIG?.id,
-    name: FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name
-  }), React.createElement(MeRow, {
-    onClick: () => setState(s => ({
-      ...s,
-      tab: "landing",
-      artist: null
-    })),
-    icon: "grid",
-    title: "All festivals",
-    sub: "Your plan is kept"
-  }), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null)), React.createElement(HistoryRecordsSection, {
+  }, typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null)), React.createElement(HistoryRecordsSection, {
     state: state,
     setState: setState
   }), React.createElement("div", {

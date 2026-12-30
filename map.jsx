@@ -2478,7 +2478,10 @@ function MapScreen({ state, setState }) {
             of printing over "Map" (#313 review, 320–393 pt), and a label
             longer than the header ("2025 MAP · NOT TO SCALE · STAGES
             PENDING" at 280) wraps inside it instead of running off screen. */}
-        <h1 className="duo-title" style={{ margin: 0, flex: "1 0 auto" }}>Map</h1>
+        <div style={{ flex: "1 1 150px", minWidth: 0 }}>
+          <FestivalTitle tab="map" setState={setState} />
+          <h1 className="duo-title" style={{ margin: 0 }}>Map</h1>
+        </div>
         <span data-map-posture className="duo-code" style={{ whiteSpace: "normal", maxWidth: "100%", boxSizing: "border-box" }}>{mapPostureLabel}</span>
         {(() => {
           const has = t => mapAmenities.some(a => a.type === t);

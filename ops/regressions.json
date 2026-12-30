@@ -314,6 +314,7 @@
   {"id": "app-photo-namesake", "commit": "this change", "what": "the app's artist page looked its Spotify photo up by name, so a namesake could hide the act's photo or show in its place", "guards": ["test:test-spotify-image-compliance"]},
   {"id": "front-page-no-tabs", "commit": "this change", "what": "the front page had no bottom tabs and was more than 13 phone screens long", "guards": ["test:test-landing-routing"]},
   {"id": "scan-found-nothing-silent", "commit": "this change", "what": "a first-run photo scan that found no festivals moved on without saying so", "guards": ["test:test-onboarding-scan"]},
-  {"id": "festival-without-its-picture", "commit": "this change", "what": "Decadence Colorado, one day before it opened, showed a generic crowd drawing with no photo and nothing of Denver in it", "guards": ["test:test-block-prints"]}
+  {"id": "festival-without-its-picture", "commit": "this change", "what": "Decadence Colorado, one day before it opened, showed a generic crowd drawing with no photo and nothing of Denver in it", "guards": ["test:test-block-prints"]},
+  {"id": "screens-unnamed-festival", "commit": "this change", "what": "Lineup and Map never said which festival they showed, and Lineup's first set sat at the foot of the phone", "guards": ["test:test-festival-title"]}
  ]
 }

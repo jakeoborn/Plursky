@@ -2625,7 +2625,7 @@ function PrintScene({ id, eager = false, photo = false, art = false }) {
     </figure>
   );
 }
-// One row shape for Me's list (Save, All festivals, Artists, Music): a
+// One row shape for Me's list (Artists, Music): a
 // round icon well, the title over its line, a chevron. The rows had grown
 // three looks, two of them a bare text glyph (☆, ⌂) beside drawn icons.
 const ME_ROW_ICONS = {
