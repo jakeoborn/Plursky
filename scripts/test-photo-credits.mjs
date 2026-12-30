@@ -19,6 +19,7 @@ const extra = u => file(u) ? [file(u).replace(/^File:/, '').replace(/\.[a-z0-9]{
 const want = [];
 for (const [k, p] of Object.entries(PHOTOS)) want.push([`a-${k}`, p.source === 'official'
   ? [p.publisher, p.sourceUrl, ...(p.photographer ? [p.author] : [])] : [p.author, p.sourceUrl, p.licenseUrl, ...extra(p.sourceUrl)]]);
+for (const r of JSON.parse(read('data/artist-photos/small.json'))) want.push([`a-${r.asset.split('/').pop().replace('.webp', '')}`, [r.author, r.sourceUrl, r.licenseUrl, 'small square', ...extra(r.sourceUrl)]]);
 for (const [k, ps] of Object.entries(GALLERY)) for (const p of ps) want.push([`g-${k}`, [p.author, p.sourcePage, p.licenseUrl, p.changes, ...extra(p.sourcePage)]]);
 for (const [k, r] of Object.entries(ART)) if (r.licenseId) want.push([`f-${k}`, [r.author, r.sourcePage, r.licenseUrl, r.changes, ...extra(r.sourcePage)]]);
 

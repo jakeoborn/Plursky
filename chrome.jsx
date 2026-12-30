@@ -440,6 +440,23 @@ function getPermanentArtistImage(name) {
   return rec;
 }
 
+// The picture for a small round face in a list: the reviewed photo or, for an act
+// whose only free photo is too weak to show big, its 160 px square. Nothing larger
+// than a list circle may use the second one (the owner's rule, Dec 2026).
+const SMALL_FACE_MAX = 60;
+let _smallFaces = /** @type {Set<string>|null} */ (null);
+function getListArtistImage(name, size = 0) {
+  const good = getPermanentArtistImage(name);
+  if (good || size > SMALL_FACE_MAX) return good;
+  _smallFaces = _smallFaces || new Set((window.PLURSKY_SMALL_PHOTOS || "").split(" ").filter(Boolean));
+  const K = window.PlurskyArtistKey;
+  const plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  const key = [name, plain].map(n => K.artistKey(n || "")).find(k => _smallFaces?.has(k));
+  if (!key) return null;
+  const web = typeof location === "undefined" || /^https?:$/.test(location.protocol);
+  return { source: "commons", small: true, url: `${web ? "./" : "https://plursky.com/"}artist-photos/small/${key}.webp` };
+}
+
 // Where to aim a photo. `face` on a ledger row is the measured box of the face
 // (or the group of faces) as fractions of the image, plus the image's own
 // aspect: [x, y, w, h, aspect] (scripts/focus-artist-photos.mjs). Without it a
@@ -876,12 +893,13 @@ function useArtistPhotoMachine(name, { key = name, lookup = null, canFetch = () 
 // Artist swatch: our own reviewed photo, or initials. Never a Spotify photo
 // (artist page only).
 function ArtistSwatch({ artist, size = 44 }) {
-  const rec = getPermanentArtistImage(artist.name);
-  const photo = rec && rec.url;
+  const rec = getListArtistImage(artist.name, size);
+  const [failed, setFailed] = React.useState(/** @type {string|null} */ (null));
+  const photo = rec && rec.url !== failed ? rec.url : null;
   // Letters and digits only: "Wooli (Sunset Set)" is "WS", not "W(".
   const initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return (
-    <div data-photo-source={rec ? rec.source : "initials"} style={{
+    <div data-photo-source={photo ? rec?.source : "initials"} style={{
       width: size, height: size, borderRadius: size,
       // Field Mode: a real photo, or a plain surface with initials. Never the
       // generated gradient in artist.img.
@@ -894,7 +912,7 @@ function ArtistSwatch({ artist, size = 44 }) {
       overflow: "hidden", position: "relative",
     }}>
       {photo
-        ? <img src={photo} alt={artist.name} style={{
+        ? <img src={photo} alt={artist.name} onError={() => setFailed(photo)} style={{
             position: "absolute", inset: 0, width: "100%", height: "100%",
             objectFit: "cover", objectPosition: "center 15%", ...artistFaceStyle(rec),
           }}/>
@@ -1068,7 +1086,7 @@ function _duoFaceAccent() {
 // `tone` tints the initials with another colour than the festival's own (the
 // Lineup passes the stage's hue, so an act with no photo still says where).
 function DuoFace({ name, size, ring = "", style, className = "", tone = /** @type {string|null} */ (null) }) {
-  const rec = getPermanentArtistImage(name);
+  const rec = getListArtistImage(name, size);
   const resolved = rec && rec.url;
   // A URL is not bytes: offline, a ledger portrait the SW never cached fails
   // to load. Remember the src that
