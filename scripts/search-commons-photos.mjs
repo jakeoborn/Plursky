@@ -20,7 +20,7 @@
 //   --minutes N   stop collecting after N minutes and save (240)
 // Wikimedia allows about ten requests a minute, so this runs in GitHub Actions
 // (.github/workflows/commons-photos.yml, args starting `search`).
-import { readFileSync, writeFileSync, mkdirSync, unlinkSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, unlinkSync, rmSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -166,8 +166,10 @@ async function collect(rows, out, minutes, each = async () => {}) {
 // The Wikimedia size whose cropped part still fills an artist page.
 const cropWidth = ([, , w], full) => { const need = [1280, 1920, 3840].find(s => s * w >= WIDTH) || 3840; return Math.min(need, full); };
 async function fetchThumb(title, page, to, crop) {
-  const res = await wmFetch(page.imageinfo[0].thumburl || page.imageinfo[0].url);
-  const tmp = to + '.src', ii = page.imageinfo[0];
+  // A picture smaller than the size asked for comes whole: Commons may answer
+  // with another width than the one it names.
+  const ii = page.imageinfo[0].thumbwidth >= page.imageinfo[0].width ? { ...page.imageinfo[0], thumburl: '', thumbwidth: 0, thumbheight: 0 } : page.imageinfo[0];
+  const res = await wmFetch(ii.thumburl || ii.url), tmp = to + '.src';
   writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
   toWebp(tmp, to, ii.thumbwidth || ii.width, ii.thumbheight || ii.height, crop);
 }
@@ -206,7 +208,7 @@ async function add(picks) {
     try {
       const big = p.crop ? Object.values((await fileInfo([p.title], cropWidth(p.crop, full.width))).query.pages)[0] : page;
       await fetchThumb(p.title, big, join(ROOT, asset), p.crop);
-    } catch (e) { console.log('failed', p.title, e.message); continue; }
+    } catch (e) { rmSync(join(ROOT, asset), { force: true }); console.log('failed', p.title, e.message); continue; }
     const row = { artist: p.name, author, source: 'commons', ...lic,
       sourceUrl: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(p.title.replace(/^File:/, '').replace(/ /g, '_')).replace(/%2C/g, ',').replace(/%28/g, '(').replace(/%29/g, ')'),
       reviewedBy: "Commons pipeline: chosen by eye from the act's Commons files", reviewedAt: new Date().toISOString(), allowExport: false, asset,
