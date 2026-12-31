@@ -2,7 +2,7 @@
 // CRSSD FEST SPRING 2027 — Waterfront Park · San Diego, CA
 // Sat Mar 13 – Sun Mar 14, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// GATED (available: false). The spring edition, new on Plursky (CRSSD Fest
+// OPEN in the app since 2026-12-31 on Jake's word (main chat, Dec 30 11:05 PM CT). Was gated: The spring edition, new on Plursky (CRSSD Fest
 // Fall is crssd-fall-*). The billings are official; days, stages, set times
 // and hours are NOT published and none are invented below. Switching it on
 // in the app is a flip: its own PR, on Jake's word (AGENTS.md "Festival flips").
@@ -122,6 +122,6 @@
   window.PLURSKY_FESTIVALS["crssd-spring-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
     // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#60a5fa", emoji: "🌼", region: "North America" },
+    registry: { available: true, scheduleTBA: true, accent: "#60a5fa", emoji: "🌼", region: "North America" },
   };
 })();

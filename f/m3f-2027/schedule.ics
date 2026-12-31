@@ -1,0 +1,360 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Plursky//Festival set times//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:M3F 2027 set times · Plursky
+X-WR-TIMEZONE:America/Phoenix
+X-WR-CALDESC:Every timed set at M3F 2027. Updates itself when the schedule 
+ changes. https://plursky.com/f/m3f-2027/
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-jules-duke@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270305T201500Z
+DTEND:20270305T210000Z
+SUMMARY:Jules Duke · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-jules-duke
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-jules-duke
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-livviep@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270305T210000Z
+DTEND:20270305T220000Z
+SUMMARY:LIVVIEP · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-l
+ ivviep
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-livviep
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-gelli-haha@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270305T214500Z
+DTEND:20270305T223000Z
+SUMMARY:Gelli Haha · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-gelli-haha
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-gelli-haha
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-mu@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270305T220000Z
+DTEND:20270305T230000Z
+SUMMARY:Mu · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-m
+ u
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-mu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-young-and-sick@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270305T230000Z
+DTEND:20270306T000000Z
+SUMMARY:YOUNG & SICK · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-y
+ oung-and-sick
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-young-and-sick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-temper-city@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270305T233000Z
+DTEND:20270306T001500Z
+SUMMARY:Temper City · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-temper-city
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-temper-city
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-brunello@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T000000Z
+DTEND:20270306T011500Z
+SUMMARY:Brunello · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-br
+ unello
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-brunello
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-stryv@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T000000Z
+DTEND:20270306T010000Z
+SUMMARY:Stryv · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-s
+ tryv
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-stryv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-dj-heartstring@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T010000Z
+DTEND:20270306T020000Z
+SUMMARY:DJ Heartstring · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-d
+ j-heartstring
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-dj-heartstring
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-thundercat@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T010000Z
+DTEND:20270306T021500Z
+SUMMARY:Thundercat · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-thundercat
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-thundercat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-sammy-virji@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T020000Z
+DTEND:20270306T031500Z
+SUMMARY:Sammy Virji · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-sa
+ mmy-virji
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-sammy-virji
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-flying-lotus@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T030000Z
+DTEND:20270306T040000Z
+SUMMARY:FLYING LOTUS · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-f
+ lying-lotus
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-flying-lotus
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-joji@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T030000Z
+DTEND:20270306T041500Z
+SUMMARY:Joji · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-joji
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-joji
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-fisher@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T043000Z
+DTEND:20270306T060000Z
+SUMMARY:Fisher · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-fi
+ sher
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-fisher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-omlet@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T194500Z
+DTEND:20270306T201500Z
+SUMMARY:Omlet · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-om
+ let
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-omlet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-suntwist@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T201500Z
+DTEND:20270306T210000Z
+SUMMARY:SunTwist · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-suntwist
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-suntwist
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-barrett@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T210000Z
+DTEND:20270306T220000Z
+SUMMARY:Barrett · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-b
+ arrett
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-barrett
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-brainwreck@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T220000Z
+DTEND:20270306T230000Z
+SUMMARY:Brainwreck · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-b
+ rainwreck
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-brainwreck
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-oxis@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T223000Z
+DTEND:20270306T233000Z
+SUMMARY:Oxis · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-ox
+ is
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-oxis
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-dean-turnley@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T230000Z
+DTEND:20270307T000000Z
+SUMMARY:Dean Turnley · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-d
+ ean-turnley
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-dean-turnley
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-between-friends@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270306T233000Z
+DTEND:20270307T001500Z
+SUMMARY:Between Friends · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-between-friends
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-between-friends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-fifi@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T000000Z
+DTEND:20270307T010000Z
+SUMMARY:FIFI · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-f
+ ifi
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-fifi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-sidepiece@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T001500Z
+DTEND:20270307T011500Z
+SUMMARY:SIDEPIECE · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-si
+ depiece
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-sidepiece
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-balu-brigada@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T010000Z
+DTEND:20270307T021500Z
+SUMMARY:Balu Brigada · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-balu-brigada
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-balu-brigada
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-tiga-b2b-ayybo@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T010000Z
+DTEND:20270307T023000Z
+SUMMARY:TIGA B2B AYYBO · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-t
+ iga-b2b-ayybo
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-tiga-b2b-ayybo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-blond-ish@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T020000Z
+DTEND:20270307T031500Z
+SUMMARY:BLOND:ISH · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-bl
+ ond-ish
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-blond-ish
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-ian-asher@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T030000Z
+DTEND:20270307T040000Z
+SUMMARY:Ian Asher · Cosmic
+LOCATION:Cosmic\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Cosmic\nhttps://plursky.com/f/m3f-2027/#set-m3f27-i
+ an-asher
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-ian-asher
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-lola-young@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T030000Z
+DTEND:20270307T041500Z
+SUMMARY:Lola Young · Day Dream
+LOCATION:Day Dream\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Day Dream\nhttps://plursky.com/f/m3f-2027/#set-m3f2
+ 7-lola-young
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-lola-young
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:m3f-2027-set-m3f27-disco-lines@plursky.com
+DTSTAMP:20261231T000000Z
+DTSTART:20270307T043000Z
+DTEND:20270307T060000Z
+SUMMARY:Disco Lines · Vista
+LOCATION:Vista\, Steele Indian School Park\, Phoenix\, AZ
+DESCRIPTION:M3F 2027 · Vista\nhttps://plursky.com/f/m3f-2027/#set-m3f27-di
+ sco-lines
+URL:https://plursky.com/f/m3f-2027/#set-m3f27-disco-lines
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
