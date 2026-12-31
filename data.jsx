@@ -5527,6 +5527,7 @@ const _WAVE1_IDS = [
   "lollapalooza-argentina-2027",
   "movement-2027",
   "veld-2027",
+  "m3f-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {

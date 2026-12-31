@@ -125428,6 +125428,778 @@
   "mainStage": null
  },
  {
+  "id": "m3f-2027:m3f27-fisher",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Vista",
+  "start": "21:30",
+  "end": "23:00",
+  "printed": "Fisher",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "fisher",
+    "role": "performer"
+   }
+  ],
+  "act": "fisher",
+  "closing": true,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-joji",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Day Dream",
+  "start": "20:00",
+  "end": "21:15",
+  "printed": "Joji",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "joji",
+    "role": "performer"
+   }
+  ],
+  "act": "joji",
+  "closing": true,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-sammy-virji",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Vista",
+  "start": "19:00",
+  "end": "20:15",
+  "printed": "Sammy Virji",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sammy-virji",
+    "role": "performer"
+   }
+  ],
+  "act": "sammy-virji",
+  "closing": false,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-thundercat",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Day Dream",
+  "start": "18:00",
+  "end": "19:15",
+  "printed": "Thundercat",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "thundercat",
+    "role": "performer"
+   }
+  ],
+  "act": "thundercat",
+  "closing": false,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-flying-lotus",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Cosmic",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "FLYING LOTUS",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "flying-lotus",
+    "role": "performer"
+   }
+  ],
+  "act": "flying-lotus",
+  "closing": true,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-stryv",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Cosmic",
+  "start": "17:00",
+  "end": "18:00",
+  "printed": "Stryv",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "stryv",
+    "role": "performer"
+   }
+  ],
+  "act": "stryv",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-gelli-haha",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Day Dream",
+  "start": "14:45",
+  "end": "15:30",
+  "printed": "Gelli Haha",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "gelli-haha",
+    "role": "performer"
+   }
+  ],
+  "act": "gelli-haha",
+  "closing": false,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-dj-heartstring",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Cosmic",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "DJ Heartstring",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dj-heartstring",
+    "role": "performer"
+   }
+  ],
+  "act": "dj-heartstring",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-brunello",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Vista",
+  "start": "17:00",
+  "end": "18:15",
+  "printed": "Brunello",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "brunello",
+    "role": "performer"
+   }
+  ],
+  "act": "brunello",
+  "closing": false,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-mu",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Cosmic",
+  "start": "15:00",
+  "end": "16:00",
+  "printed": "Mu",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mu",
+    "role": "performer"
+   }
+  ],
+  "act": "mu",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-young-and-sick",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Cosmic",
+  "start": "16:00",
+  "end": "17:00",
+  "printed": "YOUNG & SICK",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "young-and-sick",
+    "role": "performer"
+   }
+  ],
+  "act": "young-and-sick",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-temper-city",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Day Dream",
+  "start": "16:30",
+  "end": "17:15",
+  "printed": "Temper City",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "temper-city",
+    "role": "performer"
+   }
+  ],
+  "act": "temper-city",
+  "closing": false,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-jules-duke",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Day Dream",
+  "start": "13:15",
+  "end": "14:00",
+  "printed": "Jules Duke",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jules-duke",
+    "role": "performer"
+   }
+  ],
+  "act": "jules-duke",
+  "closing": false,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-dasi-dasi",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "DASI DASI",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dasi-dasi",
+    "role": "performer"
+   }
+  ],
+  "act": "dasi-dasi",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-livviep",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-05",
+  "day": 1,
+  "stage": "Cosmic",
+  "start": "14:00",
+  "end": "15:00",
+  "printed": "LIVVIEP",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "livviep",
+    "role": "performer"
+   }
+  ],
+  "act": "livviep",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-disco-lines",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Vista",
+  "start": "21:30",
+  "end": "23:00",
+  "printed": "Disco Lines",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "disco-lines",
+    "role": "performer"
+   }
+  ],
+  "act": "disco-lines",
+  "closing": true,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-lola-young",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Day Dream",
+  "start": "20:00",
+  "end": "21:15",
+  "printed": "Lola Young",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lola-young",
+    "role": "performer"
+   }
+  ],
+  "act": "lola-young",
+  "closing": true,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-ian-asher",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Cosmic",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "Ian Asher",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ian-asher",
+    "role": "performer"
+   }
+  ],
+  "act": "ian-asher",
+  "closing": true,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-blond-ish",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Vista",
+  "start": "19:00",
+  "end": "20:15",
+  "printed": "BLOND:ISH",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "blond-ish",
+    "role": "performer"
+   }
+  ],
+  "act": "blond-ish",
+  "closing": false,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-balu-brigada",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Day Dream",
+  "start": "18:00",
+  "end": "19:15",
+  "printed": "Balu Brigada",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "balu-brigada",
+    "role": "performer"
+   }
+  ],
+  "act": "balu-brigada",
+  "closing": false,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-tiga-b2b-ayybo",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Cosmic",
+  "start": "18:00",
+  "end": "19:30",
+  "printed": "TIGA B2B AYYBO",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tiga",
+    "role": "b2b"
+   },
+   {
+    "key": "ayybo",
+    "role": "b2b"
+   }
+  ],
+  "act": "tiga-b2b-ayybo",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-fifi",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Cosmic",
+  "start": "17:00",
+  "end": "18:00",
+  "printed": "FIFI",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "fifi",
+    "role": "performer"
+   }
+  ],
+  "act": "fifi",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-between-friends",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Day Dream",
+  "start": "16:30",
+  "end": "17:15",
+  "printed": "Between Friends",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "between-friends",
+    "role": "performer"
+   }
+  ],
+  "act": "between-friends",
+  "closing": false,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-sidepiece",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Vista",
+  "start": "17:15",
+  "end": "18:15",
+  "printed": "SIDEPIECE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sidepiece",
+    "role": "performer"
+   }
+  ],
+  "act": "sidepiece",
+  "closing": false,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-oxis",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Vista",
+  "start": "15:30",
+  "end": "16:30",
+  "printed": "Oxis",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "oxis",
+    "role": "performer"
+   }
+  ],
+  "act": "oxis",
+  "closing": false,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-roi-turbo",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "ROI TURBO",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "roi-turbo",
+    "role": "performer"
+   }
+  ],
+  "act": "roi-turbo",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-omlet",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Vista",
+  "start": "12:45",
+  "end": "13:15",
+  "printed": "Omlet",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "omlet",
+    "role": "performer"
+   }
+  ],
+  "act": "omlet",
+  "closing": false,
+  "stageLineage": "m3f:vista",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-brainwreck",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Cosmic",
+  "start": "15:00",
+  "end": "16:00",
+  "printed": "Brainwreck",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "brainwreck",
+    "role": "performer"
+   }
+  ],
+  "act": "brainwreck",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-suntwist",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Day Dream",
+  "start": "13:15",
+  "end": "14:00",
+  "printed": "SunTwist",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "suntwist",
+    "role": "performer"
+   }
+  ],
+  "act": "suntwist",
+  "closing": false,
+  "stageLineage": "m3f:day-dream",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-dean-turnley",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Cosmic",
+  "start": "16:00",
+  "end": "17:00",
+  "printed": "Dean Turnley",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dean-turnley",
+    "role": "performer"
+   }
+  ],
+  "act": "dean-turnley",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-barrett",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": "2027-03-06",
+  "day": 2,
+  "stage": "Cosmic",
+  "start": "14:00",
+  "end": "15:00",
+  "printed": "Barrett",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "barrett",
+    "role": "performer"
+   }
+  ],
+  "act": "barrett",
+  "closing": false,
+  "stageLineage": "m3f:cosmic",
+  "mainStage": null
+ },
+ {
+  "id": "m3f-2027:m3f27-antoine-bourachot",
+  "source": "live",
+  "festivalId": "m3f-2027",
+  "festivalBrand": "m3f",
+  "year": 2027,
+  "date": null,
+  "day": null,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Antoine Bourachot",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "antoine-bourachot",
+    "role": "performer"
+   }
+  ],
+  "act": "antoine-bourachot",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
   "id": "acl-2011:d1:amd:1225:asleep-at-the-wheel",
   "source": "edition",
   "festivalId": "acl-2011",

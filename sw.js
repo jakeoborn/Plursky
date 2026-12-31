@@ -85,6 +85,7 @@ const LOCAL = [
   `./data/festivals/lollapalooza-argentina-2027.js?v=${APP_VER}`,
   `./data/festivals/movement-2027.js?v=${APP_VER}`,
   `./data/festivals/veld-2027.js?v=${APP_VER}`,
+  `./data/festivals/m3f-2027.js?v=${APP_VER}`,
   // Licensed artist-photo ledger runtime (data/artist-photos/ledger.json → build-artist-photo-ledger.mjs).
   `./data/artist-photos.js?v=${APP_VER}`,
   // One artist key for the photo lookup and the registry (artist repository M3).
@@ -245,6 +246,7 @@ const LOCAL = [
   './festival-art/lollapalooza-brasil-2027.webp',
   './festival-art/lollapalooza-chile-2027.webp',
   './festival-art/ultra-south-africa-2027.webp',
+  './festival-art/m3f-2027.webp',
   './festival-art/lightning-in-a-bottle-2027.webp',
   './festival-art/world-club-dome-2027.webp',
   './festival-art/bumbershoot-2027.webp',
@@ -268,6 +270,7 @@ const LOCAL = [
   './festival-art/tiles/acl-2026.webp',
   './festival-art/tiles/jackpot-2026.webp',
   './festival-art/tiles/edc-thailand-2027.webp',
+  './festival-art/tiles/m3f-2027.webp',
   './festival-art/tiles/arc-2026.webp',
   './festival-art/tiles/awakenings-2027.webp',
   './festival-art/tiles/bass-coast-2027.webp',

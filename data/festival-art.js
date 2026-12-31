@@ -608,4 +608,11 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     credit: "Jackpot Festival main stage at night, the festival's own press photo (marked courtesy in Las Vegas Weekly)", retrieved: "2026-12-29",
     license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
   },
+  "m3f-2027": {
+    tile: "festival-art/tiles/m3f-2027.webp", card: "festival-art/m3f-2027.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://www.m3ffest.com/ticket-types-1-1",
+    assetUrl: "https://images.squarespace-cdn.com/content/v1/6670836546aae66326824e5b/73b5e407-8cdd-44fc-a28b-248eb9bd8137/16.png",
+    credit: "View from the stage over the crowd at Steele Indian School Park, from M3F's passes page", retrieved: "2026-12-31",
+    license: "Official festival site; reuse terms not granted. Interim card art 2026-12-31.",
+  },
 });
