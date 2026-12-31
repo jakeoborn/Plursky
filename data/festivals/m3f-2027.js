@@ -33,7 +33,8 @@
 // m3ffest.com/faqs, read 2026-12-31: "Open Festival Weekend: Friday 12pm-11pm
 // & Saturday 11am-11pm at Steele Indian School Park: 300 E. Indian School Road
 // Phoenix, AZ 85012"; no re-entry; children 12 and under free with an adult
-// (no minimum age). The same FAQ says "Friday, March 5 and Saturday, March 6,
+// (no minimum age). The hours are not loaded as config.hours: the page's dated
+// line misprints the year, so it cannot be ruled for this edition. The same FAQ says "Friday, March 5 and Saturday, March 6,
 // 2026": a year misprint. The page's own title and description, the lineup
 // page ("Friday and Saturday, March 5–6"), the set-time pictures (03.05.27,
 // 03.06.27) and the ticket link all say 2027, and Mar 5, 2027 is a Friday.
@@ -155,7 +156,6 @@
       1: { y: 2027, m: 2, d: 5, name: "Friday", short: "FRI", midnightUtc: Date.UTC(2027, 2, 5, -OFF, 0, 0) },
       2: { y: 2027, m: 2, d: 6, name: "Saturday", short: "SAT", midnightUtc: Date.UTC(2027, 2, 6, -OFF, 0, 0) },
     },
-    hours: { label: "Festival", open: "11:00", close: "23:00", daily: false, url: "https://www.m3ffest.com/faqs", dated: "Mar 5–6, 2027 (Friday 12pm-11pm, Saturday 11am-11pm; the FAQ itself misprints the year as 2026)", observedAt: "2026-12-31" },
     venue: { name: "Steele Indian School Park", address: "300 E Indian School Rd, Phoenix, AZ 85012", streetAddress: "300 E Indian School Rd", postalCode: "85012" },
     gps: { lat: 33.497781, lng: -112.069731, onSiteRadiusMi: 0.4 },
     weatherEndpoint: "https://api.weather.gov/points/33.4978,-112.0697",
