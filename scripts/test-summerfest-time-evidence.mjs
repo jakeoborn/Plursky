@@ -97,9 +97,11 @@ for (const id of SOR) {
 const halfTimed = Object.entries(RAW).flatMap(([fid, d]) => (d.artists || []).filter(partial).map(a => `${fid}/${a.id}`));
 check(!halfTimed.length, `A. no act in any edition is half-timed (${halfTimed.slice(0, 5).join(", ")})`);
 // Countdown NYE 2026 declares one: 33 Below is on its poster and not on its
-// set times. Only that act; any other record there still fails here.
-const declared = { "countdown-nye-2026": "cdny-33-below" };
-const others = Object.entries(NOW.DS).filter(([fid, d]) => fid !== FID && ((d.artists || []).some(a => a.timeEvidence && a.id !== declared[fid]) || Object.keys(d.timeEvidence || {}).some(id => id !== declared[fid]))).map(([f]) => f);
+// set times. M3F 2027 declares three: billed acts its set-time grids do not
+// name. Only those acts; any other record there still fails here.
+const declared = { "countdown-nye-2026": ["cdny-33-below"], "m3f-2027": ["m3f27-dasi-dasi", "m3f27-roi-turbo", "m3f27-antoine-bourachot"] };
+const isDeclared = (fid, id) => (declared[fid] || []).includes(id);
+const others = Object.entries(NOW.DS).filter(([fid, d]) => fid !== FID && ((d.artists || []).some(a => a.timeEvidence && !isDeclared(fid, a.id)) || Object.keys(d.timeEvidence || {}).some(id => !isDeclared(fid, id)))).map(([f]) => f);
 check(!others.length, `A. no other edition carries a time record (${others.join(", ")})`);
 const sfTimed = sf.artists.filter(a => a.start && a.end);
 const tierOff = sfTimed.filter(a => a.tier !== ruleTier(a.start)).map(a => a.id);

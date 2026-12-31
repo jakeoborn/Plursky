@@ -60,7 +60,7 @@ const median = xs => {
 const COUNTRY_BRANDS = {
   'the United States': ['acl', 'arc', 'bass-canyon', 'beyond-wonderland-gorge', 'beyond-wonderland-midwest', 'beyond-wonderland-socal', 'bottlerock', 'bumbershoot', 'coachella', 'countdown-nye', 'crssd-fall', 'crssd-spring', 'das-energi',
     'decadence-arizona', 'decadence-colorado', 'dreamstate-socal', 'edc-lv', 'edc-orlando', 'electric-forest', 'escape-halloween', 'forbidden-kingdom', 'governors-ball', 'hard-summer', 'iii-points', 'jackpot', 'lightning-in-a-bottle',
-    'lights-all-night', 'lollapalooza', 'lost-in-dreams', 'lost-lands', 'movement', 'nocturnal-wonderland', 'outside-lands', 'portola', 'project-glow', 'suenos', 'summerfest', 'sunset-on-the-river', 'ubbi-dubbi', 'ultra-miami', 'wasteland', 'wobbleland'],
+    'lights-all-night', 'lollapalooza', 'lost-in-dreams', 'lost-lands', 'm3f', 'movement', 'nocturnal-wonderland', 'outside-lands', 'portola', 'project-glow', 'suenos', 'summerfest', 'sunset-on-the-river', 'ubbi-dubbi', 'ultra-miami', 'wasteland', 'wobbleland'],
   Canada: ['bass-coast', 'feq', 'fvded', 'ilesoniq', 'shambhala', 'veld'], Mexico: ['day-zero-tulum', 'edc-mexico'],
   Argentina: ['lollapalooza-argentina'], Brazil: ['lollapalooza-brasil', 'tomorrowland-brasil'], Chile: ['lollapalooza-chile'],
   Belgium: ['tomorrowland'], France: ['tomorrowland-winter'], Germany: ['lollapalooza-berlin', 'parookaville', 'time-warp', 'world-club-dome'], 'the Netherlands': ['awakenings', 'defqon1', 'mysteryland'],

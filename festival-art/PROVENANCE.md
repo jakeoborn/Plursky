@@ -129,6 +129,12 @@ Jake chose the festival site art for both on 2026-12-18, after a search found no
 | `tiles/fvded-2027.webp`, `fvded-2027.webp` | https://www.fvdedinthepark.com/ | 2027 key art (`FVDED2027_LabelBG.png`), no text. The site serves no festival photo. |
 | `tiles/edc-orlando-2027.webp` | https://orlando.edc.com/ | Same site photo as the 2026 tile; the card reuses `edc-orlando-2026.webp`. |
 
+## M3F 2027 (2026-12-31)
+
+| File | Official source page | Notes |
+|---|---|---|
+| `tiles/m3f-2027.webp`, `m3f-2027.webp` | https://www.m3ffest.com/ticket-types-1-1 | The view from the stage over the crowd at Steele Indian School Park, from the passes page; the home page serves key art and a tinted video only. Direct asset: https://images.squarespace-cdn.com/content/v1/6670836546aae66326824e5b/73b5e407-8cdd-44fc-a28b-248eb9bd8137/16.png |
+
 ## Eight 2027 festivals (2026-12-31)
 
 Taken from each festival's own site, read 2026-12-31, the same way as the 2026-12-29 photos. Breakaway Tampa 2027 is held back: its site carries key art and promos, no festival photo.
