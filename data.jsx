@@ -653,6 +653,113 @@ const FESTIVALS_REGISTRY = [
     region:    "Asia",
   },
   {
+    // ── Rolling Loud Florida 2027 — Camping World Stadium, Orlando FL ──
+    // Added 2026-12-31 as a gated preview. SOURCE florida.rollingloud.com, read
+    // 2026-12-31: the page title is "Rolling Loud Florida | May 7-9, 2027 |
+    // Camping World Stadium" and it says "Join us for Rolling Loud 2027, May 7-9
+    // at Camping World Stadium, Orlando!". LINEUP NOT ANNOUNCED: the site's
+    // lineup page is still titled "Rolling Loud Orlando 2026", and that lineup
+    // is never reused here.
+    config: {
+      id:        "rolling-loud-florida-2027",
+      officialEvent: { website: "https://florida.rollingloud.com/", observedAt: "2026-12-31" },
+      name:      "Rolling Loud Florida 2027",
+      shortName: "Rolling Loud Florida",
+      brand:     "Rolling Loud",
+      tagline:   "Three days of hip-hop in Orlando",
+      location:  "Camping World Stadium · Orlando, FL",
+      locationShort: "Camping World Stadium",
+      dates:     "May 7–9, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://florida.rollingloud.com/", observedAt: "2026-12-31" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#f97316",
+    emoji:     "🎤",
+    region:    "North America",
+  },
+  {
+    // ── Elements 2027 — Long Pond, PA ──
+    // Added 2026-12-31 as a gated preview. SOURCE elementsfest.us, read
+    // 2026-12-31: the page title is "Elements Music & Arts Festival – Long Pond,
+    // PA – August 6-8, 2027". LINEUP NOT ANNOUNCED: the site's lineup menu still
+    // reads "2026 Artists", and that lineup is never reused here. The site names
+    // the town, not the grounds, so only Long Pond is given.
+    config: {
+      id:        "elements-2027",
+      officialEvent: { website: "https://www.elementsfest.us/", tickets: "https://tickets.elementsfest.us/book", observedAt: "2026-12-31" },
+      name:      "Elements 2027",
+      shortName: "Elements",
+      brand:     "Elements",
+      tagline:   "Three days of music and art in the Poconos",
+      location:  "Long Pond, PA",
+      locationShort: "Long Pond",
+      dates:     "Aug 6–8, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.elementsfest.us/", observedAt: "2026-12-31" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#a3e635",
+    emoji:     "🔥",
+    region:    "North America",
+  },
+  {
+    // ── Ultra Japan 2027 — Tokyo Odaiba Ultra Park, Tokyo ──
+    // Added 2026-12-31 as a gated preview. SOURCE ultrajapan.com, read
+    // 2026-12-31: the page title is "Ultra Japan - Sept. 18, 19 2027" and its
+    // description says the event "will take place over two days—September 18th
+    // and 19th—at the ULTRA JAPAN Special Venue, \"Tokyo Odaiba Ultra Park\" in
+    // Odaiba". ultrajapan.com/event-policies: no one under 18. LINEUP NOT
+    // ANNOUNCED: the lineup page still describes the 2026 Phase 3 lineup, which
+    // is never reused here.
+    config: {
+      id:        "ultra-japan-2027",
+      officialEvent: { website: "https://ultrajapan.com/", tickets: "https://ultrajapan.com/tickets-2027", observedAt: "2026-12-31" },
+      name:      "Ultra Japan 2027",
+      shortName: "Ultra Japan",
+      brand:     "Ultra",
+      tagline:   "Two days of Ultra on Tokyo Bay",
+      location:  "Tokyo Odaiba Ultra Park · Tokyo, Japan",
+      locationShort: "Tokyo Odaiba Ultra Park",
+      dates:     "Sep 18–19, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://ultrajapan.com/", observedAt: "2026-12-31" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#e11d48",
+    emoji:     "🗼",
+    region:    "Asia",
+  },
+  {
+    // ── Seismic Dance Event 10.0 — The Concourse Project, Austin TX ──
+    // Added 2026-12-31 as a gated preview. SOURCE seismicdanceevent.com, read
+    // 2026-12-31: "JOIN US NOVEMBER 12-14 2027 FOR SEISMIC DANCE EVENT 10.0 AT THE
+    // CONCOURSE PROJECT", and its post "Seismic 10.0 Dates Announced" (Nov 25,
+    // 2026). Tickets: the Eventim link the site itself prints (with its afflky
+    // key). LINEUP NOT ANNOUNCED: the 9.0 lineup on the site is never reused.
+    config: {
+      id:        "seismic-2027",
+      officialEvent: { website: "https://www.seismicdanceevent.com/", tickets: "https://wl.eventim.us/event/Seismic-Dance-Event-100/712495?afflky=SeismicDanceEvent", observedAt: "2026-12-31" },
+      name:      "Seismic Dance Event 10.0",
+      shortName: "Seismic",
+      brand:     "Seismic Dance Event",
+      tagline:   "House and techno at The Concourse Project",
+      location:  "The Concourse Project · Austin, TX",
+      locationShort: "The Concourse Project",
+      dates:     "Nov 12–14, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://www.seismicdanceevent.com/", observedAt: "2026-12-31" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#94a3b8",
+    emoji:     "🌋",
+    region:    "North America",
+  },
+  {
     // ── EDC Las Vegas 2027 — Las Vegas Motor Speedway, Las Vegas NV ──
     // Added 2026-11-16 as a gated preview (Jake's field-test target).
     // SOURCE lasvegas.edc.com, read 2026-11-16: two weekends, "Dusk" May
@@ -5527,6 +5634,10 @@ const _WAVE1_IDS = [
   "lollapalooza-argentina-2027",
   "movement-2027",
   "veld-2027",
+  "crssd-spring-2027",
+  "glastonbury-2027",
+  "lollapalooza-berlin-2027",
+  "let-it-roll-2027",
   "m3f-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};

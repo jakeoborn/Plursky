@@ -134,3 +134,18 @@ Jake chose the festival site art for both on 2026-12-18, after a search found no
 | File | Official source page | Notes |
 |---|---|---|
 | `tiles/m3f-2027.webp`, `m3f-2027.webp` | https://www.m3ffest.com/ticket-types-1-1 | The view from the stage over the crowd at Steele Indian School Park, from the passes page; the home page serves key art and a tinted video only. Direct asset: https://images.squarespace-cdn.com/content/v1/6670836546aae66326824e5b/73b5e407-8cdd-44fc-a28b-248eb9bd8137/16.png |
+
+## Eight 2027 festivals (2026-12-31)
+
+Taken from each festival's own site, read 2026-12-31, the same way as the 2026-12-29 photos. Breakaway Tampa 2027 is held back: its site carries key art and promos, no festival photo.
+
+| File | Official source page | Notes |
+|---|---|---|
+| `tiles/crssd-spring-2027.webp` | https://www.crssdfest.com/galleries/ | Copy of the CRSSD Fall tile (same park); the card reuses `crssd-fall-2026.webp`. |
+| `tiles/rolling-loud-florida-2027.webp`, `rolling-loud-florida-2027.webp` | https://florida.rollingloud.com/ | Home banner photo of the main stage, fireworks and crowd. Direct asset: https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/134/2026/09/15083339/Desktop-Hero-3200x1520-OPT1-scaled.png |
+| `tiles/lollapalooza-berlin-2027.webp`, `lollapalooza-berlin-2027.webp` | https://www.lollapaloozade.com/en | Drone share image of fireworks over the Olympiapark crowd; the tile is cut beside the logo. Direct asset: https://cdn.prod.website-files.com/6914af0736276d2bdcb638d8/6ad1f91c3a7072c1bf92d9dc_LP27_ogimage_drone.jpg |
+| `tiles/let-it-roll-2027.webp`, `let-it-roll-2027.webp` | https://letitroll.cz/ | Let It Roll 2026 day 2, photo by Nikita Bastlova. Direct asset: https://letitroll.cz/wp-content/uploads/2026/09/lir26_nikita_bastlova_@nikitabastlova_day2-272-1536x1024.jpg |
+| `tiles/elements-2027.webp`, `elements-2027.webp` | https://www.elementsfest.us/ | Gallery photo of the Ferris wheel and Elements arch at night (portrait card). Direct asset: https://elementscdn.b-cdn.net/gallery-2027-01.jpg |
+| `tiles/ultra-japan-2027.webp`, `ultra-japan-2027.webp` | https://ultrajapan.com/ | Ultra Japan 2018 main stage, the site's share image. Direct asset: https://ultrajapan.com/wp-content/uploads/2019/09/japan-2018-og.jpg |
+| `tiles/seismic-2027.webp`, `seismic-2027.webp` | https://www.seismicdanceevent.com/ | Seismic 9.0 day 2 (Nov 14, 2026) main stage. Direct asset: https://www.seismicdanceevent.com/wp-content/uploads/2026/11/20261114_DAY2_BG_7500613-1-1536x807.jpg |
+| `tiles/glastonbury-2027.webp`, `glastonbury-2027.webp` | https://www.glastonburyfestivals.co.uk/areas/pyramid-stage/ | Flags before the Pyramid Stage, Saturday 2013. Direct asset: https://www.glastonburyfestivals.co.uk/wp-content/uploads/2024/04/GlastoSat2013Andrew-2500.jpg |
