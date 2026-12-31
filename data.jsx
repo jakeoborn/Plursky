@@ -5593,6 +5593,7 @@ const LL_AMENITIES = [
 const UNPLACED_STAGE = { id: null, name: "Stage TBA", short: "TBA", color: "#8a8580", size: 1 };
 
 const _WAVE1_IDS = [
+  "jazz-fest-2027",
   "ultra-miami-2026", "governors-ball-2026", "summerfest-2026",
   "lollapalooza-2026", "outside-lands-2026",
   "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026",

@@ -215,6 +215,13 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     credit: "LAN 2025, the lit LAN letters under green lasers, file credit Tyler Hill", retrieved: "2026-12-31",
     license: "Official source; reuse terms not granted. Interim art, picked by Jake 2026-12-31.",
   },
+  "jazz-fest-2027": {
+    tile: "festival-art/tiles/jazz-fest-2027.webp", card: "festival-art/jazz-fest-2027.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://www.nojazzfest.com/",
+    assetUrl: "https://www.nojazzfest.com/wp-content/uploads/2026/03/atmos2026.jpg",
+    credit: "Photo served by the festival's own site", retrieved: "2026-12-31",
+    license: "Official festival site; reuse terms not granted. Picked by Jake 2026-12-31.",
+  },
   "decadence-arizona-2026": {
     tile: "festival-art/tiles/decadence-arizona-2026.webp", card: "festival-art/decadence-arizona-2026.webp", width: 168, height: 168,
     kind: "photo", sourcePage: "https://decadencearizona.com/",
