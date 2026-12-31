@@ -29,6 +29,15 @@ const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 570 * 1024;   // 83 tiles at ~6.7 
 // lots of photos"). A festival allowed the tinted letter tile goes here, with
 // why.
 const FALLBACK = {   // 2026-12-18: FVDED and EDC Orlando 2027 got festival-site art on Jake's pick
+  "crssd-spring-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "breakaway-tampa-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "rolling-loud-florida-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "glastonbury-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "lollapalooza-berlin-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "let-it-roll-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "elements-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "ultra-japan-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
+  "seismic-2027": "added 2026-12-31 from the festival's own site; no licensed photo picked yet",
 };
 // Sat Oct 17, 4 pm ET: III Points is live.
 const AT = "2026-10-17T20:00:00Z";

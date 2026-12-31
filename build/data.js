@@ -672,6 +672,150 @@ var FESTIVALS_REGISTRY = [{
   region: "Asia"
 }, {
   config: {
+    id: "breakaway-tampa-2027",
+    officialEvent: {
+      website: "https://breakawayfestival.com/2027-season",
+      tickets: "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7",
+      observedAt: "2026-12-31"
+    },
+    name: "Breakaway Tampa 2027",
+    shortName: "Breakaway Tampa",
+    brand: "Breakaway",
+    tagline: "Breakaway's 2027 tour opens in Tampa",
+    location: "Tampa, FL",
+    locationShort: "Tampa",
+    dates: "Apr 16–17, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://breakawayfestival.com/2027-season",
+        observedAt: "2026-12-31"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#38bdf8",
+  emoji: "🎟️",
+  region: "North America"
+}, {
+  config: {
+    id: "rolling-loud-florida-2027",
+    officialEvent: {
+      website: "https://florida.rollingloud.com/",
+      observedAt: "2026-12-31"
+    },
+    name: "Rolling Loud Florida 2027",
+    shortName: "Rolling Loud Florida",
+    brand: "Rolling Loud",
+    tagline: "Three days of hip-hop in Orlando",
+    location: "Camping World Stadium · Orlando, FL",
+    locationShort: "Camping World Stadium",
+    dates: "May 7–9, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://florida.rollingloud.com/",
+        observedAt: "2026-12-31"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#f97316",
+  emoji: "🎤",
+  region: "North America"
+}, {
+  config: {
+    id: "elements-2027",
+    officialEvent: {
+      website: "https://www.elementsfest.us/",
+      tickets: "https://tickets.elementsfest.us/book",
+      observedAt: "2026-12-31"
+    },
+    name: "Elements 2027",
+    shortName: "Elements",
+    brand: "Elements",
+    tagline: "Three days of music and art in the Poconos",
+    location: "Long Pond, PA",
+    locationShort: "Long Pond",
+    dates: "Aug 6–8, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.elementsfest.us/",
+        observedAt: "2026-12-31"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#a3e635",
+  emoji: "🔥",
+  region: "North America"
+}, {
+  config: {
+    id: "ultra-japan-2027",
+    officialEvent: {
+      website: "https://ultrajapan.com/",
+      tickets: "https://ultrajapan.com/tickets-2027",
+      observedAt: "2026-12-31"
+    },
+    name: "Ultra Japan 2027",
+    shortName: "Ultra Japan",
+    brand: "Ultra",
+    tagline: "Two days of Ultra on Tokyo Bay",
+    location: "Tokyo Odaiba Ultra Park · Tokyo, Japan",
+    locationShort: "Tokyo Odaiba Ultra Park",
+    dates: "Sep 18–19, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://ultrajapan.com/",
+        observedAt: "2026-12-31"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#e11d48",
+  emoji: "🗼",
+  region: "Asia"
+}, {
+  config: {
+    id: "seismic-2027",
+    officialEvent: {
+      website: "https://www.seismicdanceevent.com/",
+      tickets: "https://wl.eventim.us/event/Seismic-Dance-Event-100/712495?afflky=SeismicDanceEvent",
+      observedAt: "2026-12-31"
+    },
+    name: "Seismic Dance Event 10.0",
+    shortName: "Seismic",
+    brand: "Seismic Dance Event",
+    tagline: "House and techno at The Concourse Project",
+    location: "The Concourse Project · Austin, TX",
+    locationShort: "The Concourse Project",
+    dates: "Nov 12–14, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://www.seismicdanceevent.com/",
+        observedAt: "2026-12-31"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#94a3b8",
+  emoji: "🌋",
+  region: "North America"
+}, {
+  config: {
     id: "edc-lv-2027",
     officialEvent: {
       website: "https://lasvegas.edc.com/",
@@ -4869,7 +5013,7 @@ var UNPLACED_STAGE = {
   color: "#8a8580",
   size: 1
 };
-var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "jackpot-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027", "awakenings-2027", "sonar-2027", "creamfields-2027", "lollapalooza-india-2027", "primavera-sound-2027", "tomorrowland-brasil-2027", "electric-forest-2027", "sziget-2027", "lollapalooza-argentina-2027", "movement-2027", "veld-2027"];
+var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "jackpot-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027", "awakenings-2027", "sonar-2027", "creamfields-2027", "lollapalooza-india-2027", "primavera-sound-2027", "tomorrowland-brasil-2027", "electric-forest-2027", "sziget-2027", "lollapalooza-argentina-2027", "movement-2027", "veld-2027", "crssd-spring-2027", "glastonbury-2027", "lollapalooza-berlin-2027", "let-it-roll-2027"];
 var _WAVE1 = typeof window !== "undefined" && window.PLURSKY_FESTIVALS || {};
 for (var _id of _WAVE1_IDS) {
   var _f = _WAVE1[_id];

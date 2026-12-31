@@ -848,6 +848,7 @@
    "iii-points-2026:iiip-1tbsp",
    "hard-summer-2026:hs2-1tbsp",
    "bass-coast-2027:bc27-1tbsp",
+   "crssd-spring-2027:crssds27-1tbsp",
    "portola-2025:d1:crane-stage:1330:1tbsp",
    "shambhala-2025:d4:living-room:2230:1tbsp"
   ],
@@ -2991,7 +2992,8 @@
   "projects": [],
   "billings": [
    "lollapalooza-2026:lo3",
-   "lollapalooza-india-2027:lin27-5-seconds-of-summer"
+   "lollapalooza-india-2027:lin27-5-seconds-of-summer",
+   "lollapalooza-berlin-2027:lolber27-5-seconds-of-summer"
   ],
   "firstSeen": "2026-07-30",
   "lastSeen": "2027-01-23",
@@ -4603,6 +4605,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2026:dssc-a-n-i",
+   "lollapalooza-berlin-2027:lolber27-a-n-i",
    "electric-love-2026:d2:blueboxx:2200:a-n-i",
    "tomorrowland-2026:d2:cage:1700:a-n-i",
    "world-club-dome-2026:d3:unreal-stage:2015:a-n-i"
@@ -7905,6 +7908,7 @@
    "ultra-miami-2027:ultra27-adam-beyer",
    "awakenings-2027:awk27-adam-beyer-and-joris-voorn",
    "movement-2027:mov27-adam-beyer",
+   "crssd-spring-2027:crssds27-adam-beyer",
    "arc-2023:d1:the-grid:1700:adam-beyer",
    "arc-2025:d2:the-grid:1900:adam-beyer-b2b-layton-giordani",
    "awakenings-2010:d1:v-air:1915:adam-beyer",
@@ -9066,7 +9070,8 @@
    "lollapalooza-brasil-2027:lbr27-adela",
    "lollapalooza-chile-2027:lcl27-adela",
    "primavera-sound-2027:pv27-adela",
-   "lollapalooza-argentina-2027:lar27-adela"
+   "lollapalooza-argentina-2027:lar27-adela",
+   "glastonbury-2027:glasto27-adela"
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2027-06-05",
@@ -17322,6 +17327,7 @@
   "projects": [],
   "billings": [
    "summerfest-2026:su342",
+   "lollapalooza-berlin-2027:lolber27-alex-warren",
    "lollapalooza-2025:d1:tito-s-handmade-vodka:1945:alex-warren",
    "summerfest-2025:d8:american-family-insurance-house-stage:1600:alex-warren",
    "summerfest-2025:d8:uscellular-connection-stage:2230:alex-warren"
@@ -18801,6 +18807,7 @@
   "projects": [],
   "billings": [
    "portola-2026:pt1-ranger-trucco-b2b-alisha",
+   "crssd-spring-2027:crssds27-alisha-b2b-julian-fijma",
    "creamfields-2023:d4:runway:1530:alisha",
    "creamfields-2024:d2:runway-paradise:1630:alisha-b2b-luke-dean",
    "creamfields-2025:d2:halo:1630:alisha",
@@ -25056,11 +25063,14 @@
  {
   "key": "anais",
   "name": "Anaïs",
-  "aliases": [],
+  "aliases": [
+   "ANAÏS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-anais",
    "primavera-sound-2025:d2:aperol-island-of-joy:2040:anais"
   ],
   "firstSeen": "2025-06-06",
@@ -28548,6 +28558,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-angele",
    "coachella-2023:d1:mojave:2110:angele",
    "coachella-2023:d4:mojave:2050:angele",
    "primavera-sound-2022:d6:binance-fka-primavera:2320:angele"
@@ -29005,7 +29016,8 @@
   "key": "angine-de-poitrine",
   "name": "Angine De Poitrine",
   "aliases": [
-   "Angine de Poitrine"
+   "Angine de Poitrine",
+   "ANGINE DE POITRINE"
   ],
   "kind": "performer",
   "parents": [],
@@ -29015,7 +29027,8 @@
    "lollapalooza-brasil-2027:lbr27-angine-de-poitrine",
    "lollapalooza-chile-2027:lcl27-angine-de-poitrine",
    "primavera-sound-2027:pv27-angine-de-poitrine",
-   "lollapalooza-argentina-2027:lar27-angine-de-poitrine"
+   "lollapalooza-argentina-2027:lar27-angine-de-poitrine",
+   "glastonbury-2027:glasto27-angine-de-poitrine"
   ],
   "firstSeen": "2027-03-13",
   "lastSeen": "2027-06-04",
@@ -29572,6 +29585,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-sofia-kourtesis-b2b-anish-kumar",
    "outside-lands-2024:d2:soma:1255:anish-kumar",
    "primavera-sound-2023:d3:pull-and-bear:2045:anish-kumar"
   ],
@@ -34792,7 +34806,8 @@
   "projects": [],
   "billings": [
    "lost-lands-2026:llu3",
-   "countdown-nye-2026:cdny-arlo"
+   "countdown-nye-2026:cdny-arlo",
+   "crssd-spring-2027:crssds27-arlo"
   ],
   "firstSeen": "2026-09-20",
   "lastSeen": "2027-01-01",
@@ -38172,6 +38187,7 @@
   "projects": [],
   "billings": [
    "coachella-2027:coa27-atarashii-gakko",
+   "glastonbury-2027:glasto27-atarashii-gakko",
    "bumbershoot-2026:d2:fisher:1735:atarashii-gakko",
    "coachella-2024:d3:gobi:2140:atarashii-gakko",
    "coachella-2024:d6:gobi:2140:atarashii-gakko",
@@ -49002,6 +49018,7 @@
   "projects": [],
   "billings": [
    "lightning-in-a-bottle-2027:lib27-basement-jaxx",
+   "glastonbury-2027:glasto27-basement-jaxx",
    "coachella-2025:d3:mojave:2000:basement-jaxx",
    "coachella-2025:d6:mojave:2000:basement-jaxx",
    "crssd-fall-2023:d2:the-palms:2035:basement-jaxx",
@@ -53650,6 +53667,21 @@
   "links": []
  },
  {
+  "key": "bella-barbe",
+  "name": "Bella Barbe",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-bella-barbe"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bella-claxton",
   "name": "Bella Claxton",
   "aliases": [
@@ -55994,6 +56026,7 @@
    "edc-lv-2026:b14",
    "tomorrowland-winter-2027:tmlw27-benwal",
    "tomorrowland-winter-2027:tmlw27-benwal-b2b-olive-anguz",
+   "crssd-spring-2027:crssds27-benwal",
    "awakenings-2025:d2:area-a:1745:benwal",
    "creamfields-2026:d3:teletech-arena:2030:benwal-b2b-kyle-starkey",
    "parookaville-2025:d2:time-lab:1930:benwal",
@@ -57081,6 +57114,7 @@
   "billings": [
    "governors-ball-2026:go54",
    "lollapalooza-2026:lo7",
+   "lollapalooza-berlin-2027:lolber27-between-friends",
    "governors-ball-2022:d1:bacardi-stage:1220:between-friends"
   ],
   "firstSeen": "2022-06-10",
@@ -59318,6 +59352,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-billie-eilish",
    "acl-2019:d2:honda:1800:billie-eilish",
    "acl-2019:d5:honda:1800:billie-eilish",
    "acl-2021:d2:lady-bird:2030:billie-eilish",
@@ -62084,11 +62119,14 @@
  {
   "key": "black-sun-empire",
   "name": "Black Sun Empire",
-  "aliases": [],
+  "aliases": [
+   "BLACK SUN EMPIRE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-black-sun-empire",
    "defqon1-2014:d2:green:1500:black-sun-empire",
    "edc-las-vegas-2015:d2:basspod:0430:black-sun-empire-b2b-state-of-mind",
    "edc-las-vegas-2017:d1:basspod:0330:black-sun-empire-b2b-the-upbeats",
@@ -64665,6 +64703,7 @@
    "governors-ball-2026:go48",
    "lollapalooza-2026:lo8",
    "iii-points-2026:iiip-blood-orange",
+   "glastonbury-2027:glasto27-blood-orange",
    "acl-2018:d2:miller-lite:1730:blood-orange",
    "acl-2018:d5:miller-lite:1730:blood-orange",
    "bumbershoot-2026:d1:fisher:2015:blood-orange",
@@ -68178,6 +68217,7 @@
   "projects": [],
   "billings": [
    "sonar-2027:sonar27-bonobo",
+   "glastonbury-2027:glasto27-bonobo",
    "acl-2017:d1:tito-s-handmade-vodka:1815:bonobo-live",
    "acl-2017:d4:tito-s-handmade-vodka:untimed:bonobo-live",
    "coachella-2014:d1:mojave:1955:bonobo",
@@ -69362,6 +69402,7 @@
    "ultra-miami-2027:ultra27-boris-brejcha-b2b-eric-prydz-presents-cirezd",
    "untold-2027:untold27-boris-brejcha",
    "world-club-dome-2027:wcd27-boris-brejcha",
+   "crssd-spring-2027:crssds27-boris-brejcha",
    "arc-2022:d1:the-grid:2030:boris-brejcha",
    "arc-2023:d1:the-grid:1830:boris-brejcha",
    "awakenings-2018:d2:area-y:1415:boris-brejcha",
@@ -78402,6 +78443,21 @@
   "links": []
  },
  {
+  "key": "burr-oak",
+  "name": "BURR OAK",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-burr-oak"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "buscabulla",
   "name": "Buscabulla",
   "aliases": [],
@@ -81493,6 +81549,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-cam-stockman",
    "creamfields-2026:d2:nexup:1500:cam-stockman"
   ],
   "firstSeen": "2026-08-28",
@@ -88884,6 +88941,21 @@
   "links": []
  },
  {
+  "key": "ceren",
+  "name": "Ceren",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-ceren"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "cerfus-project",
   "name": "Cerfus Project",
   "aliases": [],
@@ -91661,6 +91733,7 @@
   "billings": [
    "arc-2026:arc-chase-and-status-grid-d1",
    "coachella-2027:coa27-chase-and-status",
+   "glastonbury-2027:glasto27-chase-and-status",
    "beyond-wonderland-gorge-2025:d2:mad-hatter-s-castle:0030:chase-and-status",
    "bumbershoot-2026:d1:mural:2200:chase-and-status",
    "coachella-2011:d3:sahara:2030:chase-and-status",
@@ -92638,6 +92711,21 @@
   ],
   "firstSeen": "2023-07-07",
   "lastSeen": "2023-07-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "cher",
+  "name": "CHER",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "glastonbury-2027:glasto27-cher"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -96455,6 +96543,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-christine-and-the-queens",
    "coachella-2016:d1:gobi:1745:christine-and-the-queens",
    "coachella-2016:d4:gobi:1745:christine-and-the-queens",
    "coachella-2019:d2:outdoor-theatre:1945:christine-and-the-queens",
@@ -97605,6 +97694,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-chvrches",
    "acl-2014:d1:honda:1615:chvrches",
    "acl-2014:d4:honda:1615:chvrches",
    "acl-2018:d2:honda:1830:chvrches",
@@ -97908,6 +97998,7 @@
    "edc-orlando-2026:ecs2",
    "groove-cruise-2027:gc-cid",
    "electric-forest-2027:ef27-cid",
+   "crssd-spring-2027:crssds27-cid",
    "beyond-wonderland-gorge-2021:d1:caterpillar-s-garden:2000:cid",
    "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:2230:shiba-san-b2b-cid",
    "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:2100:cid",
@@ -104828,6 +104919,7 @@
    "ultra-miami-2026:ul86",
    "governors-ball-2026:go16",
    "hard-summer-2026:hs1-confidence-man",
+   "glastonbury-2027:glasto27-confidence-man",
    "acl-2025:d1:tito-s-handmade-vodka:1830:confidence-man",
    "acl-2025:d4:tito-s-handmade-vodka:1830:confidence-man",
    "crssd-fall-2024:d1:ocean-view:1400:confidence-man",
@@ -110126,6 +110218,21 @@
   "links": []
  },
  {
+  "key": "crossy",
+  "name": "CROSSY",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-crossy"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "crowd-control",
   "name": "Crowd Control",
   "aliases": [],
@@ -110137,6 +110244,21 @@
   ],
   "firstSeen": "2015-07-30",
   "lastSeen": "2015-07-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "crowded-house",
+  "name": "CROWDED HOUSE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "glastonbury-2027:glasto27-crowded-house"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -125270,11 +125392,14 @@
  {
   "key": "de-la-soul",
   "name": "De La Soul",
-  "aliases": [],
+  "aliases": [
+   "DE LA SOUL"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-de-la-soul",
    "bottlerock-2014:d2:miner-family-winery-stage:1815:de-la-soul",
    "bumbershoot-2026:d2:fisher:1845:de-la-soul",
    "coachella-2010:d3:coachella:1550:de-la-soul",
@@ -130330,6 +130455,7 @@
    "ultra-miami-2026:ul143",
    "arc-2026:arc-dennis-cruz-b2b-ben-sterling-expansions-d3",
    "time-warp-2027:tw27-dennis-cruz",
+   "crssd-spring-2027:crssds27-dennis-cruz",
    "arc-2023:d2:elrow:2030:ilario-alicante-b2b-dennis-cruz",
    "coachella-2025:d3:yuma:1930:dennis-cruz",
    "coachella-2025:d6:yuma:1930:dennis-cruz",
@@ -135128,6 +135254,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-digitalism-live",
    "edc-las-vegas-2012:d2:neongarden:2145:digitalism",
    "hard-summer-2010:d1:harder-stage:2300:digitalism",
    "hard-summer-2011:d1:summer-stage:2130:digitalism",
@@ -136562,6 +136689,7 @@
   "projects": [],
   "billings": [
    "primavera-sound-2027:pv27-dinosaur-jr",
+   "glastonbury-2027:glasto27-dinosaur-jr",
    "governors-ball-2013:d1:gov-ball-nyc-stage:1500:dinosaur-jr",
    "primavera-sound-2013:d1:primavera:2145:dinosaur-jr",
    "primavera-sound-2016:d3:ray-ban:2215:dinosaur-jr",
@@ -137335,6 +137463,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-dirty-south",
    "beyond-wonderland-socal-2011:d1:queen-s-domain:2300:dirty-south",
    "beyond-wonderland-socal-2012:d1:madhatter-s-castle:2130:dirty-south",
    "coachella-2010:d2:sahara:1725:dirty-south",
@@ -137966,6 +138095,7 @@
    "escape-halloween-2026:esc-disco-lines-d2",
    "sunset-on-the-river-2027:sotr-disco-lines",
    "groove-cruise-2027:gc-disco-lines",
+   "crssd-spring-2027:crssds27-disco-lines",
    "acl-2025:d3:miller-lite:1715:disco-lines",
    "acl-2025:d6:miller-lite:1715:disco-lines",
    "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:2230:disco-lines",
@@ -143696,6 +143826,7 @@
   "billings": [
    "arc-2026:arc-dj-heartstring-b2b-baugruppe90-area909-d4",
    "escape-halloween-2026:esc-dj-heartstring-d2",
+   "crssd-spring-2027:crssds27-dj-heartstring",
    "arc-2024:d1:area-909:1900:dj-heartstring-b2b-partiboi69",
    "awakenings-2026:d2:area-a:1915:dj-heartstring",
    "edc-las-vegas-2024:d2:bionic-jungle:2230:dj-heartstring",
@@ -143778,6 +143909,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-dj-hell",
    "kappa-futurfestival-2025:d2:kosmo:1930:dj-hell",
    "sonar-2010:d3:sonar-club:2200:dj-hell",
    "sonar-2010:d3:sonar-pub:0530:dj-hell"
@@ -150735,6 +150867,7 @@
    "edc-lv-2026:b21",
    "escape-halloween-2026:esc-dj-tennis-d1",
    "tomorrowland-thailand-2026:tmlth-dj-tennis",
+   "crssd-spring-2027:crssds27-dj-tennis",
    "arc-2022:d3:expansions:1900:dj-tennis",
    "arc-2025:d1:the-grid:1600:dj-tennis",
    "beyond-wonderland-socal-2015:d2:cheshire-woods:1615:dj-tennis",
@@ -153278,6 +153411,21 @@
   ],
   "firstSeen": "2017-08-26",
   "lastSeen": "2017-08-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dobel",
+  "name": "Dobel",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-dobel"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -160866,6 +161014,7 @@
   "projects": [],
   "billings": [
    "arc-2026:arc-nicole-moudaber-b2b-paco-osuna-b2b-dubfire-midway-d2",
+   "crssd-spring-2027:crssds27-dubfire-b2b-nicole-moudaber",
    "awakenings-2012:d1:area-w-open-air:1745:dubfire",
    "awakenings-2018:d1:area-b:1830:dubfire",
    "beyond-wonderland-socal-2012:d1:cheshire-woods:2300:dubfire",
@@ -164753,13 +164902,16 @@
  {
   "key": "ecca-vandal",
   "name": "Ecca Vandal",
-  "aliases": [],
+  "aliases": [
+   "ECCA VANDAL"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "lollapalooza-2026:lo32",
    "lollapalooza-india-2027:lin27-ecca-vandal",
+   "glastonbury-2027:glasto27-ecca-vandal",
    "coachella-2026:d2:sonora:1620:ecca-vandal",
    "coachella-2026:d5:sonora:1620:ecca-vandal",
    "sziget-2025:d5:revolut-stage:1700:ecca-vandal"
@@ -167017,6 +167169,21 @@
   ],
   "firstSeen": "2026-07-17",
   "lastSeen": "2026-07-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "eileen-alister",
+  "name": "Eileen Alister",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-eileen-alister"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -170282,6 +170449,7 @@
   "projects": [],
   "billings": [
    "lightning-in-a-bottle-2027:lib27-eliza-rose",
+   "crssd-spring-2027:crssds27-eliza-rose",
    "creamfields-2023:d3:higher-ground:1830:eliza-rose",
    "creamfields-2024:d3:arc:1800:eliza-rose",
    "crssd-fall-2023:d1:ocean-view:1530:eliza-rose",
@@ -170716,6 +170884,7 @@
   "projects": [],
   "billings": [
    "arc-2026:arc-quest-b2b-ellen-allien-midway-d4",
+   "crssd-spring-2027:crssds27-ellen-allien-b2b-marcel-dettmann",
    "awakenings-2022:d3:area-y:1600:ellen-allien",
    "awakenings-2025:d2:area-x:1800:ellen-allien",
    "beyond-wonderland-socal-2023:d2:the-looking-glass:2000:ellen-allien",
@@ -170836,6 +171005,8 @@
   "projects": [],
   "billings": [
    "electric-forest-2027:ef27-ellie-goulding",
+   "glastonbury-2027:glasto27-ellie-goulding",
+   "lollapalooza-berlin-2027:lolber27-ellie-goulding",
    "bumbershoot-2015:d3:memorial-stadium:2045:ellie-goulding",
    "coachella-2011:d3:gobi:1700:ellie-goulding",
    "coachella-2014:d1:coachella:1840:ellie-goulding",
@@ -175077,6 +175248,7 @@
   ],
   "billings": [
    "ultra-miami-2026:ul19",
+   "crssd-spring-2027:crssds27-eric-prydz",
    "arc-2021:d2:the-grid:2000:eric-prydz",
    "arc-2025:d1:the-grid:2030:eric-prydz",
    "creamfields-2017:d4:steel-yard:2100:eric-prydz",
@@ -176269,11 +176441,14 @@
  {
   "key": "eskei83",
   "name": "Eskei83",
-  "aliases": [],
+  "aliases": [
+   "ESKEI83"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-eskei83",
    "parookaville-2018:d1:jagermeister-superkuhlhaus:0200:eskei83",
    "parookaville-2023:d2:cupra-wacky-shack:2000:eskei83",
    "parookaville-2025:d1:power-plant:1900:eskei83",
@@ -179776,6 +179951,21 @@
   "links": []
  },
  {
+  "key": "ezra-collective",
+  "name": "EZRA COLLECTIVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "glastonbury-2027:glasto27-ezra-collective"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ezra-furman",
   "name": "Ezra Furman",
   "aliases": [
@@ -181541,6 +181731,21 @@
   "links": []
  },
  {
+  "key": "falschgeld",
+  "name": "Falschgeld",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-falschgeld"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "false-idol",
   "name": "False Idol",
   "aliases": [],
@@ -182568,11 +182773,14 @@
  {
   "key": "fat-freddy-s-drop",
   "name": "Fat Freddy's Drop",
-  "aliases": [],
+  "aliases": [
+   "FAT FREDDY’S DROP"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-fat-freddys-drop",
    "sonar-2017:d3:sonarvillage-by-estrella-damm:1935:fat-freddy-s-drop",
    "sonar-2017:d4:sonarpub-by-thunder-bitch:2300:fat-freddy-s-drop"
   ],
@@ -186374,6 +186582,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-filow",
    "parookaville-2025:d1:brainwash:2300:filow"
   ],
   "firstSeen": "2025-07-18",
@@ -188019,6 +188228,7 @@
   "projects": [],
   "billings": [
    "primavera-sound-2027:pv27-fka-twigs",
+   "glastonbury-2027:glasto27-fka-twigs",
    "coachella-2015:d2:gobi:2135:fka-twigs",
    "coachella-2015:d5:gobi:2135:fka-twigs",
    "coachella-2026:d3:mojave:2045:fka-twigs",
@@ -188939,6 +189149,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-flo",
    "acl-2024:d3:miller-lite:1340:flo",
    "coachella-2024:d3:mojave:1500:flo",
    "coachella-2024:d6:mojave:1505:flo",
@@ -189475,13 +189686,17 @@
  {
   "key": "florence-road",
   "name": "Florence Road",
-  "aliases": [],
+  "aliases": [
+   "FLORENCE ROAD"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "coachella-2027:coa27-florence-road",
    "sziget-2027:sz27-florence-road",
+   "glastonbury-2027:glasto27-florence-road",
+   "lollapalooza-berlin-2027:lolber27-florence-road",
    "primavera-sound-2026:d1:port:2300:florence-road"
   ],
   "firstSeen": "2026-06-04",
@@ -201352,6 +201567,7 @@
   "projects": [],
   "billings": [
    "awakenings-2027:awk27-gaskin-and-l-p-rhythm",
+   "crssd-spring-2027:crssds27-gaskin",
    "creamfields-2024:d4:steel-yard:1415:gaskin",
    "creamfields-2025:d3:halo:2015:patrick-topping-b2b-gaskin",
    "creamfields-2025:d3:the-forest:1800:gaskin-b2b-locklead",
@@ -202732,6 +202948,7 @@
   "billings": [
    "coachella-2027:coa27-genesis-owusu",
    "sziget-2027:sz27-genesis-owusu",
+   "lollapalooza-berlin-2027:lolber27-genesis-owusu",
    "acl-2022:d1:tito-s-handmade-vodka:1600:genesis-owusu",
    "acl-2022:d4:tito-s-handmade-vodka:1600:genesis-owusu",
    "lollapalooza-2022:d2:discord:1600:genesis-owusu",
@@ -204018,12 +204235,15 @@
  {
   "key": "getdown-services",
   "name": "Getdown Services",
-  "aliases": [],
+  "aliases": [
+   "GETDOWN SERVICES"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "coachella-2027:coa27-getdown-services"
+   "coachella-2027:coa27-getdown-services",
+   "glastonbury-2027:glasto27-getdown-services"
   ],
   "firstSeen": "2027-04-10",
   "lastSeen": "2027-04-10",
@@ -211957,11 +212177,14 @@
  {
   "key": "gray",
   "name": "Gray",
-  "aliases": [],
+  "aliases": [
+   "GRAY"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-gray",
    "creamfields-2023:d2:andy-c-presents:1600:gray"
   ],
   "firstSeen": "2023-08-25",
@@ -220212,11 +220435,14 @@
  {
   "key": "harry-styles",
   "name": "Harry Styles",
-  "aliases": [],
+  "aliases": [
+   "HARRY STYLES"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-harry-styles",
    "coachella-2022:d1:coachella:2335:harry-styles",
    "coachella-2022:d4:coachella:2335:harry-styles"
   ],
@@ -228149,11 +228375,14 @@
  {
   "key": "hot-chip",
   "name": "Hot Chip",
-  "aliases": [],
+  "aliases": [
+   "HOT CHIP"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-hot-chip",
    "coachella-2010:d2:outdoor:1935:hot-chip",
    "coachella-2022:d2:gobi:2250:hot-chip",
    "coachella-2022:d5:gobi:2250:hot-chip",
@@ -233069,6 +233298,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-idiotape",
    "sziget-2019:d3:europe-stage:2300:idiotape"
   ],
   "firstSeen": "2019-08-09",
@@ -235788,6 +236018,7 @@
    "escape-halloween-2026:esc-indira-paganotto-d2",
    "time-warp-2027:tw27-indira-paganotto",
    "ultra-miami-2027:ultra27-indira-paganotto",
+   "crssd-spring-2027:crssds27-indira-paganotto",
    "awakenings-2022:d2:area-w:1300:indira-paganotto",
    "awakenings-2025:d1:area-v:2200:indira-paganotto",
    "awakenings-2026:d2:area-y:1630:indira-paganotto",
@@ -242547,6 +242778,21 @@
   "links": []
  },
  {
+  "key": "jade-venom",
+  "name": "JADE VENOM",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-jade-venom"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jaded",
   "name": "JADED",
   "aliases": [],
@@ -245301,6 +245547,21 @@
   ],
   "firstSeen": "2011-08-05",
   "lastSeen": "2011-08-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "jamie-t",
+  "name": "JAMIE T",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "glastonbury-2027:glasto27-jamie-t"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -252603,6 +252864,21 @@
   "links": []
  },
  {
+  "key": "jessie-mazin",
+  "name": "Jessie Mazin",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-jessie-mazin"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jessie-murph",
   "name": "Jessie Murph",
   "aliases": [
@@ -257095,6 +257371,21 @@
   "links": []
  },
  {
+  "key": "john-b",
+  "name": "JOHN B",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-john-b"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "john-beaver",
   "name": "John Beaver",
   "aliases": [],
@@ -258839,6 +259130,21 @@
   ],
   "firstSeen": "2023-06-15",
   "lastSeen": "2023-06-15",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "jolina-louise",
+  "name": "Jolina Louise",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-jolina-louise"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -261410,6 +261716,7 @@
    "time-warp-2027:tw27-joseph-capriati",
    "awakenings-2027:awk27-joseph-capriati",
    "creamfields-2027:cream27-joseph-capriati",
+   "crssd-spring-2027:crssds27-joseph-capriati",
    "arc-2022:d2:the-grid:1700:joseph-capriati",
    "awakenings-2011:d1:v:1300:joseph-capriati",
    "awakenings-2012:d1:v:1600:joseph-capriati",
@@ -261617,6 +261924,8 @@
    "lights-all-night-2026:lan-josh-baker",
    "time-warp-2027:tw27-josh-baker",
    "creamfields-2027:cream27-josh-baker",
+   "crssd-spring-2027:crssds27-josh-baker",
+   "glastonbury-2027:glasto27-josh-baker-b2b-kettama-b2b-prospa",
    "arc-2025:d2:expansions:1730:rossi-b2b-josh-baker",
    "awakenings-2026:d2:area-b:2100:josh-baker",
    "creamfields-2024:d4:runway:1700:josh-baker",
@@ -262206,6 +262515,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-josi-miller",
    "parookaville-2018:d1:jagermeister-superkuhlhaus:1630:josi-miller"
   ],
   "firstSeen": "2018-07-20",
@@ -262253,6 +262563,7 @@
   "projects": [],
   "billings": [
    "iii-points-2026:iiip-joss-dean",
+   "crssd-spring-2027:crssds27-joss-dean",
    "creamfields-2026:d2:nexup:1630:joss-dean"
   ],
   "firstSeen": "2026-08-28",
@@ -264972,6 +265283,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-alisha-b2b-julian-fijma",
    "awakenings-2026:d2:area-b:1300:julian-fijma",
    "creamfields-2026:d4:halo:1530:julian-fijma"
   ],
@@ -268831,6 +269143,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-kacey-musgraves",
    "acl-2016:d3:samsung:1400:kacey-musgraves",
    "acl-2019:d3:american-express:1800:kacey-musgraves",
    "acl-2019:d6:american-express:1800:kacey-musgraves",
@@ -271862,6 +272175,7 @@
   "billings": [
    "electric-forest-2027:ef27-kasablanca",
    "sziget-2027:sz27-kasablanca",
+   "crssd-spring-2027:crssds27-kasablanca",
    "arc-2022:d1:the-grid:1550:kasablanca",
    "das-energi-2022:d1:energi-field:2000:kasablanca-presents-live",
    "das-energi-2024:d2:galactic-flats:2205:kasablanca",
@@ -275833,6 +276147,21 @@
   "links": []
  },
  {
+  "key": "keo",
+  "name": "KEO",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "glastonbury-2027:glasto27-keo"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kepa-junkera-and-los-hermanos-cubero",
   "name": "KEPA JUNKERA & LOS HERMANOS CUBERO",
   "aliases": [],
@@ -276308,6 +276637,7 @@
    "edc-mexico-2027:edcmx27-kettama",
    "creamfields-2027:cream27-kettama",
    "movement-2027:mov27-kettama",
+   "glastonbury-2027:glasto27-josh-baker-b2b-kettama-b2b-prospa",
    "arc-2023:d1:expansions:1600:mall-grab-b2b-kettama",
    "arc-2024:d3:area-909:1730:kettama",
    "arc-2025:d3:area-909:1800:kettama",
@@ -278398,6 +278728,21 @@
   "links": []
  },
  {
+  "key": "kidoo",
+  "name": "Kidoo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "crssd-spring-2027:crssds27-kidoo"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kids-don-t-smoke",
   "name": "Kids Don't Smoke",
   "aliases": [],
@@ -279183,11 +279528,14 @@
  {
   "key": "killbox",
   "name": "Killbox",
-  "aliases": [],
+  "aliases": [
+   "KILLBOX"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-killbox",
    "creamfields-2017:d2:other-red-arena:1600:killbox"
   ],
   "firstSeen": "2017-08-25",
@@ -280228,13 +280576,15 @@
   "aliases": [
    "King Gizzard & the Lizard Wizard",
    "King Gizzard and the Lizard Wizard",
-   "KING GIZZARD & THE LIZARD WIZARD"
+   "KING GIZZARD & THE LIZARD WIZARD",
+   "KING GIZZARD AND THE LIZARD WIZARD"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "primavera-sound-2027:pv27-king-gizzard-and-the-lizard-wizard",
+   "glastonbury-2027:glasto27-king-gizzard-and-the-lizard-wizard",
    "coachella-2017:d1:outdoor:1610:king-gizzard-and-the-lizard-wizard",
    "coachella-2017:d4:outdoor:1610:king-gizzard-and-the-lizard-wizard",
    "coachella-2022:d1:outdoor:0000:king-gizzard-and-the-lizard-wizard",
@@ -280536,13 +280886,16 @@
  {
   "key": "kingfishr",
   "name": "Kingfishr",
-  "aliases": [],
+  "aliases": [
+   "KINGFISHR"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "lollapalooza-2026:lo20",
    "outside-lands-2026:os111",
+   "glastonbury-2027:glasto27-kingfishr",
    "sziget-2025:d6:the-buzz:1840:kingfishr"
   ],
   "firstSeen": "2025-08-11",
@@ -285671,11 +286024,14 @@
  {
   "key": "kraftwerk",
   "name": "Kraftwerk",
-  "aliases": [],
+  "aliases": [
+   "KRAFTWERK"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-kraftwerk",
    "coachella-2025:d3:mojave:2125:kraftwerk",
    "coachella-2025:d6:mojave:2125:kraftwerk",
    "ultra-miami-2012:d1:live-stage:2130:kraftwerk"
@@ -299115,6 +299471,7 @@
    "lollapalooza-brasil-2027:lbr27-leon-bridges",
    "lollapalooza-chile-2027:lcl27-leon-bridges",
    "lollapalooza-argentina-2027:lar27-leon-bridges",
+   "glastonbury-2027:glasto27-leon-bridges",
    "acl-2015:d1:honda:1600:leon-bridges",
    "acl-2015:d4:honda:1600:leon-bridges",
    "acl-2024:d1:american-express:1830:leon-bridges",
@@ -301523,11 +301880,14 @@
  {
   "key": "lianne-la-havas",
   "name": "Lianne La Havas",
-  "aliases": [],
+  "aliases": [
+   "LIANNE LA HAVAS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-lianne-la-havas",
    "lollapalooza-2013:d3:lake-shore:1500:lianne-la-havas",
    "sziget-2018:d4:dan-panaitescu-main-stage:1745:lianne-la-havas"
   ],
@@ -303124,6 +303484,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-lily-allen",
    "acl-2018:d4:miller-lite:1635:lily-allen",
    "governors-ball-2019:d3:govballnyc-stage:1910:lily-allen"
   ],
@@ -305230,6 +305591,7 @@
   "projects": [],
   "billings": [
    "lollapalooza-2026:lo22",
+   "glastonbury-2027:glasto27-little-simz",
    "acl-2023:d1:t-mobile:1710:little-simz",
    "acl-2023:d6:t-mobile:1715:little-simz",
    "coachella-2019:d2:gobi:2300:little-simz",
@@ -307348,6 +307710,7 @@
    "primavera-sound-2027:pv27-lola-young",
    "sziget-2027:sz27-lola-young",
    "lollapalooza-argentina-2027:lar27-lola-young",
+   "glastonbury-2027:glasto27-lola-young",
    "acl-2024:d2:american-express:1420:lola-young",
    "acl-2024:d5:american-express:1420:lola-young",
    "coachella-2025:d1:mojave:1650:lola-young",
@@ -311194,6 +311557,7 @@
   "projects": [],
   "billings": [
    "iii-points-2026:iiip-loukeman",
+   "crssd-spring-2027:crssds27-loukeman",
    "portola-2025:d1:pier-stage:1340:loukeman",
    "primavera-sound-2026:d2:cupra-pulse:2200:loukeman"
   ],
@@ -311577,6 +311941,21 @@
   ],
   "firstSeen": "2010-06-24",
   "lastSeen": "2010-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lovehead",
+  "name": "lovehead",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-lovehead"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -313597,6 +313976,7 @@
   "billings": [
    "edc-lv-2026:n11",
    "edc-mexico-2027:edcmx27-luciano",
+   "crssd-spring-2027:crssds27-luciano",
    "arc-2021:d1:expansions:2030:luciano",
    "arc-2025:d3:expansions:1900:luciano-b2b-ricardo-villalobos",
    "awakenings-2010:d1:w-air:1700:luciano",
@@ -318420,6 +318800,7 @@
    "time-warp-2027:tw27-kevin-de-vries-b2b-maceo-plex",
    "tomorrowland-winter-2027:tmlw27-maceo-plex",
    "awakenings-2027:awk27-maceo-plex",
+   "crssd-spring-2027:crssds27-maceo-plex",
    "awakenings-2014:d2:area-v-carl-cox-and-friends:1915:maceo-plex",
    "awakenings-2015:d2:area-v-drumcode:1930:maceo-plex",
    "awakenings-2016:d1:area-x:1900:maceo-plex",
@@ -321520,6 +321901,7 @@
   "billings": [
    "untold-2027:untold27-mahmut-orhan",
    "sziget-2027:sz27-mahmut-orhan",
+   "crssd-spring-2027:crssds27-mahmut-orhan",
    "coachella-2024:d2:yuma:1500:mahmut-orhan",
    "coachella-2024:d5:yuma:1500:mahmut-orhan",
    "coachella-2026:d2:yuma:1615:mahmut-orhan",
@@ -324008,11 +324390,14 @@
  {
   "key": "mandidextrous",
   "name": "Mandidextrous",
-  "aliases": [],
+  "aliases": [
+   "MANDIDEXTROUS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-mandidextrous",
    "creamfields-2026:d3:sub-aural:0300:ivy-b2b-mandidextrous",
    "tomorrowland-2022:d5:cage:2200:mandidextrous"
   ],
@@ -326281,6 +326666,7 @@
   ],
   "billings": [
    "awakenings-2027:awk27-ben-klock-and-marcel-dettmann",
+   "crssd-spring-2027:crssds27-ellen-allien-b2b-marcel-dettmann",
    "awakenings-2010:d1:y:1515:ben-klock-and-marcel-dettmann",
    "awakenings-2011:d1:x:1700:ben-klock-and-marcel-dettmann",
    "awakenings-2013:d1:area-y:2100:ben-klock-and-marcel-dettmann",
@@ -328860,6 +329246,21 @@
   "links": []
  },
  {
+  "key": "marita",
+  "name": "Marita",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-marita"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "maritime",
   "name": "Maritime",
   "aliases": [],
@@ -328933,6 +329334,21 @@
   ],
   "firstSeen": "2017-08-05",
   "lastSeen": "2024-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "mariybu",
+  "name": "Mariybu",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-mariybu"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -333129,12 +333545,15 @@
  {
   "key": "massive-attack",
   "name": "Massive Attack",
-  "aliases": [],
+  "aliases": [
+   "MASSIVE ATTACK"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "primavera-sound-2027:pv27-massive-attack",
+   "glastonbury-2027:glasto27-massive-attack",
    "primavera-sound-2026:d1:estrella-damm:2205:massive-attack",
    "sonar-2014:d3:sonarclub:2245:massive-attack"
   ],
@@ -334266,12 +334685,14 @@
   "key": "matrix-and-futurebound",
   "name": "Matrix & Futurebound",
   "aliases": [
+   "MATRIX & FUTUREBOUND",
    "Matrix and Futurebound"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-matrix-and-futurebound",
    "beyond-wonderland-socal-2013:d1:chess-village:1800:matrix-and-futurebound",
    "creamfields-2019:d3:sub-aural:2100:matrix-and-futurebound",
    "das-energi-2022:d1:synergy-station:0030:matrix-and-futurebound",
@@ -334322,6 +334743,7 @@
   ],
   "billings": [
    "countdown-nye-2026:cdny-matroda",
+   "crssd-spring-2027:crssds27-matroda",
    "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:2330:matroda",
    "beyond-wonderland-gorge-2026:d1:caterpillar-s-garden:2330:matroda",
    "beyond-wonderland-socal-2022:d1:queen-s-domain:1945:matroda",
@@ -336177,6 +336599,7 @@
    "arc-2026:arc-max-dean-b2b-luke-dean-expansions-d1",
    "decadence-arizona-2026:daz-max-dean-b2b-luke-dean",
    "awakenings-2027:awk27-max-dean-and-seth-troxler",
+   "crssd-spring-2027:crssds27-max-dean",
    "arc-2025:d1:elrow:1900:max-dean-b2b-luke-dean",
    "creamfields-2024:d4:zenless-stage:1900:max-dean",
    "creamfields-2025:d4:apex:1400:max-dean",
@@ -338709,6 +339132,7 @@
    "hard-summer-2026:hs2-mcr-t",
    "arc-2026:arc-mcr-t-area909-d3",
    "ultra-miami-2027:ultra27-mcr-t-b2b-salome",
+   "lollapalooza-berlin-2027:lolber27-mcr-t",
    "crssd-fall-2025:d1:city:1645:dj-gigola-b2b-mcr-t",
    "edc-las-vegas-2025:d2:bionic-jungle:0315:mcr-t",
    "electric-forest-2026:d1:honeycomb:0030:mcr-t",
@@ -339799,7 +340223,8 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "sziget-2027:sz27-meek"
+   "sziget-2027:sz27-meek",
+   "lollapalooza-berlin-2027:lolber27-meek"
   ],
   "firstSeen": "2027-08-10",
   "lastSeen": "2027-08-10",
@@ -340778,7 +341203,8 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-mexico-2027:edcmx27-mella-dee"
+   "edc-mexico-2027:edcmx27-mella-dee",
+   "crssd-spring-2027:crssds27-mella-dee"
   ],
   "firstSeen": "2027-02-20",
   "lastSeen": "2027-02-20",
@@ -342004,6 +342430,21 @@
   ],
   "firstSeen": "2026-05-22",
   "lastSeen": "2026-05-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "merikan",
+  "name": "MERIKAN",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-merikan"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -346810,7 +347251,8 @@
   "billings": [
    "portola-2026:pt1-mike-d-5d",
    "coachella-2027:coa27-mike-d-5d",
-   "lollapalooza-brasil-2027:lbr27-mike-d-5d"
+   "lollapalooza-brasil-2027:lbr27-mike-d-5d",
+   "glastonbury-2027:glasto27-mike-d-5d"
   ],
   "firstSeen": "2026-09-26",
   "lastSeen": "2027-04-09",
@@ -352493,6 +352935,21 @@
   "links": []
  },
  {
+  "key": "mndscp",
+  "name": "MNDSCP",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-mndscp"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mnek",
   "name": "MNEK",
   "aliases": [],
@@ -352707,6 +353164,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-mob-tactics",
    "bass-canyon-2022:d2:hilltop-stage:1710:mob-tactics",
    "countdown-nye-2015:d1:quantum-stage:1800:cyantific-b2b-mob-tactics-b2b-insideinfo",
    "edc-las-vegas-2021:d1:basspod:2115:mob-tactics-b2b-prolix",
@@ -355042,6 +355500,21 @@
   "links": []
  },
  {
+  "key": "monrroe",
+  "name": "MONRROE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-monrroe"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "monrroe-and-duskee",
   "name": "Monrroe & Duskee",
   "aliases": [],
@@ -355880,6 +356353,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-moonchild-sanelly",
    "primavera-sound-2016:d2:nightpro:0300:moonchild-sanelly",
    "primavera-sound-2022:d4:plenitude-fka-pitchfork:0405:moonchild-sanelly",
    "sziget-2018:d6:europe-stage-presented-by-ibis:1630:moonchild-sanelly"
@@ -366063,6 +366537,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-nao",
    "acl-2016:d2:tito-s-handmade-vodka:1715:nao",
    "coachella-2017:d3:gobi:1655:nao",
    "coachella-2017:d6:gobi:1655:nao",
@@ -366119,6 +366594,21 @@
   ],
   "firstSeen": "2026-08-01",
   "lastSeen": "2026-08-01",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "naomi-jon",
+  "name": "Naomi Jon",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-naomi-jon"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -367756,12 +368246,15 @@
  {
   "key": "natty-lou",
   "name": "Natty Lou",
-  "aliases": [],
+  "aliases": [
+   "NATTY LOU"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "forbidden-kingdom-2027:fk27-maylay-b2b-natty-lou",
+   "let-it-roll-2027:lir27-natty-lou",
    "forbidden-kingdom-2026:d1:the-mystic-garden:1545:natty-lou",
    "tomorrowland-2023:d6:cage:1500:natty-lou"
   ],
@@ -369885,6 +370378,21 @@
   "links": []
  },
  {
+  "key": "neonlight",
+  "name": "NEONLIGHT",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-neonlight"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "neophyte",
   "name": "Neophyte",
   "aliases": [
@@ -371884,6 +372392,7 @@
   "projects": [],
   "billings": [
    "arc-2026:arc-nia-archives-b2b-x-club-area909-d3",
+   "glastonbury-2027:glasto27-nia-archives",
    "coachella-2023:d2:sonora:2200:nia-archives",
    "coachella-2023:d5:sonora:2200:nia-archives",
    "edc-orlando-2023:d3:circuit-grounds:1530:nia-archives",
@@ -373820,6 +374329,7 @@
   "projects": [],
   "billings": [
    "arc-2026:arc-nicole-moudaber-b2b-paco-osuna-b2b-dubfire-midway-d2",
+   "crssd-spring-2027:crssds27-dubfire-b2b-nicole-moudaber",
    "arc-2021:d1:the-grid:1845:nicole-moudaber",
    "arc-2025:d1:expansions:1900:nicole-moudaber-b2b-anfisa-letyego",
    "awakenings-2012:d1:c:1730:nicole-moudaber",
@@ -378179,6 +378689,7 @@
   "projects": [],
   "billings": [
    "acl-2026:au25",
+   "crssd-spring-2027:crssds27-noga-erez",
    "acl-2021:d3:vrbo:1345:noga-erez",
    "acl-2021:d6:vrbo:1345:noga-erez",
    "coachella-2026:d2:gobi:1405:noga-erez",
@@ -378575,11 +379086,14 @@
  {
   "key": "noisia",
   "name": "Noisia",
-  "aliases": [],
+  "aliases": [
+   "NOISIA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-noisia",
    "beyond-wonderland-socal-2010:d1:chess-village:0200:noisia",
    "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:2300:noisia",
    "countdown-nye-2017:d2:continuum-stage:2300:noisia",
@@ -378601,7 +379115,7 @@
    "untold-2018:d2:alchemy-by-absolut:0020:noisia-dj-set"
   ],
   "firstSeen": "2010-03-20",
-  "lastSeen": "2021-10-29",
+  "lastSeen": "2027-08-07",
   "photo": null,
   "links": []
  },
@@ -384818,6 +385332,21 @@
   "links": []
  },
  {
+  "key": "ohkay",
+  "name": "OHKAY",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-ohkay"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "oi-va-voi",
   "name": "Oi Va Voi",
   "aliases": [],
@@ -390571,6 +391100,7 @@
   "billings": [
    "edc-mexico-2027:edcmx27-otta-b2b-spfdj",
    "awakenings-2027:awk27-otta",
+   "crssd-spring-2027:crssds27-tta",
    "awakenings-2025:d3:area-a:1630:otta",
    "awakenings-2026:d3:area-a:1930:tta",
    "beyond-wonderland-socal-2026:d2:the-looking-glass:1830:bad-boombox-b2b-tta",
@@ -392009,6 +392539,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-pa69",
    "electric-love-2026:d2:starclub:0100:pa69",
    "parookaville-2025:d2:brainwash:2315:pa69"
   ],
@@ -398743,6 +399274,21 @@
   ],
   "firstSeen": "2026-08-14",
   "lastSeen": "2026-08-14",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "paula-hartmann",
+  "name": "Paula Hartmann",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-paula-hartmann"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -406865,11 +407411,14 @@
  {
   "key": "pirapus",
   "name": "Pirapus",
-  "aliases": [],
+  "aliases": [
+   "PIRAPUS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-pirapus",
    "tomorrowland-2025:d1:the-rose-garden:1715:pirapus"
   ],
   "firstSeen": "2025-07-18",
@@ -411781,6 +412330,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-primal-scream",
    "primavera-sound-2019:d4:primavera:0015:primal-scream"
   ],
   "firstSeen": "2019-06-01",
@@ -412830,6 +413380,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-prolix",
    "edc-las-vegas-2014:d2:basspod:2000:prolix",
    "edc-las-vegas-2017:d2:basspod:2015:phace-b2b-rockwell-b2b-prolix",
    "edc-las-vegas-2021:d1:basspod:2115:mob-tactics-b2b-prolix",
@@ -413089,6 +413640,7 @@
    "arc-2026:arc-prospa-expansions-d1",
    "creamfields-2027:cream27-prospa",
    "primavera-sound-2027:pv27-prospa",
+   "glastonbury-2027:glasto27-josh-baker-b2b-kettama-b2b-prospa",
    "coachella-2026:d1:yuma:1915:prospa",
    "coachella-2026:d4:yuma:1930:prospa",
    "creamfields-2017:d2:nation:2000:prospa",
@@ -413447,6 +413999,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-prunk",
    "awakenings-2012:d1:b:1100:prunk",
    "awakenings-2016:d2:area-a:1200:prunk",
    "awakenings-2018:d1:area-c:1200:prunk-b2b-chris-stussy",
@@ -415518,11 +416071,14 @@
  {
   "key": "pythius",
   "name": "Pythius",
-  "aliases": [],
+  "aliases": [
+   "PYTHIUS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-pythius",
    "defqon1-2025:d2:pink:1830:pythius"
   ],
   "firstSeen": "2025-06-27",
@@ -418131,7 +418687,8 @@
   "billings": [
    "acl-2026:af10",
    "governors-ball-2026:go22",
-   "sziget-2027:sz27-radio-free-alice"
+   "sziget-2027:sz27-radio-free-alice",
+   "lollapalooza-berlin-2027:lolber27-radio-free-alice"
   ],
   "firstSeen": "2026-06-06",
   "lastSeen": "2027-08-14",
@@ -420514,6 +421071,7 @@
    "countdown-nye-2026:cdny-ranger-trucco",
    "groove-cruise-2027:gc-ranger-trucco",
    "edc-mexico-2027:edcmx27-ranger-trucco",
+   "crssd-spring-2027:crssds27-ranger-trucco",
    "arc-2025:d2:expansions:1600:ranger-trucco",
    "beyond-wonderland-socal-2026:d1:the-sea-of-wonder:1950:ranger-trucco",
    "edc-las-vegas-2024:d3:bionic-jungle:2300:ranger-trucco",
@@ -430853,6 +431411,21 @@
   "links": []
  },
  {
+  "key": "riona",
+  "name": "RIONA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-berlin-2027:lolber27-riona"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "riordan",
   "name": "Riordan",
   "aliases": [
@@ -430864,6 +431437,7 @@
   "billings": [
    "lollapalooza-2026:lo155",
    "awakenings-2027:awk27-riordan",
+   "crssd-spring-2027:crssds27-riordan",
    "arc-2024:d2:elrow:1500:riordan",
    "arc-2025:d3:expansions:1600:riordan-b2b-obskur",
    "coachella-2026:d2:yuma:1500:riordan",
@@ -432673,6 +433247,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-robbie-williams",
    "untold-2019:d4:mainstage:2130:robbie-williams"
   ],
   "firstSeen": "2019-08-04",
@@ -433562,6 +434137,7 @@
    "portola-2026:pt1-robyn",
    "coachella-2027:coa27-robyn",
    "primavera-sound-2027:pv27-robyn",
+   "glastonbury-2027:glasto27-robyn",
    "acl-2019:d6:honda:2000:robyn",
    "coachella-2011:d1:mojave:2250:robyn",
    "governors-ball-2016:d1:honda-stage:2115:robyn",
@@ -438226,6 +438802,7 @@
    "edc-thailand-2026:edcth-roz",
    "ultra-miami-2027:ultra27-roz",
    "veld-2027:veld27-roz",
+   "crssd-spring-2027:crssds27-rz",
    "coachella-2026:d3:sonora:1840:r-z",
    "coachella-2026:d6:sonora:1840:r-z",
    "edc-mexico-2025:d3:dos-equis-stage:1800:r-z",
@@ -443281,6 +443858,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-saint-etienne",
    "primavera-sound-2012:d3:escenario-san-miguel:2300:saint-etienne",
    "primavera-sound-2017:d1:primavera-concierto-gratuito:2200:saint-etienne"
   ],
@@ -443338,6 +443916,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-saint-levant",
    "coachella-2024:d2:gobi:2115:saint-levant",
    "coachella-2024:d5:gobi:2115:saint-levant",
    "governors-ball-2024:d3:gopuff:1440:saint-levant",
@@ -444551,6 +445130,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-sam-fender",
    "coachella-2025:d2:mojave:1755:sam-fender",
    "coachella-2025:d5:mojave:1755:sam-fender",
    "lollapalooza-2019:d3:bud-light:untimed:sam-fender",
@@ -445559,6 +446139,7 @@
    "lollapalooza-chile-2027:lcl27-sammy-virji",
    "creamfields-2027:cream27-sammy-virji",
    "lollapalooza-argentina-2027:lar27-sammy-virji",
+   "glastonbury-2027:glasto27-sammy-virji",
    "acl-2025:d2:miller-lite:1915:sammy-virji",
    "arc-2024:d2:the-grid:1600:sammy-virji",
    "coachella-2025:d3:sahara:1800:sammy-virji",
@@ -454921,6 +455502,7 @@
    "time-warp-2027:tw27-mischluft-b2b-serafina",
    "tomorrowland-winter-2027:tmlw27-serafina-d4",
    "tomorrowland-winter-2027:tmlw27-serafina-d5",
+   "lollapalooza-berlin-2027:lolber27-serafina",
    "awakenings-2026:d1:area-a:1830:serafina",
    "creamfields-2026:d4:teletech-arena:1200:serafina-b2b-fumi",
    "edc-mexico-2026:d3:bionicjungle:2100:fumi-b2b-serafina",
@@ -462103,14 +462685,17 @@
  {
   "key": "sienna-spiro",
   "name": "Sienna Spiro",
-  "aliases": [],
+  "aliases": [
+   "SIENNA SPIRO"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "acl-2026:af12",
    "lollapalooza-2026:lo129",
-   "outside-lands-2026:os65"
+   "outside-lands-2026:os65",
+   "glastonbury-2027:glasto27-sienna-spiro"
   ],
   "firstSeen": "2026-08-01",
   "lastSeen": "2026-10-09",
@@ -464936,6 +465521,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-sistek",
    "groove-cruise-2026:d4:studio-b:2130:sistek",
    "lollapalooza-chile-2019:d1:perry-s-stage-by-vtr:1300:sistek",
    "tomorrowland-2025:d5:melodia-by-corona:2100:sistek",
@@ -467045,13 +467631,16 @@
  {
   "key": "skye-newman",
   "name": "Skye Newman",
-  "aliases": [],
+  "aliases": [
+   "SKYE NEWMAN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "acl-2026:as36",
-   "lollapalooza-2026:lo77"
+   "lollapalooza-2026:lo77",
+   "glastonbury-2027:glasto27-skye-newman"
   ],
   "firstSeen": "2026-07-31",
   "lastSeen": "2026-10-03",
@@ -471374,6 +471963,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-sofia-kourtesis-b2b-anish-kumar",
    "lightning-in-a-bottle-2025:d3:woogie:1800:sofia-kourtesis",
    "outside-lands-2024:d2:soma:1725:sofia-kourtesis",
    "portola-2022:d2:ship-tent:1500:sofia-kourtesis",
@@ -472895,6 +473485,8 @@
    "lollapalooza-brasil-2027:lbr27-sombr",
    "lollapalooza-chile-2027:lcl27-sombr",
    "lollapalooza-argentina-2027:lar27-sombr",
+   "glastonbury-2027:glasto27-sombr",
+   "lollapalooza-berlin-2027:lolber27-sombr",
    "bottlerock-2026:d3:prudential-stage:1815:sombr",
    "coachella-2026:d2:outdoor:1905:sombr",
    "coachella-2026:d5:outdoor:1905:sombr",
@@ -474170,7 +474762,8 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "primavera-sound-2027:pv27-sophia-stel"
+   "primavera-sound-2027:pv27-sophia-stel",
+   "crssd-spring-2027:crssds27-sophia-stel"
   ],
   "firstSeen": "2027-06-03",
   "lastSeen": "2027-06-03",
@@ -474468,6 +475061,7 @@
    "iii-points-2026:iiip-sosa",
    "escape-halloween-2026:esc-joseph-capriati-b2b-sosa-d1",
    "decadence-arizona-2026:daz-sosa",
+   "crssd-spring-2027:crssds27-sosa",
    "arc-2025:d2:elrow:1730:sosa-b2b-classmatic",
    "beyond-wonderland-socal-2024:d1:the-sea-of-wonder:2245:kyle-walker-b2b-sosa",
    "coachella-2026:d2:yuma:1845:sosa",
@@ -479329,6 +479923,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-ssio",
    "world-club-dome-2026:d3:outdoor-mainstage:2000:ssio"
   ],
   "firstSeen": "2026-06-07",
@@ -484811,13 +485406,16 @@
  {
   "key": "strawbry",
   "name": "Strawbry",
-  "aliases": [],
+  "aliases": [
+   "STRAWBRY"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "hard-summer-2026:hs2-strawbry",
-   "electric-forest-2027:ef27-strawbry"
+   "electric-forest-2027:ef27-strawbry",
+   "crssd-spring-2027:crssds27-strawbry"
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2027-06-24",
@@ -485873,6 +486471,7 @@
   ],
   "billings": [
    "edc-lv-2026:k12",
+   "let-it-roll-2027:lir27-sub-focus",
    "arc-2025:d3:area-909:1900:sub-focus",
    "beyond-wonderland-gorge-2026:d1:queen-s-valley:2130:sub-focus",
    "beyond-wonderland-socal-2010:d1:chess-village:0000:sub-focus",
@@ -485913,7 +486512,7 @@
    "ultra-miami-2018:d3:ultra-worldwide:1900:sub-focus-dj-set"
   ],
   "firstSeen": "2010-03-20",
-  "lastSeen": "2026-08-15",
+  "lastSeen": "2027-08-06",
   "photo": null,
   "links": []
  },
@@ -490981,6 +491580,7 @@
   "projects": [],
   "billings": [
    "time-warp-2027:tw27-sven-vath",
+   "crssd-spring-2027:crssds27-sven-vath",
    "arc-2024:d1:the-grid:1700:sven-vath",
    "awakenings-2013:d1:area-v-open-air:1730:sven-vath",
    "awakenings-2014:d1:area-v:1730:sven-vath",
@@ -493553,12 +494153,14 @@
   "key": "t-and-sugah",
   "name": "T & Sugah",
   "aliases": [
+   "T & SUGAH",
    "T&Sugah"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-t-and-sugah",
    "defqon1-2025:d2:pink:1700:t-and-sugah",
    "tomorrowland-2018:d3:arch:1400:radar-records-soundsystem-ft-nct-b2b-t-and-sugah",
    "tomorrowland-2025:d1:the-rose-garden:1915:t-and-sugah"
@@ -497186,6 +497788,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-tc",
    "countdown-nye-2015:d1:quantum-stage:2200:metrik-b2b-tc",
    "countdown-nye-2016:d2:quantum:2000:tc",
    "countdown-nye-2019:d1:area-51:1900:metrik-b2b-tc",
@@ -498063,11 +498666,14 @@
  {
   "key": "teddy-killerz",
   "name": "Teddy Killerz",
-  "aliases": [],
+  "aliases": [
+   "TEDDY KILLERZ"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "let-it-roll-2027:lir27-teddy-killerz",
    "bass-canyon-2023:d2:hilltop-stage:1815:teddy-killerz",
    "edc-las-vegas-2016:d1:basspod:2100:audio-b2b-teddy-killerz",
    "lost-lands-2023:d3:raptor-alley:2300:teddy-killerz",
@@ -498125,6 +498731,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-teddy-swims",
    "acl-2024:d2:honda:1610:teddy-swims",
    "acl-2024:d5:honda:1610:teddy-swims",
    "bottlerock-2026:d1:prudential-stage:1815:teddy-swims",
@@ -500346,6 +500953,21 @@
   "links": []
  },
  {
+  "key": "texas",
+  "name": "TEXAS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "glastonbury-2027:glasto27-texas"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "texas-in-july",
   "name": "Texas In July",
   "aliases": [],
@@ -501841,6 +502463,7 @@
    "coachella-2027:coa27-the-avalanches",
    "lollapalooza-brasil-2027:lbr27-the-avalanches",
    "lollapalooza-argentina-2027:lar27-the-avalanches",
+   "glastonbury-2027:glasto27-the-avalanches",
    "coachella-2017:d1:mojave:1845:the-avalanches",
    "coachella-2017:d4:mojave:1835:the-avalanches",
    "coachella-2022:d1:gobi:2125:the-avalanches",
@@ -512784,6 +513407,7 @@
    "lollapalooza-brasil-2027:lbr27-the-neighbourhood",
    "lollapalooza-chile-2027:lcl27-the-neighbourhood",
    "lollapalooza-argentina-2027:lar27-the-neighbourhood",
+   "lollapalooza-berlin-2027:lolber27-the-neighbourhood",
    "coachella-2018:d1:coachella-stage:1750:the-neighbourhood",
    "coachella-2018:d4:coachella-stage:1750:the-neighbourhood",
    "lollapalooza-2013:d1:petrillo:1200:the-neighbourhood",
@@ -517751,6 +518375,21 @@
   "links": []
  },
  {
+  "key": "the-streets",
+  "name": "THE STREETS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "glastonbury-2027:glasto27-the-streets"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "the-strike",
   "name": "The Strike",
   "aliases": [
@@ -517882,6 +518521,7 @@
   "projects": [],
   "billings": [
    "outside-lands-2026:os56",
+   "lollapalooza-berlin-2027:lolber27-the-strokes",
    "acl-2015:d3:samsung:2030:the-strokes",
    "acl-2025:d2:t-mobile:2015:the-strokes",
    "acl-2025:d5:t-mobile:2015:the-strokes",
@@ -519719,6 +520359,7 @@
   "projects": [],
   "billings": [
    "acl-2026:au38",
+   "glastonbury-2027:glasto27-the-war-on-drugs",
    "acl-2012:d1:bud-light:1430:the-war-on-drugs",
    "acl-2022:d2:t-mobile:1915:the-war-on-drugs",
    "acl-2022:d5:t-mobile:1910:the-war-on-drugs",
@@ -520293,12 +520934,15 @@
  {
   "key": "the-womack-sisters",
   "name": "The Womack Sisters",
-  "aliases": [],
+  "aliases": [
+   "THE WOMACK SISTERS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "coachella-2027:coa27-the-womack-sisters"
+   "coachella-2027:coa27-the-womack-sisters",
+   "glastonbury-2027:glasto27-the-womack-sisters"
   ],
   "firstSeen": "2027-04-09",
   "lastSeen": "2027-04-09",
@@ -520401,8 +521045,8 @@
   "key": "the-xx",
   "name": "The xx",
   "aliases": [
-   "The XX",
-   "THE XX"
+   "THE XX",
+   "The XX"
   ],
   "kind": "performer",
   "parents": [],
@@ -520411,6 +521055,7 @@
    "acl-2026:au07",
    "lollapalooza-2026:lo151",
    "outside-lands-2026:os62",
+   "glastonbury-2027:glasto27-the-xx",
    "acl-2017:d1:honda:2015:the-xx",
    "acl-2017:d4:honda:untimed:the-xx",
    "coachella-2010:d2:outdoor:1825:the-xx",
@@ -520754,6 +521399,7 @@
   "projects": [],
   "billings": [
    "governors-ball-2026:go37",
+   "glastonbury-2027:glasto27-thee-sacred-souls",
    "acl-2023:d1:honda:1425:thee-sacred-souls",
    "acl-2023:d4:honda:1425:thee-sacred-souls",
    "bumbershoot-2024:d2:fountain:2200:thee-sacred-souls",
@@ -523066,6 +523712,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-thundercat",
    "acl-2012:d3:zilker-stage:1615:thundercat",
    "acl-2017:d2:tito-s-handmade-vodka:1600:thundercat",
    "coachella-2012:d3:gobi:1720:thundercat",
@@ -525244,6 +525891,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-tinariwen",
    "lollapalooza-chile-2015:d2:no-set-time-found:billed:tinariwen",
    "lollapalooza-chile-2016:d2:itau-stage:1245:tinariwen",
    "primavera-sound-2013:d2:ray-ban:2245:tinariwen"
@@ -527967,6 +528615,21 @@
   ],
   "firstSeen": "2024-12-28",
   "lastSeen": "2024-12-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tom-finster",
+  "name": "TOM FINSTER",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-tom-finster"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -530808,6 +531471,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "crssd-spring-2027:crssds27-toro-y-moi",
    "acl-2013:d3:bud-light:1700:toro-y-moi",
    "bumbershoot-2011:d2:fountain-lawn:2030:toro-y-moi",
    "coachella-2015:d2:mojave:1620:toro-y-moi",
@@ -540501,6 +541165,7 @@
    "hard-summer-2026:hs2-underscores",
    "coachella-2027:coa27-underscores",
    "primavera-sound-2027:pv27-underscores",
+   "glastonbury-2027:glasto27-underscores",
    "coachella-2025:d2:sonora:1700:underscores",
    "coachella-2025:d5:sonora:1700:underscores",
    "electric-forest-2022:d4:sherwood-court:1645:underscores",
@@ -540558,6 +541223,7 @@
    "iii-points-2026:iiip-underworld",
    "arc-2026:arc-underworld-grid-d3",
    "coachella-2027:coa27-underworld",
+   "glastonbury-2027:glasto27-underworld",
    "coachella-2016:d1:sahara:1935:underworld",
    "coachella-2016:d4:sahara:1935:underworld",
    "coachella-2023:d2:mojave:2105:underworld",
@@ -546902,6 +547568,21 @@
   "links": []
  },
  {
+  "key": "vici",
+  "name": "VICI",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-vici"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "vicious",
   "name": "Vicious",
   "aliases": [],
@@ -547984,7 +548665,8 @@
    "acl-2026:au39",
    "governors-ball-2026:go33",
    "coachella-2027:coa27-villanelle",
-   "sziget-2027:sz27-villanelle"
+   "sziget-2027:sz27-villanelle",
+   "lollapalooza-berlin-2027:lolber27-villanelle"
   ],
   "firstSeen": "2026-06-06",
   "lastSeen": "2027-08-12",
@@ -556238,12 +556920,15 @@
  {
   "key": "westside-cowboy",
   "name": "Westside Cowboy",
-  "aliases": [],
+  "aliases": [
+   "WESTSIDE COWBOY"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "primavera-sound-2027:pv27-westside-cowboy"
+   "primavera-sound-2027:pv27-westside-cowboy",
+   "glastonbury-2027:glasto27-westside-cowboy"
   ],
   "firstSeen": "2027-06-03",
   "lastSeen": "2027-06-03",
@@ -557115,6 +557800,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-berlin-2027:lolber27-white-lies",
    "coachella-2014:d2:gobi:1435:white-lies",
    "coachella-2014:d5:gobi:1435:white-lies",
    "lollapalooza-2011:d1:music-unlimited:1600:white-lies",
@@ -562308,13 +562994,16 @@
  {
   "key": "wunderhorse",
   "name": "Wunderhorse",
-  "aliases": [],
+  "aliases": [
+   "WUNDERHORSE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "lollapalooza-2026:lo162",
-   "outside-lands-2026:os64"
+   "outside-lands-2026:os64",
+   "glastonbury-2027:glasto27-wunderhorse"
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2026-08-08",
@@ -567306,11 +567995,14 @@
  {
   "key": "young-fathers",
   "name": "Young Fathers",
-  "aliases": [],
+  "aliases": [
+   "YOUNG FATHERS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "glastonbury-2027:glasto27-young-fathers",
    "coachella-2016:d3:outdoor:1350:young-fathers",
    "coachella-2016:d6:outdoor:1350:young-fathers",
    "coachella-2024:d2:gobi:1510:young-fathers",
@@ -567660,6 +568352,21 @@
   ],
   "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "youphoria",
+  "name": "YOUPHORIA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-youphoria"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
@@ -572055,6 +572762,21 @@
   ],
   "firstSeen": "2026-01-10",
   "lastSeen": "2026-01-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "zombie-cats",
+  "name": "ZOMBIE CATS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "let-it-roll-2027:lir27-zombie-cats"
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
   "photo": null,
   "links": []
  },
