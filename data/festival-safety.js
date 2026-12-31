@@ -61,6 +61,7 @@ window.PLURSKY_FESTIVAL_SAFETY = Object.freeze({
  "lollapalooza-india": {"kind": "safety", "url": "https://lollaindia.com/festival-ready", "proof": "Health, Safety & Security"},
  "lost-in-dreams": {"kind": "guide", "url": "https://www.lostindreamsfestival.com/guide/hours-and-info/", "proof": "Hours & Info"},
  "lost-lands": {"kind": "guide", "url": "https://www.lostlandsfestival.com/faq/", "proof": "Lost Lands"},
+ "m3f": {"kind": "guide", "url": "https://www.m3ffest.com/faqs", "proof": "Water stations"},
  "medusa": {"kind": "guide", "url": "https://www.medusasunbeach.com/faqs", "proof": "River Town Resort"},
  "movement": {"kind": "safety", "url": "https://movementfestival.com/help/public-safety", "proof": "medical tent"},
  "mysteryland": {"kind": "guide", "url": "https://www.mysteryland.nl/info", "proof": "Mysteryland"},
