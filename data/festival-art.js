@@ -211,9 +211,9 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
   "lights-all-night-2026": {
     tile: "festival-art/tiles/lights-all-night-2026.webp", card: "festival-art/lights-all-night-2026.webp", width: 168, height: 168,
     kind: "photo", sourcePage: "https://lightsallnight.com/",
-    assetUrl: "https://2026-lightsallnight-com.imgix.net/2026/07/59bcc742-raqkvccdfm-photo-2025-lan2025_experience_sierrapotts_02232004447.jpg",
-    credit: "LAN 2025 main stage lasers over the crowd, file credit Sierra Potts", retrieved: "2026-12-29",
-    license: "Official source; reuse terms not granted. Interim art, picked 2026-12-29 when Jake asked for a real photo of every festival.",
+    assetUrl: "https://2026-lightsallnight-com.imgix.net/2026/07/dbd4a885-xytz9dtird-photo-2025-lan2025_experience_tylerhill_224222-8683.jpg",
+    credit: "LAN 2025, the lit LAN letters under green lasers, file credit Tyler Hill", retrieved: "2026-12-31",
+    license: "Official source; reuse terms not granted. Interim art, picked by Jake 2026-12-31.",
   },
   "decadence-arizona-2026": {
     tile: "festival-art/tiles/decadence-arizona-2026.webp", card: "festival-art/decadence-arizona-2026.webp", width: 168, height: 168,
