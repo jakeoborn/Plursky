@@ -48,6 +48,7 @@ window.PLURSKY_FESTIVAL_SAFETY = Object.freeze({
  "forbidden-kingdom": {"kind": "safety", "url": "https://www.forbiddenkingdomfestival.com/guide/amenities-services/", "proof": "Safety & Medical"},
  "fvded": {"kind": "none", "note": "Home page and tickets only."},
  "glastonbury": {"kind": "safety", "url": "https://www.glastonburyfestivals.co.uk/info/", "proof": "Medical and First Aid"},
+ "jazz-fest": {"kind": "safety", "url": "https://www.nojazzfest.com/health-safety/", "proof": "medical tent"},
  "governors-ball": {"kind": "safety", "url": "https://help.govball.com/article/571-health-safety-security", "proof": "medical emergency"},
  "groove-cruise": {"kind": "guide", "url": "https://www.groovecruise.com/groove-cruise", "proof": "medical center"},
  "hard-summer": {"kind": "safety", "url": "https://www.hardsummer.com/info/health-wellness/", "proof": "Medical Staff", "ground": true},

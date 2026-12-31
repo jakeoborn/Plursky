@@ -87,6 +87,7 @@ const LOCAL = [
   `./data/festivals/veld-2027.js?v=${APP_VER}`,
   `./data/festivals/crssd-spring-2027.js?v=${APP_VER}`,
   `./data/festivals/glastonbury-2027.js?v=${APP_VER}`,
+  `./data/festivals/jazz-fest-2027.js?v=${APP_VER}`,
   `./data/festivals/lollapalooza-berlin-2027.js?v=${APP_VER}`,
   `./data/festivals/let-it-roll-2027.js?v=${APP_VER}`,
   `./data/festivals/m3f-2027.js?v=${APP_VER}`,
