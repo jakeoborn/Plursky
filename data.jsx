@@ -653,34 +653,6 @@ const FESTIVALS_REGISTRY = [
     region:    "Asia",
   },
   {
-    // ── Breakaway Tampa 2027 — Tampa, FL ──
-    // Added 2026-12-31 as a gated preview. SOURCE breakawayfestival.com/2027-season,
-    // read 2026-12-31: "April 16-17 · Tampa · Chris Lake, David Guetta, Odd Mob,
-    // Sammy Virji, & More!", and the tour poster on the same page prints "TAMPA
-    // 04-16-17 TAMPA, FL". LINEUP NOT LOADED: the page names four acts "& More!"
-    // and the full Tampa poster was not found on the official site; no 2026
-    // lineup is reused. The venue is not named on the official pages read, so
-    // only the city is given. Age 18+ (breakawayfestival.com/general-faq).
-    config: {
-      id:        "breakaway-tampa-2027",
-      officialEvent: { website: "https://breakawayfestival.com/2027-season", tickets: "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7", observedAt: "2026-12-31" },
-      name:      "Breakaway Tampa 2027",
-      shortName: "Breakaway Tampa",
-      brand:     "Breakaway",
-      tagline:   "Breakaway's 2027 tour opens in Tampa",
-      location:  "Tampa, FL",
-      locationShort: "Tampa",
-      dates:     "Apr 16–17, 2027",
-      year:      2027,
-      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://breakawayfestival.com/2027-season", observedAt: "2026-12-31" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#38bdf8",
-    emoji:     "🎟️",
-    region:    "North America",
-  },
-  {
     // ── Rolling Loud Florida 2027 — Camping World Stadium, Orlando FL ──
     // Added 2026-12-31 as a gated preview. SOURCE florida.rollingloud.com, read
     // 2026-12-31: the page title is "Rolling Loud Florida | May 7-9, 2027 |

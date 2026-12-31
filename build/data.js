@@ -672,35 +672,6 @@ var FESTIVALS_REGISTRY = [{
   region: "Asia"
 }, {
   config: {
-    id: "breakaway-tampa-2027",
-    officialEvent: {
-      website: "https://breakawayfestival.com/2027-season",
-      tickets: "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7",
-      observedAt: "2026-12-31"
-    },
-    name: "Breakaway Tampa 2027",
-    shortName: "Breakaway Tampa",
-    brand: "Breakaway",
-    tagline: "Breakaway's 2027 tour opens in Tampa",
-    location: "Tampa, FL",
-    locationShort: "Tampa",
-    dates: "Apr 16–17, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://breakawayfestival.com/2027-season",
-        observedAt: "2026-12-31"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#38bdf8",
-  emoji: "🎟️",
-  region: "North America"
-}, {
-  config: {
     id: "rolling-loud-florida-2027",
     officialEvent: {
       website: "https://florida.rollingloud.com/",

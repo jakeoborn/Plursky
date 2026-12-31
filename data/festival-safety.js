@@ -23,7 +23,6 @@ window.PLURSKY_FESTIVAL_SAFETY = Object.freeze({
  "beyond-wonderland-socal": {"kind": "safety", "url": "https://socal.beyondwonderland.com/guide/health/", "proof": "Medical Staff", "ground": true},
  "boom-festival": {"kind": "safety", "url": "https://www.boomfestival.org/boom-guide/health-safety", "proof": "Boom Medical Services"},
  "bottlerock": {"kind": "safety", "url": "https://www.bottlerocknapavalley.com/info/", "proof": "First Aid locations"},
- "breakaway-tampa": {"kind": "guide", "url": "https://breakawayfestival.com/general-faq", "proof": "age restrictions"},
  "bumbershoot": {"kind": "safety", "url": "https://bumbershoot.com/frequently-asked-questions", "proof": "Emergency Medical Services"},
  "coachella": {"kind": "safety", "url": "https://www.coachella.com/health-safety", "lands": "https://www.coachella.com/faq/", "proof": "medical tent"},
  "countdown-nye": {"kind": "guide", "url": "https://countdownnye.com/guide/hours-and-info/", "proof": "Hours & Info"},
