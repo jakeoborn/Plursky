@@ -2,7 +2,7 @@
 // GLASTONBURY FESTIVAL 2027 — Worthy Farm · Pilton, Somerset, UK
 // Wed Jun 23 – Sun Jun 27, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// GATED (available: false). New on Plursky. The billings are official;
+// OPEN in the app since 2026-12-31 on Jake's word (main chat, Dec 30 11:05 PM CT). Was gated: New on Plursky. The billings are official;
 // days, stages, set times and hours are NOT published and none are invented
 // below. Switching it on in the app is a flip: its own PR, on Jake's word
 // (AGENTS.md "Festival flips").
@@ -140,6 +140,6 @@
   window.PLURSKY_FESTIVALS["glastonbury-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
     // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#34d399", emoji: "🌳", region: "Europe" },
+    registry: { available: true, scheduleTBA: true, accent: "#34d399", emoji: "🌳", region: "Europe" },
   };
 })();

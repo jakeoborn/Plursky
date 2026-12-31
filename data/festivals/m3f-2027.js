@@ -2,7 +2,7 @@
 // M3F 2027 — Steele Indian School Park · Phoenix, AZ
 // Fri Mar 5 – Sat Mar 6, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// GATED (available: false). New festival, first edition on Plursky. The lineup,
+// OPEN in the app since 2026-12-31 on Jake's word (main chat, Dec 30 11:05 PM CT). Was gated: New festival, first edition on Plursky. The lineup,
 // day split, stages and set times below are all official; switching it on in
 // the app is a flip: its own PR, on Jake's word (AGENTS.md "Festival flips").
 //
@@ -201,6 +201,6 @@
   window.PLURSKY_FESTIVALS["m3f-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES, timeEvidence: TIME_EVIDENCE,
     // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#facc15", emoji: "☁️", region: "North America" },
+    registry: { available: true, accent: "#facc15", emoji: "☁️", region: "North America" },
   };
 })();
