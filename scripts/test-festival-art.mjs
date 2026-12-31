@@ -29,7 +29,6 @@ const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 640 * 1024;   // 92 tiles at ~6.9 
 // lots of photos"). A festival allowed the tinted letter tile goes here, with
 // why.
 const FALLBACK = {   // 2026-12-18: FVDED and EDC Orlando 2027 got festival-site art on Jake's pick
-  "jazz-fest-2027": "added 2026-12-31; no photo picked yet (festival-site photo waits on Jake)",
 };
 // Sat Oct 17, 4 pm ET: III Points is live.
 const AT = "2026-10-17T20:00:00Z";
