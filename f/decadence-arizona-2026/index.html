@@ -325,26 +325,6 @@
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
   @media (max-width:640px) { .top nav a.lnk { display:none; } .hero { padding-top:20px; } .hero .go .btn { flex:1 1 140px; padding:0 14px; } }
-  /* climbing now: an earlier slot, then a later one */
-  ul.climb { list-style:none; margin:10px 0 0; padding:0; }
-  ul.climb li { padding:10px 0; border-bottom:1px solid var(--line); font-size:17px; font-weight:600; }
-  ul.climb span { display:grid; grid-template-columns:3.6em minmax(0,1fr); color:var(--text-2); font-size:14px; font-weight:400; overflow-wrap:anywhere; }
-  ul.climb b { font-variant-numeric:tabular-nums; } ul.climb .later b { color:var(--flare); }
-  /* the insider's guide: play button, progress, the words */
-  section.guide .player { display:flex; align-items:center; gap:16px; margin:14px 0 0; padding:14px 16px; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:8px; }
-  section.guide .player[hidden] { display:none; }
-  section.guide .play { flex:0 0 auto; display:inline-flex; align-items:center; gap:10px; min-height:52px; padding:0 20px; border:0; border-radius:4px; background:#F5F3ED; color:#151C1D; font:600 16px/1.2 var(--f-ui); cursor:pointer; }
-  section.guide .play:hover { background:#fff; }
-  section.guide .play svg { width:18px; height:18px; fill:currentColor; }
-  section.guide .play .pause, section.guide .playing .play .start { display:none; }
-  section.guide .playing .play .pause { display:block; }
-  section.guide .seek { flex:1 1 auto; min-width:0; height:44px; margin:0; accent-color:var(--signal); cursor:pointer; }
-  section.guide .time { flex:0 0 auto; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
-  section.guide audio { width:100%; margin-top:14px; }
-  section.guide details { margin-top:12px; }
-  section.guide summary { cursor:pointer; min-height:44px; display:flex; align-items:center; color:var(--signal); font-weight:600; }
-  section.guide .words p { max-width:62ch; margin:0 0 12px; }
-  @media (max-width:420px) { section.guide .player { flex-wrap:wrap; } section.guide .play { flex:1 1 100%; justify-content:center; } }
 </style>
 <script type="application/ld+json">
 {
@@ -864,10 +844,6 @@
     "@type": "Organization",
     "name": "Decadence Arizona",
     "url": "https://decadencearizona.com/"
-  },
-  "offers": {
-    "@type": "Offer",
-    "url": "https://tixr.com/e/182815"
   }
 }
 </script>
@@ -953,17 +929,6 @@
   ]
 }
 </script>
-<script>
-(function (s, t, a, y, twenty, two) {
-s.Stay22 = s.Stay22 || {};
-s.Stay22.params = { lmaID: '6b06d33a9666f1652993623b' };
-twenty = t.createElement(a);
-two = t.getElementsByTagName(a)[0];
-twenty.async = 1;
-twenty.src = y;
-two.parentNode.insertBefore(twenty, two);
-})(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
-</script>
 </head>
 <body>
 <header class="top">
@@ -981,48 +946,16 @@ two.parentNode.insertBefore(twenty, two);
    <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Decadence Arizona<span class="loc"> · Phoenix Raceway</span></span></div>
    <div class="poster-copy">
   <h1>Decadence Arizona 2026</h1>
-  <p class="meta"><span class="chip chip-live">Happening now</span>Dec 30–31, 2026 · Phoenix Raceway · Avondale, AZ</p>
+  <p class="meta"><span class="chip chip-past">Past</span>Dec 30–31, 2026 · Phoenix Raceway · Avondale, AZ</p>
   <p class="tag">Two nights in the desert to close out the year</p>
-  <p class="countdown" data-start="2026-12-30" hidden></p>
-  <p class="go"><a class="btn primary" href="/?f=decadence-arizona-2026">Plan it in Plursky</a><a class="btn" href="#schedule-h">See the set times</a><a class="btn" href="https://tixr.com/e/182815" rel="noopener" data-hero-tickets data-plk-ticket="official">Official tickets</a></p>
+  <p class="go"><a class="btn primary" href="/?f=decadence-arizona-2026&amp;tab=memories">Relive it in Plursky</a><a class="btn" href="#schedule-h">See the set times</a></p>
    </div>
   </div>
  </div>
 </div>
-<script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#guide-h">Listen</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a><a href="#eat-h">Eat</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
-
-  <section class="guide" aria-labelledby="guide-h">
-    <h2 id="guide-h">The insider's guide</h2>
-    <p>The sets to plan around, the ones to watch and where to stand at Decadence Arizona 2026.</p>
-    <div class="player" hidden>
-      <button type="button" class="play"><svg class="start" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg><span class="label">Listen</span></button>
-      <input class="seek" type="range" min="0" max="80" step="1" value="0" aria-label="Position in the guide">
-      <span class="time" aria-hidden="true">1:20</span>
-    </div>
-    <audio controls preload="none" src="/audio/guides/decadence-arizona-2026.mp3"></audio>
-    <details>
-      <summary>Read it instead</summary>
-      <div class="words">
-        <p>Okay, Decadence Arizona. Here's what I'd tell a friend.</p>
-        <p>Your midnight is sorted. Disclosure are on the main stage, the Grand Palace, for the countdown. House music, right as the year flips. Get in there early, because on New Year's Eve that room fills up.</p>
-        <p>Then don't go home. KETTAMA's over at the Royal Ballroom just after midnight, and Levity close out the Grand Palace.</p>
-        <p>Night one, look for a silly name. Wankdat. That's Crankdat and Wooli, sharing one set. And I Hate Models, if you like your techno relentless.</p>
-        <p>Now, the ones to watch. RØZ, a house duo from Mexico. One festival lineup in 2025. About a dozen in 2026.</p>
-        <p>Jkyl &amp; Hyde. Big emotional melodies, and then the floor drops out. One lineup to nine, in a single year.</p>
-        <p>And here's one most people walk straight past. Quiet Quarters. It's a silent disco with two channels, and it's where the smaller names play. Lose an hour in there.</p>
-        <p>If you want house and techno, find the Conservatory. It's a dark dome, and one reviewer last year loved how it sounded.</p>
-        <p>It's the desert, but it's still December. It gets down to the 40s at night, and you can't go back out to your car. So bring a layer.</p>
-        <p>Free parking is Entry G. And if you're getting a ride home, book it before you go in.</p>
-        <p>Save your sets on Plursky now, and you'll spot your clashes before midnight does.</p>
-        <p class="note">Sources: <a href="https://decadencearizona.com/" rel="noopener">Decadence Arizona</a>, <a href="https://theconcertchronicles.com/2026/10/22/decadence-arizona-dazzles-fans-with-release-of-phase-02-lineup/" rel="noopener">The Concert Chronicles</a>, <a href="https://edmmaniac.com/festival-report-card-decadence-arizona-2025/" rel="noopener">EDM Maniac</a>, <a href="https://www.edmtunes.com/2026/01/05/event-review-decadence-arizona-ends-2025-on-a-high-note/" rel="noopener">EDMTunes</a>, <a href="https://relentlessbeats.com/artists/jkyl-hyde" rel="noopener">Relentless Beats</a>, <a href="https://iheartraves.com/blogs/post/decadence-arizona" rel="noopener">iHeartRaves</a>. Lineup counts are Plursky's own.</p>
-      </div>
-    </details>
-    <p class="note">Read by an AI voice.</p>
-  </section>
-<script>(function(){var s=document.querySelector('section.guide');if(!s)return;var a=s.querySelector('audio'),p=s.querySelector('.player'),b=s.querySelector('.play'),l=b.querySelector('.label'),r=s.querySelector('.seek'),t=s.querySelector('.time'),n=+r.max;function c(x){x=Math.floor(x);return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}function u(){r.value=a.currentTime;r.setAttribute('aria-valuetext',c(a.currentTime)+' of '+c(n));t.textContent=a.currentTime?c(a.currentTime)+' / '+c(n):c(n)}function st(){var on=!a.paused&&!a.ended;p.classList.toggle('playing',on);l.textContent=on?'Pause':a.currentTime&&!a.ended?'Resume':'Listen'}a.controls=false;a.hidden=true;p.hidden=false;b.addEventListener('click',function(){if(a.paused){var q=a.play();if(q)q.catch(function(){a.hidden=false;a.controls=true})}else a.pause()});r.addEventListener('input',function(){a.currentTime=+r.value;u()});['play','pause','ended'].forEach(function(e){a.addEventListener(e,st)});a.addEventListener('timeupdate',u);u()})();</script>
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Decadence Arizona 2026</h2>
@@ -1032,21 +965,13 @@ two.parentNode.insertBefore(twenty, two);
     <p class="bill-more"><a href="#lineup-h">+ 78 acts more in the full lineup</a></p>
     <p class="note">Acts that headlined festivals on Plursky within two years of 2026 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
-  <section class="climbing" aria-labelledby="climbing-h">
-    <h2 id="climbing-h">Climbing now</h2>
-    <p class="note">Newer artists on this lineup whose slots have been getting later. A pattern in past set times, not a prediction. <a href="/first/#next">See everyone climbing</a></p>
-    <ul class="climb">
-      <li><a href="/artists/levity/">Levity</a><span><b>15:40</b> 2nd of 9 sets on Ubbi's Stage, Ubbi Dubbi 2024</span><span class="later"><b>19:15</b> Last set on Miller Lite Stage, Austin City Limits 2026</span></li>
-    </ul>
-  </section>
   <section class="facts" aria-labelledby="facts-h">
-    <h2 id="facts-h">What we know so far</h2>
+    <h2 id="facts-h">At a glance</h2>
     <dl class="facts">
       <div><dt>When</dt><dd>Dec 30–31, 2026</dd></div>
       <div><dt>Where</dt><dd>Phoenix Raceway · Avondale, AZ</dd></div>
       <div><dt>Lineup</dt><dd><a href="#lineup-h">99 acts</a></dd></div>
       <div><dt>Set times</dt><dd><a href="#schedule-h">On this page</a></dd></div>
-      <div><dt>Tickets</dt><dd><a href="https://tixr.com/e/182815" rel="noopener" data-plk-ticket="official">Official tickets</a></dd></div>
       <div><dt>Past years</dt><dd><a href="#past-h">11 years on Plursky</a></dd></div>
       <div><dt>Official site</dt><dd><a href="https://decadencearizona.com/" rel="noopener">decadencearizona.com</a></dd></div>
     </dl>
@@ -1462,7 +1387,6 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="past-h">Decadence Arizona through the years</h2>
     <p class="note">11 years on Plursky, back to 2014. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
-      <li class="now"><span class="yr" aria-hidden="true">2026</span><strong>Decadence Arizona 2026</strong> <span class="chip">This page</span> Dec 30–31, 2026</li>
       <li><span class="yr" aria-hidden="true">2025</span><a href="/past/decadence-arizona-2025/">Decadence Arizona 2025</a><span class="sep"> — </span>Dec 30–31, 2025, 68 acts, 68 sets</li>
       <li><span class="yr" aria-hidden="true">2024</span><a href="/past/decadence-arizona-2024/">Decadence Arizona 2024</a><span class="sep"> — </span>Dec 30–31, 2024, 49 acts, 49 sets</li>
       <li><span class="yr" aria-hidden="true">2023</span><a href="/past/decadence-arizona-2023/">Decadence Arizona 2023</a><span class="sep"> — </span>Dec 30–31, 2023, 54 acts, 54 sets</li>
@@ -1503,10 +1427,6 @@ two.parentNode.insertBefore(twenty, two);
     </ol>
   </section>
 
-  <section aria-labelledby="stay-h">
-    <h2 id="stay-h">Where to stay</h2>
-    <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=Phoenix+Raceway%2C+Avondale%2C+AZ&amp;checkin=2026-12-30&amp;checkout=2027-01-01&amp;campaign=plursky_decadence_arizona_2026" rel="sponsored noopener">See hotels and rentals near Phoenix Raceway</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
-  </section>
   <section aria-labelledby="eat-h">
     <h2 id="eat-h">Where to eat in Phoenix</h2>
     <p>Before the gates open or after the last set, <a href="https://dimhour.com/phoenix/">Dim Hour's Phoenix guide</a> lists the restaurants and bars worth your time, chosen rather than crowdsourced, each with a 0–100 score.</p>
@@ -1516,10 +1436,11 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
       <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-decadence-arizona-2026&amp;mt=8">Get the Plursky app for iPhone</a>
-      <a class="cta-secondary" href="/?f=decadence-arizona-2026">Open in your browser</a>
+      <a class="cta-secondary" href="/?f=decadence-arizona-2026">Relive it in the browser</a>
     </p>
     <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
+    <p><a href="/?f=decadence-arizona-2026&amp;tab=memories">Your Decadence Arizona 2026 Memories in Plursky</a></p>
   </section>
 
   <nav class="other" aria-labelledby="other-h">
@@ -1556,7 +1477,6 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="sources-h">Sources</h2>
     <ul>
       <li>Official site: <a href="https://decadencearizona.com/" rel="noopener">https://decadencearizona.com/</a></li>
-      <li>Tickets: <a href="https://tixr.com/e/182815" rel="noopener" data-plk-ticket="official">https://tixr.com/e/182815</a> (official)</li>
       <li>Lineup: <a href="https://decadencearizona.com/lineup" rel="noopener">https://decadencearizona.com/lineup</a> (official)</li>
     </ul>
   </section>

@@ -325,26 +325,6 @@
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
   @media (max-width:640px) { .top nav a.lnk { display:none; } .hero { padding-top:20px; } .hero .go .btn { flex:1 1 140px; padding:0 14px; } }
-  /* climbing now: an earlier slot, then a later one */
-  ul.climb { list-style:none; margin:10px 0 0; padding:0; }
-  ul.climb li { padding:10px 0; border-bottom:1px solid var(--line); font-size:17px; font-weight:600; }
-  ul.climb span { display:grid; grid-template-columns:3.6em minmax(0,1fr); color:var(--text-2); font-size:14px; font-weight:400; overflow-wrap:anywhere; }
-  ul.climb b { font-variant-numeric:tabular-nums; } ul.climb .later b { color:var(--flare); }
-  /* the insider's guide: play button, progress, the words */
-  section.guide .player { display:flex; align-items:center; gap:16px; margin:14px 0 0; padding:14px 16px; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:8px; }
-  section.guide .player[hidden] { display:none; }
-  section.guide .play { flex:0 0 auto; display:inline-flex; align-items:center; gap:10px; min-height:52px; padding:0 20px; border:0; border-radius:4px; background:#F5F3ED; color:#151C1D; font:600 16px/1.2 var(--f-ui); cursor:pointer; }
-  section.guide .play:hover { background:#fff; }
-  section.guide .play svg { width:18px; height:18px; fill:currentColor; }
-  section.guide .play .pause, section.guide .playing .play .start { display:none; }
-  section.guide .playing .play .pause { display:block; }
-  section.guide .seek { flex:1 1 auto; min-width:0; height:44px; margin:0; accent-color:var(--signal); cursor:pointer; }
-  section.guide .time { flex:0 0 auto; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
-  section.guide audio { width:100%; margin-top:14px; }
-  section.guide details { margin-top:12px; }
-  section.guide summary { cursor:pointer; min-height:44px; display:flex; align-items:center; color:var(--signal); font-weight:600; }
-  section.guide .words p { max-width:62ch; margin:0 0 12px; }
-  @media (max-width:420px) { section.guide .player { flex-wrap:wrap; } section.guide .play { flex:1 1 100%; justify-content:center; } }
 </style>
 <script type="application/ld+json">
 {
@@ -667,10 +647,6 @@
     "@type": "Organization",
     "name": "Lights All Night",
     "url": "https://lightsallnight.com/"
-  },
-  "offers": {
-    "@type": "Offer",
-    "url": "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight"
   }
 }
 </script>
@@ -748,17 +724,6 @@
   ]
 }
 </script>
-<script>
-(function (s, t, a, y, twenty, two) {
-s.Stay22 = s.Stay22 || {};
-s.Stay22.params = { lmaID: '6b06d33a9666f1652993623b' };
-twenty = t.createElement(a);
-two = t.getElementsByTagName(a)[0];
-twenty.async = 1;
-twenty.src = y;
-two.parentNode.insertBefore(twenty, two);
-})(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
-</script>
 </head>
 <body>
 <header class="top">
@@ -776,47 +741,16 @@ two.parentNode.insertBefore(twenty, two);
    <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Lights All Night<span class="loc"> · Fair Park</span></span></div>
    <div class="poster-copy">
   <h1>Lights All Night 2026</h1>
-  <p class="meta"><span class="chip chip-live">Happening now</span>Dec 30–31, 2026 · Fair Park · Dallas, TX</p>
+  <p class="meta"><span class="chip chip-past">Past</span>Dec 30–31, 2026 · Fair Park · Dallas, TX</p>
   <p class="tag">Two nights into the new year in Dallas</p>
-  <p class="countdown" data-start="2026-12-30" hidden></p>
-  <p class="go"><a class="btn primary" href="/?f=lights-all-night-2026">Plan it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a><a class="btn" href="https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight" rel="noopener" data-hero-tickets data-plk-ticket="official">Official tickets</a></p>
+  <p class="go"><a class="btn primary" href="/?f=lights-all-night-2026&amp;tab=memories">Relive it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a></p>
    </div>
   </div>
  </div>
 </div>
-<script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#guide-h">Listen</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#stay-h">Stay</a><a href="#eat-h">Eat</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
-
-  <section class="guide" aria-labelledby="guide-h">
-    <h2 id="guide-h">The insider's guide</h2>
-    <p>The sets to plan around, the ones to watch and where to stand at Lights All Night 2026.</p>
-    <div class="player" hidden>
-      <button type="button" class="play"><svg class="start" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg><span class="label">Listen</span></button>
-      <input class="seek" type="range" min="0" max="77" step="1" value="0" aria-label="Position in the guide">
-      <span class="time" aria-hidden="true">1:17</span>
-    </div>
-    <audio controls preload="none" src="/audio/guides/lights-all-night-2026.mp3"></audio>
-    <details>
-      <summary>Read it instead</summary>
-      <div class="words">
-        <p>Okay, Lights All Night. Here's what I'd tell a friend.</p>
-        <p>First thing, it's moved. It's back at Fair Park for the first time since 2012, so don't let autopilot take you to Market Hall.</p>
-        <p>New Year's Eve, the one I'd circle is Skull Machine. That's Black Tiger Sex Machine and Kai Wachi, together, as one act. Then Subtronics and Chris Lake on the same night. Good luck choosing.</p>
-        <p>Night one is the dancier one. Tiësto, Gryffin, and if you want it dark and fast, I Hate Models.</p>
-        <p>Now, the ones to watch. Ninajirachi, from Australia. Glitchy, sugary, computer-brained pop, and her debut album cleaned up at the awards back home. See her on New Year's Eve, while you can still get close.</p>
-        <p>AVELLO. In 2025, we had that name on zero festival lineups. In 2026? Nine.</p>
-        <p>And KETTAMA, from Galway, in Ireland. Hard house, big trance highs. Night one, don't miss it.</p>
-        <p>It's all indoors, so dress for dancing, not for December. But there's no going back out once you're in, so travel light, and bring earplugs.</p>
-        <p>And here's the best tip of the lot. On New Year's Eve, DART trains and buses are free from 5 PM. Just look up your last train before you go in.</p>
-        <p>Save your artists on Plursky now, and you'll spot your clashes before midnight does.</p>
-        <p class="note">Sources: <a href="https://www.gratefulweb.com/articles/lights-all-night-reveals-2026-daily-lineup-ahead-of-single-day-ticket-sales/" rel="noopener">Grateful Web</a>, <a href="https://www.visitdallas.com/events/annual-events/lights-all-night/" rel="noopener">Visit Dallas</a>, <a href="https://goodlifefamilymag.com/2026/12/23/dart-announces-holiday-service-modifications-and-free-rides-for-new-years-eve/" rel="noopener">Good Life Family</a>, <a href="https://en.wikipedia.org/wiki/Ninajirachi" rel="noopener">Wikipedia: Ninajirachi</a>, <a href="https://www.beatportal.com/articles/1085163-kettamas-debut-album-archangel-has-arrived" rel="noopener">Beatportal</a>. Lineup counts are Plursky's own.</p>
-      </div>
-    </details>
-    <p class="note">Read by an AI voice.</p>
-  </section>
-<script>(function(){var s=document.querySelector('section.guide');if(!s)return;var a=s.querySelector('audio'),p=s.querySelector('.player'),b=s.querySelector('.play'),l=b.querySelector('.label'),r=s.querySelector('.seek'),t=s.querySelector('.time'),n=+r.max;function c(x){x=Math.floor(x);return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}function u(){r.value=a.currentTime;r.setAttribute('aria-valuetext',c(a.currentTime)+' of '+c(n));t.textContent=a.currentTime?c(a.currentTime)+' / '+c(n):c(n)}function st(){var on=!a.paused&&!a.ended;p.classList.toggle('playing',on);l.textContent=on?'Pause':a.currentTime&&!a.ended?'Resume':'Listen'}a.controls=false;a.hidden=true;p.hidden=false;b.addEventListener('click',function(){if(a.paused){var q=a.play();if(q)q.catch(function(){a.hidden=false;a.controls=true})}else a.pause()});r.addEventListener('input',function(){a.currentTime=+r.value;u()});['play','pause','ended'].forEach(function(e){a.addEventListener(e,st)});a.addEventListener('timeupdate',u);u()})();</script>
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Lights All Night 2026</h2>
@@ -826,22 +760,13 @@ two.parentNode.insertBefore(twenty, two);
     <p class="bill-more"><a href="#lineup-h">+ 42 acts more in the full lineup</a></p>
     <p class="note">Acts that headlined festivals on Plursky within two years of 2026 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
-  <section class="climbing" aria-labelledby="climbing-h">
-    <h2 id="climbing-h">Climbing now</h2>
-    <p class="note">Newer artists on this lineup whose slots have been getting later. A pattern in past set times, not a prediction. <a href="/first/#next">See everyone climbing</a></p>
-    <ul class="climb">
-      <li><a href="/artists/jigitz/">Jigitz</a><span><b>12:45</b> 2nd of 8 sets on PERRY'S, Lollapalooza 2025</span><span class="later"><b>00:15</b> Next to last set on The Observatory, Electric Forest 2026</span></li>
-      <li><a href="/artists/josh-baker/">Josh Baker</a><span><b>16:00</b> 3rd of 11 sets on APEX, Creamfields 2025</span><span class="later"><b>22:30</b> Last set on neonGARDEN, EDC Orlando 2026</span></li>
-    </ul>
-  </section>
   <section class="facts" aria-labelledby="facts-h">
-    <h2 id="facts-h">What we know so far</h2>
+    <h2 id="facts-h">At a glance</h2>
     <dl class="facts">
       <div><dt>When</dt><dd>Dec 30–31, 2026</dd></div>
       <div><dt>Where</dt><dd>Fair Park · Dallas, TX</dd></div>
       <div><dt>Lineup</dt><dd><a href="#lineup-h">63 acts</a></dd></div>
       <div><dt>Set times</dt><dd>Not on Plursky yet</dd></div>
-      <div><dt>Tickets</dt><dd><a href="https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight" rel="noopener" data-plk-ticket="official">Official tickets</a></dd></div>
       <div><dt>Past years</dt><dd><a href="#past-h">15 years on Plursky</a></dd></div>
       <div><dt>Official site</dt><dd><a href="https://lightsallnight.com/" rel="noopener">lightsallnight.com</a></dd></div>
     </dl>
@@ -973,7 +898,6 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="past-h">Lights All Night through the years</h2>
     <p class="note">15 years on Plursky, back to 2010. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
-      <li class="now"><span class="yr" aria-hidden="true">2026</span><strong>Lights All Night 2026</strong> <span class="chip">This page</span> Dec 30–31, 2026</li>
       <li><span class="yr" aria-hidden="true">2025</span><a href="/past/lights-all-night-2025/">Lights All Night 2025</a><span class="sep"> — </span>Dec 30–31, 2025, 67 acts, 67 sets</li>
       <li><span class="yr" aria-hidden="true">2024</span><a href="/past/lights-all-night-2024/">Lights All Night 2024</a><span class="sep"> — </span>Dec 28–29, 2024, 44 acts, 44 sets</li>
       <li><span class="yr" aria-hidden="true">2023</span><a href="/past/lights-all-night-2023/">Lights All Night 2023</a><span class="sep"> — </span>Dec 30–31, 2023, 64 acts, 64 sets</li>
@@ -1026,10 +950,6 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="plan-h">Plan your day at Lights All Night 2026</h2>
     <p class="hours">Event hours: 6:00 PM – 2:00 AM each day. <span class="note">Per the <a href="https://lightsallnight.com/guide" rel="noopener">official hours page</a>.</span></p>
   </section>
-  <section aria-labelledby="stay-h">
-    <h2 id="stay-h">Where to stay</h2>
-    <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=Fair+Park%2C+Dallas%2C+TX&amp;checkin=2026-12-30&amp;checkout=2027-01-01&amp;campaign=plursky_lights_all_night_2026" rel="sponsored noopener">See hotels and rentals near Fair Park</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
-  </section>
   <section aria-labelledby="eat-h">
     <h2 id="eat-h">Where to eat in Dallas</h2>
     <p>Before the gates open or after the last set, <a href="https://dimhour.com/dallas/">Dim Hour's Dallas guide</a> lists the restaurants and bars worth your time, chosen rather than crowdsourced, each with a 0–100 score.</p>
@@ -1039,11 +959,12 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="app-h">Get the app</h2>
     <p class="ctas">
       <a class="cta" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-fest-lights-all-night-2026&amp;mt=8">Get the Plursky app for iPhone</a>
-      <a class="cta-secondary" href="/?f=lights-all-night-2026">Open in your browser</a>
+      <a class="cta-secondary" href="/?f=lights-all-night-2026">Relive it in the browser</a>
     </p>
     <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
     <p class="note">Lights All Night 2026 is open in the app with the lineup announced so far. Set times appear as soon as the festival publishes them.</p>
+    <p><a href="/?f=lights-all-night-2026&amp;tab=memories">Your Lights All Night 2026 Memories in Plursky</a></p>
   </section>
 
   <nav class="other" aria-labelledby="other-h">
@@ -1080,7 +1001,6 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="sources-h">Sources</h2>
     <ul>
       <li>Official site: <a href="https://lightsallnight.com/" rel="noopener">https://lightsallnight.com/</a></li>
-      <li>Tickets: <a href="https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight" rel="noopener" data-plk-ticket="official">https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight</a> (official)</li>
       <li>Lineup: <a href="https://lightsallnight.com/lineup" rel="noopener">https://lightsallnight.com/lineup</a> (official)</li>
       <li>Hours: <a href="https://lightsallnight.com/guide" rel="noopener">https://lightsallnight.com/guide</a> (official)</li>
     </ul>
