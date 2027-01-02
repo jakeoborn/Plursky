@@ -25,13 +25,13 @@
    "checkedAt": "2027-01-02T03:30:12.065Z"
   },
   "ultra-miami-2027": {
-   "checkedAt": "2027-01-02T04:28:37.585Z"
+   "checkedAt": "2027-01-02T10:27:53.296Z"
   },
   "lollapalooza-argentina-2027": {
    "checkedAt": "2027-01-02T07:27:05.569Z"
   },
   "lollapalooza-india-2027": {
-   "checkedAt": "2027-01-02T09:27:59.349Z"
+   "checkedAt": "2027-01-02T10:27:53.296Z"
   },
   "boom-festival-2027": {
    "checkedAt": "2027-01-02T09:27:59.349Z"
@@ -163,10 +163,10 @@
    "checkedAt": "2027-01-02T09:27:59.349Z"
   },
   "groove-cruise-2027": {
-   "checkedAt": "2027-01-02T09:27:59.349Z"
+   "checkedAt": "2027-01-02T10:27:53.296Z"
   },
   "day-zero-tulum-2027": {
-   "checkedAt": "2027-01-02T09:27:59.349Z"
+   "checkedAt": "2027-01-02T10:27:53.296Z"
   },
   "forbidden-kingdom-2027": {
    "checkedAt": "2027-01-02T02:30:32.750Z"
@@ -981,7 +981,6 @@
    "times": 0,
    "timesHash": null,
    "years": {
-    "2025": 1,
     "2026": 0,
     "2027": 5
    },
@@ -1024,7 +1023,7 @@
    "words": 451,
    "textHash": "af80611ba889",
    "lastStatus": 200,
-   "readAt": "2027-01-02T04:28:37.585Z",
+   "readAt": "2027-01-02T10:27:53.296Z",
    "fails": 0
   },
   "lollapalooza-argentina-2027 https://www.lollapaloozaar.com/lineup": {
@@ -1083,7 +1082,6 @@
    "times": 0,
    "timesHash": null,
    "years": {
-    "2025": 0,
     "2026": 0,
     "2027": 0
    },
@@ -1105,7 +1103,7 @@
    "textHash": "da39a3ee5e6b",
    "pictured": true,
    "lastStatus": 200,
-   "readAt": "2027-01-02T09:27:59.349Z",
+   "readAt": "2027-01-02T10:27:53.296Z",
    "fails": 0
   },
   "boom-festival-2027 https://www.boomfestival.org/": {
@@ -5734,7 +5732,6 @@
    "times": 0,
    "timesHash": null,
    "years": {
-    "2025": 20,
     "2026": 9,
     "2027": 1
    },
@@ -5788,7 +5785,7 @@
    "words": 19903,
    "textHash": "9890f65f2dfd",
    "lastStatus": 200,
-   "readAt": "2027-01-02T09:27:59.349Z",
+   "readAt": "2027-01-02T10:27:53.296Z",
    "fails": 0
   },
   "time-warp-2027 https://www.time-warp.de/germany/mannheim/": {
@@ -5899,112 +5896,30 @@
   },
   "day-zero-tulum-2027 https://dayzerofestival.com/tulum/": {
    "reader": 2,
-   "hits": [
-    "Antaares",
-    "Badwolf",
-    "Brunello",
-    "Chloé Caillet",
-    "Culoe de Song",
-    "Damian Lazarus",
-    "DAN GHENACIA",
-    "Deer Jade",
-    "HARDT ANTOINE",
-    "Jane Fitz",
-    "Jawar",
-    "JHONY CHIEF",
-    "KATANA",
-    "KinAhau",
-    "LP Giobbi",
-    "Mary Jane",
-    "Mita Gami",
-    "Rafael",
-    "Raresh",
-    "Rhadoo",
-    "Robag Wruhme",
-    "RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)",
-    "Satori",
-    "Secret Echoes",
-    "Soul Of Hex",
-    "Victor Calderone",
-    "Vintage Culture",
-    "WADLEY"
-   ],
-   "unclear": [
-    "Milagres"
-   ],
-   "single": [
-    "Antaares",
-    "Badwolf",
-    "Brunello",
-    "Jawar",
-    "KATANA",
-    "KinAhau",
-    "Rafael",
-    "Raresh",
-    "Rhadoo",
-    "Satori",
-    "WADLEY"
-   ],
+   "hits": [],
+   "unclear": [],
+   "single": [],
    "own": [],
-   "times": 4,
-   "timesHash": "cf29f645e3b4",
+   "times": 0,
+   "timesHash": null,
    "years": {
-    "2025": 0,
     "2026": 0,
-    "2027": 3
+    "2027": 0
    },
-   "title": "tulum day zero",
+   "title": "one moment please",
    "heads": [
-    "tulum day zero",
-    "day tulum zero",
-    "me",
-    "antaares",
-    "badwolf",
-    "brunello",
-    "chloe caillet",
-    "culoe de song",
-    "damian lazarus",
-    "dan ghenacia",
-    "deer jade",
-    "hardt antoine",
-    "jane fitz",
-    "jawar",
-    "jhony chief live",
-    "katana",
-    "kinahau",
-    "lp giobbi",
-    "lum",
-    "mary jane",
-    "mira",
-    "me",
-    "antaares",
-    "badwolf",
-    "brunello",
-    "chloe caillet",
-    "culoe de song",
-    "damian lazarus",
-    "dan ghenacia",
-    "deer jade",
-    "hardt antoine",
-    "jane fitz",
-    "jawar",
-    "jhony chief live",
-    "katana",
-    "kinahau",
-    "lp giobbi",
-    "lum",
-    "mary jane",
-    "mira"
+    "one moment please",
+    "loader"
    ],
    "soon": false,
    "epochDays": [],
    "activeDay": null,
    "posters": [],
-   "words": 993,
-   "textHash": "a966ec45d282",
+   "words": 11,
+   "textHash": "e21edc20779c",
    "pictured": true,
    "lastStatus": 200,
-   "readAt": "2027-01-02T09:27:59.349Z",
+   "readAt": "2027-01-02T10:27:53.296Z",
    "fails": 0
   },
   "forbidden-kingdom-2027 https://www.forbiddenkingdomfestival.com/lineup/": {
@@ -8395,5 +8310,5 @@
    "fails": 0
   }
  },
- "lastRun": "2027-01-02T09:27:59.349Z"
+ "lastRun": "2027-01-02T10:27:53.296Z"
 }
